@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-28 22:05 KST",
+ "generated_at": "2026-11-29 15:05 KST",
  "weeks": [
   {
    "week": "2026-W41",
@@ -1676,10 +1676,10 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-11-28 19:04 KST"
+  "daily": "2026-11-28 22:05 KST"
  },
  "feed": {
-  "fetched_at": "2026-11-28T21:41:22+09:00",
+  "fetched_at": "2026-11-29T14:54:23+09:00",
   "posts": [
    {
     "t": "2026-11-24T17:13+09:00",
@@ -1750,57 +1750,37 @@
     "t": "2026-11-08T15:48+09:00",
     "type": "CAROUSEL_ALBUM",
     "head": "마이 케미컬 로맨스(@mychemicalromance)가 18년 만에 한"
-   },
-   {
-    "t": "2026-11-08T02:08+09:00",
-    "type": "VIDEO",
-    "head": "142번째 오늘의 노래 | 2026.11.07"
-   },
-   {
-    "t": "2026-11-08T01:43+09:00",
-    "type": "VIDEO",
-    "head": "뉴진스(@newjeans_official)의 'Cool With You'"
-   },
-   {
-    "t": "2026-11-08T01:29+09:00",
-    "type": "VIDEO",
-    "head": "배우 이동휘가 이무진의 새 뮤직비디오에 나옵니다."
-   },
-   {
-    "t": "2026-11-08T01:17+09:00",
-    "type": "CAROUSEL_ALBUM",
-    "head": "142번째 오늘의 노래 | 2026.11.07"
    }
   ]
  },
  "drafts": {
   "days": 28,
-  "drafts": 247,
-  "posted": 59,
-  "posts": 72,
+  "drafts": 230,
+  "posted": 56,
+  "posts": 71,
   "rate": 0.24,
-  "adopted_mult": 0.89,
-  "own_mult": 1.11,
+  "adopted_mult": 0.88,
+  "own_mult": 1.22,
   "lanes": {
    "정보": {
-    "drafts": 162,
+    "drafts": 155,
     "posted": 50,
     "mult": 0.89
    },
-   "재미": {
-    "drafts": 12,
-    "posted": 3,
-    "mult": 1.0
+   "클립": {
+    "drafts": 39,
+    "posted": 1,
+    "mult": 0.71
    },
    "시리즈": {
-    "drafts": 29,
+    "drafts": 28,
     "posted": 3,
     "mult": 0.69
    },
-   "클립": {
-    "drafts": 43,
-    "posted": 3,
-    "mult": 1.14
+   "재미": {
+    "drafts": 7,
+    "posted": 2,
+    "mult": 0.85
    },
    "기타": {
     "drafts": 1,
@@ -1809,45 +1789,25 @@
    }
   },
   "corners": {
-   "news": {
-    "drafts": 102,
-    "posted": 36,
-    "mult": 1.04
-   },
-   "followup": {
-    "drafts": 9,
-    "posted": 0,
-    "mult": null
-   },
-   "meet": {
-    "drafts": 14,
-    "posted": 2,
-    "mult": 2.69
-   },
-   "anniv": {
-    "drafts": 22,
-    "posted": 1,
-    "mult": 0.89
-   },
-   "newalbums": {
-    "drafts": 5,
-    "posted": 3,
-    "mult": 3.28
-   },
-   "mal": {
-    "drafts": 40,
-    "posted": 2,
-    "mult": 0.71
-   },
-   "tteolgi": {
-    "drafts": 6,
-    "posted": 0,
-    "mult": null
-   },
    "tickets": {
     "drafts": 5,
     "posted": 3,
     "mult": 0.76
+   },
+   "news": {
+    "drafts": 92,
+    "posted": 32,
+    "mult": 1.03
+   },
+   "mal": {
+    "drafts": 39,
+    "posted": 2,
+    "mult": 0.71
+   },
+   "anniv": {
+    "drafts": 21,
+    "posted": 1,
+    "mult": 0.89
    },
    "song": {
     "drafts": 9,
@@ -1856,18 +1816,38 @@
    },
    "intro": {
     "drafts": 28,
+    "posted": 3,
+    "mult": 3.65
+   },
+   "meet": {
+    "drafts": 13,
     "posted": 2,
-    "mult": 2.28
+    "mult": 2.69
    },
    "spotlight": {
     "drafts": 4,
-    "posted": 2,
-    "mult": 0.8
+    "posted": 3,
+    "mult": 0.77
+   },
+   "tteolgi": {
+    "drafts": 5,
+    "posted": 0,
+    "mult": null
    },
    "listen": {
     "drafts": 2,
     "posted": 1,
     "mult": 0.26
+   },
+   "newalbums": {
+    "drafts": 4,
+    "posted": 2,
+    "mult": 1.97
+   },
+   "followup": {
+    "drafts": 7,
+    "posted": 0,
+    "mult": null
    },
    "lyric": {
     "drafts": 1,
@@ -1984,11 +1964,11 @@
   ]
  },
  "follow": {
-  "at": "2026-11-28T22:05+09:00",
+  "at": "2026-11-29T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 11.4,
-   "unfollows": 11.8,
+   "follows": 11.1,
+   "unfollows": 11.5,
    "net": -0.4
   },
   "weeks": [
@@ -2043,15 +2023,15 @@
    },
    {
     "week": "2026-W48",
-    "follows": 23,
-    "unfollows": 39,
-    "net": -16,
-    "days": 4
+    "follows": 25,
+    "unfollows": 42,
+    "net": -17,
+    "days": 5
    }
   ],
   "feed": {
-   "n": 182,
-   "reach": 3133030,
+   "n": 181,
+   "reach": 3130788,
    "follows": 433,
    "per1k": 0.14
   },
@@ -2067,15 +2047,15 @@
    {
     "kind": "기타",
     "n": 38,
-    "reach": 289073,
+    "reach": 289080,
     "follows": 38,
     "per1k": 0.13,
     "visits1k": 2.2
    },
    {
     "kind": "갈래 모름",
-    "n": 31,
-    "reach": 1713792,
+    "n": 30,
+    "reach": 1711479,
     "follows": 231,
     "per1k": 0.13,
     "visits1k": 3.7
@@ -2083,7 +2063,7 @@
    {
     "kind": "발매·신보",
     "n": 43,
-    "reach": 110265,
+    "reach": 110289,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.9
@@ -2091,7 +2071,7 @@
    {
     "kind": "갈등·반응",
     "n": 22,
-    "reach": 327766,
+    "reach": 327806,
     "follows": 37,
     "per1k": 0.11,
     "visits1k": 2.4
@@ -2162,21 +2142,12 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.23,
+   "reels_per1k": 0.27,
    "feed_per1k": 0.0,
-   "base": 12.7,
+   "base": 12.5,
    "days": 59
   },
-  "spikes": [
-   {
-    "date": "2026-11-12",
-    "unfollows": 18,
-    "usual": 11.8,
-    "posted": [
-     "양홍원(yanghongwon)의 새 싱글 [오보] 수록곡 '화…"
-    ]
-   }
-  ]
+  "spikes": []
  },
  "goal": {
   "daily": 4,
