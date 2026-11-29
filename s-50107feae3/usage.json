@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T15:59+09:00",
+ "generated_at": "2026-11-30T03:49+09:00",
  "cycle_start": "2026-11-15",
  "next_credit": "2026-12-15",
  "credit": 100.0,
- "spent": 38.95,
- "today": 0.17,
- "per_day": 2.66,
- "calls": 4554,
+ "spent": 39.11,
+ "today": 0.15,
+ "per_day": 2.59,
+ "calls": 4659,
  "by": [
   {
    "name": "작성기 (Claude Code)",
@@ -14,7 +14,7 @@
   },
   {
    "name": "후속 기획",
-   "usd": 2.05
+   "usd": 2.2
   },
   {
    "name": "성공 모델",
@@ -22,7 +22,7 @@
   },
   {
    "name": "사진 DB",
-   "usd": 0.69
+   "usd": 0.7
   },
   {
    "name": "클립 고르기",
