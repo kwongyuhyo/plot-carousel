@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30 22:04 KST",
+ "generated_at": "2026-12-01 15:06 KST",
  "weeks": [
   {
    "week": "2026-W42",
@@ -1676,10 +1676,10 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-11-30 19:05 KST"
+  "daily": "2026-11-30 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-11-30T22:04:38+09:00",
+  "fetched_at": "2026-12-01T15:06:08+09:00",
   "posts": [
    {
     "t": "2026-11-24T17:13+09:00",
@@ -1750,22 +1750,22 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 217,
-  "posted": 52,
+  "drafts": 200,
+  "posted": 44,
   "posts": 65,
-  "rate": 0.24,
-  "adopted_mult": 0.86,
-  "own_mult": 0.95,
+  "rate": 0.22,
+  "adopted_mult": 0.95,
+  "own_mult": 0.85,
   "lanes": {
    "정보": {
-    "drafts": 146,
-    "posted": 47,
-    "mult": 0.89
+    "drafts": 130,
+    "posted": 39,
+    "mult": 1.03
    },
    "시리즈": {
-    "drafts": 25,
+    "drafts": 24,
     "posted": 2,
-    "mult": 0.48
+    "mult": 0.77
    },
    "클립": {
     "drafts": 38,
@@ -1784,60 +1784,60 @@
    }
   },
   "corners": {
-   "news": {
-    "drafts": 87,
-    "posted": 30,
-    "mult": 1.03
-   },
-   "intro": {
-    "drafts": 26,
-    "posted": 3,
-    "mult": 3.65
-   },
-   "anniv": {
-    "drafts": 20,
-    "posted": 1,
-    "mult": 0.89
-   },
-   "meet": {
-    "drafts": 12,
-    "posted": 2,
-    "mult": 2.69
-   },
-   "spotlight": {
-    "drafts": 4,
-    "posted": 3,
-    "mult": 0.77
-   },
-   "mal": {
-    "drafts": 38,
-    "posted": 2,
-    "mult": 0.71
-   },
-   "song": {
-    "drafts": 8,
-    "posted": 6,
-    "mult": 0.77
-   },
-   "tteolgi": {
-    "drafts": 5,
-    "posted": 1,
-    "mult": 2.21
-   },
    "listen": {
     "drafts": 2,
     "posted": 1,
     "mult": 0.26
+   },
+   "intro": {
+    "drafts": 24,
+    "posted": 2,
+    "mult": 2.12
+   },
+   "anniv": {
+    "drafts": 18,
+    "posted": 0,
+    "mult": null
+   },
+   "mal": {
+    "drafts": 37,
+    "posted": 2,
+    "mult": 0.71
    },
    "tickets": {
     "drafts": 3,
     "posted": 1,
     "mult": 0.49
    },
+   "news": {
+    "drafts": 81,
+    "posted": 28,
+    "mult": 1.07
+   },
+   "meet": {
+    "drafts": 10,
+    "posted": 2,
+    "mult": 2.69
+   },
    "newalbums": {
     "drafts": 4,
     "posted": 2,
     "mult": 1.97
+   },
+   "song": {
+    "drafts": 7,
+    "posted": 5,
+    "mult": 0.85
+   },
+   "tteolgi": {
+    "drafts": 4,
+    "posted": 0,
+    "mult": null
+   },
+   "spotlight": {
+    "drafts": 2,
+    "posted": 1,
+    "mult": 0.77
    },
    "followup": {
     "drafts": 7,
@@ -1959,12 +1959,12 @@
   ]
  },
  "follow": {
-  "at": "2026-11-30T22:04+09:00",
+  "at": "2026-12-01T15:06+09:00",
   "d30": {
    "days": 30,
-   "follows": 10.7,
-   "unfollows": 11.5,
-   "net": -0.8
+   "follows": 10.3,
+   "unfollows": 11.4,
+   "net": -1.1
   },
   "weeks": [
    {
@@ -2018,15 +2018,15 @@
    },
    {
     "week": "2026-W48",
-    "follows": 29,
-    "unfollows": 51,
-    "net": -22,
-    "days": 6
+    "follows": 31,
+    "unfollows": 55,
+    "net": -24,
+    "days": 7
    }
   ],
   "feed": {
-   "n": 175,
-   "reach": 3055118,
+   "n": 174,
+   "reach": 3051601,
    "follows": 424,
    "per1k": 0.14
   },
@@ -2041,8 +2041,8 @@
    },
    {
     "kind": "갈래 모름",
-    "n": 24,
-    "reach": 1635707,
+    "n": 23,
+    "reach": 1632164,
     "follows": 222,
     "per1k": 0.14,
     "visits1k": 3.6
@@ -2050,7 +2050,7 @@
    {
     "kind": "기타",
     "n": 38,
-    "reach": 289094,
+    "reach": 289097,
     "follows": 38,
     "per1k": 0.13,
     "visits1k": 2.2
@@ -2058,7 +2058,7 @@
    {
     "kind": "발매·신보",
     "n": 43,
-    "reach": 110337,
+    "reach": 110351,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.9
@@ -2066,7 +2066,7 @@
    {
     "kind": "갈등·반응",
     "n": 22,
-    "reach": 327846,
+    "reach": 327855,
     "follows": 37,
     "per1k": 0.11,
     "visits1k": 2.4
@@ -2137,9 +2137,9 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.28,
+   "reels_per1k": 0.29,
    "feed_per1k": -0.01,
-   "base": 12.4,
+   "base": 12.0,
    "days": 59
   },
   "spikes": []
