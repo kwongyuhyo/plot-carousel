@@ -1126,12 +1126,224 @@
    },
    "corner_name": "그 말",
    "corner_no": 9
+  },
+  {
+   "source": {
+    "id": "claude:ord-3929b026",
+    "account": "@규효 공유 · @pinpage_official",
+    "url": "https://www.instagram.com/p/DgYwWxjk4q3/?img_index=2&knvt=MTQxZjJsajQ0ZHJwYw==",
+    "image": null,
+    "head": "〈슈퍼스타K〉 11년 만의 부활 — 2027년 하반기 방송, 12/1부터 지원자 모집",
+    "multiple": null,
+    "is_reel": true,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-02T02:19+09:00",
+   "key": "4f7dc8c4",
+   "by": "claude",
+   "subjects": [
+    "슈퍼스타K"
+   ],
+   "lane": "정보",
+   "editor": {
+    "grade": "A",
+    "kind": "정보",
+    "angle": "서인국·허각·버스커버스커를 낸 〈슈퍼스타K〉가 11년 만에 돌아온다 — 상금 3억·MAMA 데뷔 무대",
+    "why": "규효 맡기기 · Mnet 공식 발표(12/1) 기사형 소식 · 공식 티저 영상이 있어 숏폼도 가능"
+   },
+   "added": "claude",
+   "added_at": "2026-12-02T02:19+09:00",
+   "corner": "news",
+   "card": {
+    "form": "[카테고리]\nNews\n\n[캡션]\n〈슈퍼스타K〉가 11년 만에 돌아옵니다.\n\n2009년 첫 방송부터 2016년까지 여덟 시즌 동안 서인국, 허각, 존박, 버스커버스커, 로이킴(@roykimmusic) 같은 이름을 남긴 오디션인데요, Mnet은 새 시즌 〈슈퍼스타K: 새로운 기적을 노래하라〉를 2027년 하반기 방송을 목표로 준비하고 있습니다.\n\n제작진은 음악을 둘러싼 환경이 달라졌어도 \"사람의 목소리에는 그 무엇으로도 대체할 수 없는 힘이 있다\"고 믿는다며 다시 문을 여는 이유를 밝혔습니다.\n\n지원은 2027년 3월 31일까지 나이·성별·국적·장르 제한 없이 받습니다. 최종 우승자에게는 상금 3억 원과 '2027 MAMA AWARDS' 데뷔 무대 기회가 주어집니다.\n\n#PLOT #슈퍼스타K #슈스케 #엠넷 #마마어워즈\n\n[커버]\n소스: https://i.ibb.co/wNK8VNd6/f1993e297d1d.jpg\n제목: 슈퍼스타K가|11년 만에 돌아온다\n부제: 2027년 하반기 방송 · 3월 31일까지 지원자 모집\n출처: Mnet\n",
+    "caption": "〈슈퍼스타K〉가 11년 만에 돌아옵니다.\n\n2009년 첫 방송부터 2016년까지 여덟 시즌 동안 서인국, 허각, 존박, 버스커버스커, 로이킴(@roykimmusic) 같은 이름을 남긴 오디션인데요, Mnet은 새 시즌 〈슈퍼스타K: 새로운 기적을 노래하라〉를 2027년 하반기 방송을 목표로 준비하고 있습니다.\n\n제작진은 음악을 둘러싼 환경이 달라졌어도 \"사람의 목소리에는 그 무엇으로도 대체할 수 없는 힘이 있다\"고 믿는다며 다시 문을 여는 이유를 밝혔습니다.\n\n지원은 2027년 3월 31일까지 나이·성별·국적·장르 제한 없이 받습니다. 최종 우승자에게는 상금 3억 원과 '2027 MAMA AWARDS' 데뷔 무대 기회가 주어집니다.\n\n#PLOT #슈퍼스타K #슈스케 #엠넷 #마마어워즈",
+    "photos": [
+     {
+      "url": "https://i.ibb.co/wNK8VNd6/f1993e297d1d.jpg",
+      "credit": "Mnet",
+      "from": "https://i.ytimg.com/vi/48f1iMjhIW8/maxresdefault.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/MxkTN5jR/7b6e500762dd.jpg",
+      "credit": "Mnet",
+      "from": "https://wimg.heraldcorp.com/news/cms/2026/12/01/news-p.v1.20261201.0d5142a657b4403d8d07f216ea83348b_P1.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/Mk11nSFN/7974ce2c105f.jpg",
+      "credit": "Mnet",
+      "from": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high/21/2026/12/2026120109190468133_1.jpg"
+     },
+     {
+      "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/71968fbe45bff6eb2d17.jpg",
+      "credit": "멜론",
+      "kind": "앨범커버",
+      "from": "https://cdnimg.melon.co.kr/cm/album/images/020/17/466/2017466.jpg/melon/resize/1000/quality/90/optimize"
+     }
+    ],
+    "photo_pool": [
+     {
+      "url": "https://i.ibb.co/wNK8VNd6/f1993e297d1d.jpg",
+      "credit": "Mnet",
+      "from": "https://i.ytimg.com/vi/48f1iMjhIW8/maxresdefault.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/MxkTN5jR/7b6e500762dd.jpg",
+      "credit": "Mnet",
+      "from": "https://wimg.heraldcorp.com/news/cms/2026/12/01/news-p.v1.20261201.0d5142a657b4403d8d07f216ea83348b_P1.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/Mk11nSFN/7974ce2c105f.jpg",
+      "credit": "Mnet",
+      "from": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high/21/2026/12/2026120109190468133_1.jpg"
+     },
+     {
+      "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/71968fbe45bff6eb2d17.jpg",
+      "credit": "멜론",
+      "kind": "앨범커버",
+      "from": "https://cdnimg.melon.co.kr/cm/album/images/020/17/466/2017466.jpg/melon/resize/1000/quality/90/optimize"
+     }
+    ],
+    "shape": "단신",
+    "covers": [
+     {
+      "key": "A",
+      "hook": "Claude",
+      "title": "슈퍼스타K가|11년 만에 돌아온다",
+      "sub": "2027년 하반기 방송 · 3월 31일까지 지원자 모집"
+     },
+     {
+      "key": "B",
+      "hook": "다른 안",
+      "title": "서인국·허각을 낸|슈퍼스타K가 돌아온다",
+      "sub": "11년 만의 새 시즌"
+     },
+     {
+      "key": "C",
+      "hook": "다른 안",
+      "title": "우승하면 상금 3억,|슈스케 지원 시작",
+      "sub": "'2027 MAMA AWARDS' 데뷔 무대까지"
+     }
+    ],
+    "issues": [],
+    "confirm": [
+     "[검증] '11년 만'은 마이데일리 기준(2016 시즌→2027 방송) — 헤럴드뮤즈 제목은 '10년 만', 스타뉴스는 기간 언급 없음",
+     "클립 위험: 높음 — Mnet TV (공식 티저 31초 중 0:00-0:30)",
+     "표지 사진: 헤럴드뮤즈 기사 대표 사진(사진=Mnet 제공) — 키 비주얼이 맞는지 미리보기로 확인"
+    ],
+    "research": [
+     {
+      "title": "[공식]'슈퍼스타K' 내년 하반기 방송 확정..\"지원자 모집 시작\" (스타뉴스, 2026-12-01)",
+      "link": "https://www.starnewskorea.com/broadcast-show/2026/12/01/2026120109190468133"
+     },
+     {
+      "title": "10년만 부활한 '슈퍼스타K'‥오늘(1일) 지원자 모집 시작 (헤럴드뮤즈, 2026-12-01)",
+      "link": "https://www.heraldmuse.com/article/10954730"
+     },
+     {
+      "title": "서인국·허각 발굴한 '슈퍼스타K', 11년만 부활 (마이데일리 via 네이트, 2026-12-01)",
+      "link": "https://m.news.nate.com/view/20261201n09124"
+     },
+     {
+      "title": "[슈퍼스타K/티저] 새로운 기적을 노래하라 (Mnet TV, 2026-11-20)",
+      "link": "https://www.youtube.com/watch?v=48f1iMjhIW8"
+     },
+     {
+      "title": "[슈퍼스타K : 새로운 기적을 노래하라] 공개 모집 시작 (Mnet TV, 2026-12-01)",
+      "link": "https://www.youtube.com/watch?v=XuVwCRkTm8U"
+     }
+    ],
+    "by": "claude",
+    "preview": {
+     "slides": [
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/9fbcda653bd2cb36bd9b.jpg",
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/5e6f573daa2f146f01bb.jpg"
+     ],
+     "covers": {
+      "B": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/61e2d20b706c74c61212.jpg",
+      "C": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/92c7d82ac0c87cdf9131.jpg",
+      "A": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/9fbcda653bd2cb36bd9b.jpg"
+     },
+     "cvr": 2,
+     "at": "2026-12-02T02:20+09:00",
+     "v": {
+      "A": "d60aa629",
+      "B": "22f91406",
+      "C": "d706b5e3"
+     }
+    }
+   },
+   "shorts": {
+    "form": "[영상]\n카테고리: News\nURL: https://www.youtube.com/watch?v=48f1iMjhIW8\n구간: 0:00-0:30\n곡: 11년 만에 돌아온다\n아티스트: 슈퍼스타K가\n피처링:\n후킹: \n출처: Mnet TV\n자막: 자동",
+    "caption": "〈슈퍼스타K〉가 11년 만에 돌아옵니다.\n\nMnet이 공개한 새 시즌 〈슈퍼스타K: 새로운 기적을 노래하라〉의 티저인데요, '단 하나의 슈퍼스타를 찾기 위한 여정의 시작'을 알립니다. 2009년부터 2016년까지 서인국, 허각, 버스커버스커를 남긴 그 오디션이 2027년 하반기 다시 방송을 목표로 합니다.\n\n지원은 2027년 3월 31일까지, 나이·성별·국적·장르 제한 없이 받습니다. 우승자에게는 상금 3억 원과 '2027 MAMA AWARDS' 데뷔 무대 기회가 주어집니다.\n\n#PLOT #슈퍼스타K #슈스케 #엠넷 #마마어워즈",
+    "hooks": {
+     "A": "슈퍼스타K가 / 11년 만에 돌아온다",
+     "B": "우승하면 상금 3억에 / MAMA 데뷔 무대까지",
+     "C": "단 한 명의 슈퍼스타를 / 다시 찾기 시작했다"
+    },
+    "video": {
+     "url": "https://www.youtube.com/watch?v=48f1iMjhIW8",
+     "credit": "Mnet TV",
+     "range": [
+      0.0,
+      30.0
+     ]
+    },
+    "guided": {
+     "rec": "A",
+     "lint": []
+    },
+    "issues": [],
+    "confirm": [
+     "[검증] '11년 만'은 마이데일리 기준(2016 시즌→2027 방송) — 헤럴드뮤즈 제목은 '10년 만', 스타뉴스는 기간 언급 없음",
+     "클립 위험: 높음 — Mnet TV (공식 티저 31초 중 0:00-0:30)",
+     "표지 사진: 헤럴드뮤즈 기사 대표 사진(사진=Mnet 제공) — 키 비주얼이 맞는지 미리보기로 확인"
+    ],
+    "research": [
+     {
+      "title": "[공식]'슈퍼스타K' 내년 하반기 방송 확정..\"지원자 모집 시작\" (스타뉴스, 2026-12-01)",
+      "link": "https://www.starnewskorea.com/broadcast-show/2026/12/01/2026120109190468133"
+     },
+     {
+      "title": "10년만 부활한 '슈퍼스타K'‥오늘(1일) 지원자 모집 시작 (헤럴드뮤즈, 2026-12-01)",
+      "link": "https://www.heraldmuse.com/article/10954730"
+     },
+     {
+      "title": "서인국·허각 발굴한 '슈퍼스타K', 11년만 부활 (마이데일리 via 네이트, 2026-12-01)",
+      "link": "https://m.news.nate.com/view/20261201n09124"
+     },
+     {
+      "title": "[슈퍼스타K/티저] 새로운 기적을 노래하라 (Mnet TV, 2026-11-20)",
+      "link": "https://www.youtube.com/watch?v=48f1iMjhIW8"
+     },
+     {
+      "title": "[슈퍼스타K : 새로운 기적을 노래하라] 공개 모집 시작 (Mnet TV, 2026-12-01)",
+      "link": "https://www.youtube.com/watch?v=XuVwCRkTm8U"
+     }
+    ],
+    "thumb": "https://i.ytimg.com/vi/48f1iMjhIW8/maxresdefault.jpg",
+    "still": {
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/9f8604b71d6442d0f0a0.jpg",
+     "key": "48f1iMjhIW8@0.0"
+    },
+    "px": {
+     "vid": "48f1iMjhIW8",
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/f9c71220ed939c5429b5.mp4",
+     "off": 0.0,
+     "end": 30.0,
+     "full": 30.0
+    },
+    "prep": {
+     "status": "queued",
+     "at": "2026-12-02T02:20+09:00"
+    }
+   },
+   "corner_name": "소식"
   }
  ],
  "skipped": [],
  "corners": {
-  "week": "11/23~11/29",
-  "days_left": 6,
+  "week": "11/30~12/06",
+  "days_left": 5,
   "done": 0,
   "goal": 28,
   "corners": [
@@ -1201,7 +1413,7 @@
     "weekly": 6,
     "done": 0,
     "left": 6,
-    "need_today": 1,
+    "need_today": 2,
     "day": null,
     "next_no": 8,
     "drafts": 2,
@@ -1300,26 +1512,26 @@
     "need_today": 1,
     "day": null,
     "next_no": null,
-    "drafts": 1,
+    "drafts": 2,
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-11-24T16:02+09:00"
+  "at": "2026-12-02T02:20+09:00"
  },
  "queue": {
-  "next": "2026-11-24T17:02+09:00",
+  "next": "2026-12-02T08:00+09:00",
   "n": 0,
   "gap": 60,
-  "last": "2026-11-24T16:02+09:00"
+  "last": "2026-11-24T17:13+09:00"
  },
  "slots": {
-  "basis": 350,
+  "basis": 352,
   "card": [
    {
     "from": 18,
     "to": 21,
     "at": "19:30",
-    "mult": 1.93,
+    "mult": 1.92,
     "median": 1.05,
     "n": 66
    },
@@ -1335,9 +1547,9 @@
     "from": 15,
     "to": 18,
     "at": "16:30",
-    "mult": 1.44,
-    "median": 0.94,
-    "n": 36
+    "mult": 1.41,
+    "median": 0.9,
+    "n": 38
    }
   ],
   "shorts": [
@@ -1345,8 +1557,8 @@
     "from": 18,
     "to": 21,
     "at": "19:30",
-    "mult": 2.17,
-    "median": 1.31,
+    "mult": 2.24,
+    "median": 1.99,
     "n": 28
    },
    {
@@ -1354,7 +1566,7 @@
     "to": 18,
     "at": "16:30",
     "mult": 1.98,
-    "median": 2.25,
+    "median": 2.23,
     "n": 12
    },
    {
@@ -1368,10 +1580,10 @@
   ]
  },
  "factors": {
-  "first": 2.25,
+  "first": 2.23,
   "later": 1.25,
-  "n": 233,
-  "night": 0.81,
-  "at": "2026-11-23T19:41+09:00"
+  "n": 236,
+  "night": 0.82,
+  "at": "2026-11-30T19:56+09:00"
  }
 }
