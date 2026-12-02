@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-02T08:53+09:00",
+ "generated_at": "2026-12-02T14:17+09:00",
  "cycle_start": "2026-11-15",
  "next_credit": "2026-12-15",
  "credit": 100.0,
  "spent": 39.54,
- "today": 0.19,
- "per_day": 2.28,
- "calls": 5146,
+ "today": 0.2,
+ "per_day": 2.25,
+ "calls": 5176,
  "by": [
   {
    "name": "작성기 (Claude Code)",
@@ -30,7 +30,7 @@
   },
   {
    "name": "SPOTLIGHT",
-   "usd": 0.06
+   "usd": 0.07
   },
   {
    "name": "test_zz_key_once",
