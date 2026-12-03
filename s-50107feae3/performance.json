@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02 22:04 KST",
+ "generated_at": "2026-12-03 15:04 KST",
  "weeks": [
   {
    "week": "2026-W42",
@@ -81,14 +81,14 @@
   },
   {
    "week": "2026-W49",
-   "posts": 2,
-   "reach": 1903,
-   "saved": 1,
-   "shares": 49,
-   "followers": 3058,
-   "followers_delta": -9,
-   "reach_total": 52812,
-   "top": "https://www.instagram.com/p/DgHf81SPezD/"
+   "posts": 1,
+   "reach": 451,
+   "saved": 0,
+   "shares": 14,
+   "followers": 3050,
+   "followers_delta": -17,
+   "reach_total": 34553,
+   "top": "https://www.instagram.com/p/DgbwIgZlJPD/"
   }
  ],
  "kinds": [
@@ -103,29 +103,29 @@
   },
   {
    "kind": "갈등·반응",
-   "n": 34,
-   "weeks": 10,
-   "multiple": 1.24,
-   "low": 1.01,
+   "n": 33,
+   "weeks": 9,
+   "multiple": 1.17,
+   "low": 0.91,
    "high": 1.3,
-   "stable": true
+   "stable": false
   },
   {
    "kind": "기타",
-   "n": 98,
-   "weeks": 14,
-   "multiple": 1.06,
+   "n": 99,
+   "weeks": 15,
+   "multiple": 1.05,
    "low": 1.03,
-   "high": 1.11,
+   "high": 1.1,
    "stable": true
   },
   {
    "kind": "발매·신보",
-   "n": 86,
-   "weeks": 15,
-   "multiple": 0.96,
+   "n": 85,
+   "weeks": 14,
+   "multiple": 0.97,
    "low": 0.93,
-   "high": 0.99,
+   "high": 1.0,
    "stable": true
   },
   {
@@ -274,18 +274,11 @@
  ],
  "published": [
   {
-   "id": "DgHX1ybFJCz",
+   "id": "DgbwIgZlJPD",
    "week": "2026-W49",
-   "kind": "발매·신보",
-   "reach": 667,
-   "head": "빅뱅(@bigbang_official)이 '2026 MAMA AWARDS'에서 올해의 뮤직 비저너리를 받았습니다.\n\n이 상이 처음 생긴 2024"
-  },
-  {
-   "id": "DgHf81SPezD",
-   "week": "2026-W49",
-   "kind": "갈등·반응",
-   "reach": 1236,
-   "head": "래퍼 양홍원과 모델 원현주가 결혼식을 올린 지 한 달여 만에 이혼 소식을 전했습니다.\n\n원현주는 오늘(24일) 자신의 SNS에 \"현재 원만하게 "
+   "kind": "기타",
+   "reach": 451,
+   "head": "〈슈퍼스타K〉가 11년 만에 돌아옵니다.\n\n2009년 첫 방송부터 2016년까지 여덟 시즌 동안 서인국, 허각, 존박, 버스커버스커, 로이킴(@"
   },
   {
    "id": "DgHX1ybFJCz",
@@ -1672,14 +1665,21 @@
    "kind": "추천·모음",
    "reach": 8323,
    "head": "예능으로 먼저 알게 됐다면, 음악은 지금부터입니다.\n\n<쇼미더머니12>를 비롯해 〈래퍼 여친 구함〉까지 올해 정말 다양한 프로그램으로 우리 앞에"
+  },
+  {
+   "id": "Dc8LxwIv_Xg",
+   "week": "2026-W37",
+   "kind": "기타",
+   "reach": 20596,
+   "head": "빅나티(@bignaughtyboi)가 ‘폴킴(@pkalbum)의 남은밤’에 출연해서 스파이더맨에 대한 이야기를 했습니다.\n스파이더맨을 보고 펑펑"
   }
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-02 19:04 KST"
+  "daily": "2026-12-02 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-02T21:53:36+09:00",
+  "fetched_at": "2026-12-03T15:04:57+09:00",
   "posts": [
    {
     "t": "2026-12-02T13:59+09:00",
@@ -1715,32 +1715,32 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 179,
-  "posted": 34,
-  "posts": 44,
-  "rate": 0.19,
-  "adopted_mult": 1.02,
-  "own_mult": 0.64,
+  "drafts": 163,
+  "posted": 26,
+  "posts": 39,
+  "rate": 0.16,
+  "adopted_mult": 1.03,
+  "own_mult": 0.98,
   "lanes": {
    "정보": {
-    "drafts": 114,
-    "posted": 29,
-    "mult": 1.03
-   },
-   "시리즈": {
-    "drafts": 22,
-    "posted": 2,
-    "mult": 0.77
+    "drafts": 101,
+    "posted": 23,
+    "mult": 1.05
    },
    "클립": {
-    "drafts": 36,
-    "posted": 2,
-    "mult": 16.1
+    "drafts": 35,
+    "posted": 1,
+    "mult": 1.03
    },
    "재미": {
     "drafts": 6,
     "posted": 1,
     "mult": 1.0
+   },
+   "시리즈": {
+    "drafts": 20,
+    "posted": 1,
+    "mult": 0.86
    },
    "기타": {
     "drafts": 1,
@@ -1749,45 +1749,25 @@
    }
   },
   "corners": {
-   "newalbums": {
-    "drafts": 3,
-    "posted": 2,
-    "mult": 1.97
-   },
-   "tteolgi": {
-    "drafts": 4,
-    "posted": 1,
-    "mult": 1.03
-   },
    "news": {
-    "drafts": 70,
-    "posted": 21,
+    "drafts": 63,
+    "posted": 19,
     "mult": 1.05
-   },
-   "anniv": {
-    "drafts": 17,
-    "posted": 0,
-    "mult": null
-   },
-   "intro": {
-    "drafts": 23,
-    "posted": 1,
-    "mult": 0.6
-   },
-   "song": {
-    "drafts": 6,
-    "posted": 5,
-    "mult": 0.85
-   },
-   "spotlight": {
-    "drafts": 2,
-    "posted": 1,
-    "mult": 0.77
    },
    "mal": {
     "drafts": 34,
     "posted": 1,
-    "mult": 30.99
+    "mult": 1.03
+   },
+   "intro": {
+    "drafts": 22,
+    "posted": 1,
+    "mult": 0.6
+   },
+   "anniv": {
+    "drafts": 16,
+    "posted": 0,
+    "mult": null
    },
    "listen": {
     "drafts": 1,
@@ -1799,6 +1779,21 @@
     "posted": 1,
     "mult": 0.86
    },
+   "song": {
+    "drafts": 2,
+    "posted": 2,
+    "mult": 0.82
+   },
+   "tteolgi": {
+    "drafts": 3,
+    "posted": 0,
+    "mult": null
+   },
+   "spotlight": {
+    "drafts": 1,
+    "posted": 0,
+    "mult": null
+   },
    "tickets": {
     "drafts": 2,
     "posted": 0,
@@ -1808,6 +1803,11 @@
     "drafts": 7,
     "posted": 0,
     "mult": null
+   },
+   "newalbums": {
+    "drafts": 2,
+    "posted": 1,
+    "mult": 3.28
    },
    "lyric": {
     "drafts": 1,
@@ -1924,12 +1924,12 @@
   ]
  },
  "follow": {
-  "at": "2026-12-02T22:04+09:00",
+  "at": "2026-12-03T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 9.8,
-   "unfollows": 11.1,
-   "net": -1.3
+   "follows": 9.5,
+   "unfollows": 10.9,
+   "net": -1.4
   },
   "weeks": [
    {
@@ -1983,15 +1983,15 @@
    },
    {
     "week": "2026-W49",
-    "follows": 2,
-    "unfollows": 7,
-    "net": -5,
-    "days": 1
+    "follows": 7,
+    "unfollows": 14,
+    "net": -7,
+    "days": 2
    }
   ],
   "feed": {
    "n": 169,
-   "reach": 2742433,
+   "reach": 2742574,
    "follows": 373,
    "per1k": 0.14
   },
@@ -2006,16 +2006,16 @@
    },
    {
     "kind": "기타",
-    "n": 38,
-    "reach": 289097,
+    "n": 39,
+    "reach": 289567,
     "follows": 38,
     "per1k": 0.13,
     "visits1k": 2.2
    },
    {
     "kind": "갈래 모름",
-    "n": 21,
-    "reach": 1544221,
+    "n": 20,
+    "reach": 1543869,
     "follows": 199,
     "per1k": 0.13,
     "visits1k": 3.5
@@ -2023,7 +2023,7 @@
    {
     "kind": "발매·신보",
     "n": 43,
-    "reach": 110359,
+    "reach": 110368,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.9
@@ -2039,7 +2039,7 @@
    {
     "kind": "갈등·반응",
     "n": 19,
-    "reach": 106622,
+    "reach": 106636,
     "follows": 9,
     "per1k": 0.08,
     "visits1k": 2.3
@@ -2104,7 +2104,7 @@
   "reels": {
    "reels_per1k": 0.29,
    "feed_per1k": -0.0,
-   "base": 11.8,
+   "base": 11.7,
    "days": 59
   },
   "spikes": []
