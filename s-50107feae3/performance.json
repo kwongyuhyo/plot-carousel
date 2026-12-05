@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04 22:04 KST",
+ "generated_at": "2026-12-05 15:05 KST",
  "weeks": [
   {
    "week": "2026-W42",
@@ -1676,10 +1676,10 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-04 19:06 KST"
+  "daily": "2026-12-04 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-04T21:46:53+09:00",
+  "fetched_at": "2026-12-05T15:05:55+09:00",
   "posts": [
    {
     "t": "2026-12-02T13:59+09:00",
@@ -1710,32 +1710,32 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 145,
-  "posted": 15,
-  "posts": 20,
-  "rate": 0.1,
-  "adopted_mult": 1.09,
-  "own_mult": 1.15,
+  "drafts": 135,
+  "posted": 12,
+  "posts": 19,
+  "rate": 0.09,
+  "adopted_mult": 1.02,
+  "own_mult": 1.17,
   "lanes": {
-   "정보": {
-    "drafts": 87,
-    "posted": 14,
-    "mult": 1.13
-   },
-   "시리즈": {
-    "drafts": 18,
-    "posted": 0,
-    "mult": null
-   },
-   "재미": {
-    "drafts": 5,
-    "posted": 1,
-    "mult": 1.0
-   },
    "클립": {
     "drafts": 34,
     "posted": 0,
     "mult": null
+   },
+   "정보": {
+    "drafts": 79,
+    "posted": 11,
+    "mult": 1.03
+   },
+   "시리즈": {
+    "drafts": 17,
+    "posted": 0,
+    "mult": null
+   },
+   "재미": {
+    "drafts": 4,
+    "posted": 1,
+    "mult": 1.0
    },
    "기타": {
     "drafts": 1,
@@ -1744,33 +1744,23 @@
    }
   },
   "corners": {
-   "intro": {
-    "drafts": 19,
-    "posted": 1,
-    "mult": 0.6
-   },
-   "anniv": {
-    "drafts": 15,
+   "mal": {
+    "drafts": 33,
     "posted": 0,
     "mult": null
    },
    "news": {
-    "drafts": 54,
-    "posted": 12,
-    "mult": 1.1
+    "drafts": 49,
+    "posted": 10,
+    "mult": 1.02
    },
-   "spotlight": {
-    "drafts": 1,
-    "posted": 0,
-    "mult": null
-   },
-   "song": {
-    "drafts": 1,
+   "intro": {
+    "drafts": 17,
     "posted": 1,
-    "mult": 1.09
+    "mult": 0.6
    },
-   "mal": {
-    "drafts": 33,
+   "anniv": {
+    "drafts": 14,
     "posted": 0,
     "mult": null
    },
@@ -1914,12 +1904,12 @@
   ]
  },
  "follow": {
-  "at": "2026-12-04T22:04+09:00",
+  "at": "2026-12-05T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 9.3,
-   "unfollows": 10.6,
-   "net": -1.3
+   "follows": 8.9,
+   "unfollows": 10.4,
+   "net": -1.5
   },
   "weeks": [
    {
@@ -1973,15 +1963,15 @@
    },
    {
     "week": "2026-W49",
-    "follows": 9,
-    "unfollows": 21,
-    "net": -12,
-    "days": 3
+    "follows": 11,
+    "unfollows": 27,
+    "net": -16,
+    "days": 4
    }
   ],
   "feed": {
    "n": 163,
-   "reach": 2490838,
+   "reach": 2490870,
    "follows": 322,
    "per1k": 0.13
   },
@@ -1997,7 +1987,7 @@
    {
     "kind": "기타",
     "n": 37,
-    "reach": 286904,
+    "reach": 286911,
     "follows": 38,
     "per1k": 0.13,
     "visits1k": 2.2
@@ -2013,7 +2003,7 @@
    {
     "kind": "발매·신보",
     "n": 43,
-    "reach": 110373,
+    "reach": 110379,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.9
@@ -2029,7 +2019,7 @@
    {
     "kind": "갈등·반응",
     "n": 19,
-    "reach": 106651,
+    "reach": 106670,
     "follows": 9,
     "per1k": 0.08,
     "visits1k": 2.3
@@ -2093,15 +2083,15 @@
   ],
   "reels": {
    "reels_per1k": 0.3,
-   "feed_per1k": -0.0,
-   "base": 11.5,
+   "feed_per1k": 0.0,
+   "base": 11.3,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-12",
     "unfollows": 18,
-    "usual": 10.6,
+    "usual": 10.4,
     "posted": [
      "양홍원(yanghongwon)의 새 싱글 [오보] 수록곡 '화…"
     ]
