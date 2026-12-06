@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06 21:09 KST",
+ "generated_at": "2026-12-07 00:22 KST",
  "cards": [
   {
    "id": "01f1b76e",
@@ -383,87 +383,6 @@
    },
    "made_at": "2026-12-06T00:47+09:00",
    "expires": "2026-12-09T00:47+09:00"
-  },
-  {
-   "id": "1c5827d4",
-   "key": "issue:타블로:2026-12-04",
-   "kind": "issue",
-   "kind_label": "지금 이슈",
-   "who": [
-    "타블로"
-   ],
-   "origin": null,
-   "evidence": [
-    {
-     "from": "community",
-     "title": "힙합엘이 · 타블로의 드립력 ㄷㄷ...jpg",
-     "at": "2026-12-03 23:55 KST"
-    },
-    {
-     "from": "news",
-     "title": "기사 · 투컷, 디스랩 한 존박과 만남…재산 공개까지?",
-     "at": "2026-12-03 23:55 KST"
-    }
-   ],
-   "news": [
-    {
-     "title": "아이브, 이번엔 배틀그라운드로…에픽하이 타블로 지원사격",
-     "link": "https://www.tenasia.co.kr/article/2026120246894",
-     "summary": "에픽하이 타블로가 작사에 참여했다. 아이브(안유진, 가을, 레이, 장원영, 리즈, 이서)는 2일 오후 6시 신곡... 작사에는 에픽하이 타블로가 이름을 올렸다. 타인의 시선과 평가에 얽매이지 않고 자신이 선택한...",
-     "date": "2026-12-02",
-     "kind": "news"
-    },
-    {
-     "title": "아이브, 배틀그라운드 '레니게이드' 컴백..타블로 지원사격",
-     "link": "https://www.starnewskorea.com/music/2026/12/02/2026120213415941663",
-     "summary": "특히, 이번 곡에는 에픽하이의 타블로가 작사에 참여해 완성도를 높였다. 자신을 향한 비난을 가볍게 받아치고 타인의 평가보다 스스로의 가치를 믿고 나아가는 태도를 직설적이고 재치 있는 언어로 풀어내 곡의...",
-     "date": "2026-12-02",
-     "kind": "news"
-    },
-    {
-     "title": "아이브, 오늘(2일) PUBG 협업 신곡 'Renegade' 발매..타블로 참여",
-     "link": "http://www.osen.co.kr/article/G1112917690",
-     "summary": "이번 곡에는 에픽하이의 타블로가 작사에 참여해 완성도를 높였다. 자신을 향한 비난을 가볍게 받아치고 타인의 평가보다 스스로의 가치를 믿고 나아가는 태도를 직설적이고 재치 있는 언어로 풀어내 곡의...",
-     "date": "2026-12-02",
-     "kind": "news"
-    }
-   ],
-   "plans": [
-    {
-     "format": "오늘의 노래",
-     "corner": "song",
-     "title": "타블로가 쓴 Renegade 한 줄",
-     "angle": "아이브 'Renegade'에서 비난을 가볍게 받아치는 가사를, 타블로의 말맛이 드러나는 대목 하나로 짚습니다.",
-     "why": "12월 2일 발매된 이 곡에 타블로가 작사로 이름을 올렸습니다.",
-     "check": "인용할 가사 구절과 공식 가사 표기, 작사 크레딧."
-    },
-    {
-     "format": "반응 모음",
-     "corner": "followup",
-     "title": "타블로 드립력, 씬의 반응",
-     "angle": "힙합엘이의 '타블로의 드립력' 글을 출발점으로, 커뮤니티가 어떤 장면에 반응했는지 모아 정리합니다.",
-     "why": "12월 3일 밤 해당 글이 올라와 반응이 붙는 중입니다.",
-     "check": "자료엔 글 제목뿐입니다. 글이 가리키는 장면과 댓글 내용 확인."
-    },
-    {
-     "format": "털기 확장",
-     "corner": "tteolgi",
-     "title": "타블로 털기: 말과 가사",
-     "angle": "작사가로서의 타블로와 드립으로 회자되는 순간을 캐러셀 5~6장으로 묶습니다.",
-     "why": "신곡 작사 소식과 커뮤니티 화제가 같은 주에 겹쳤습니다.",
-     "check": "카드에 넣을 트리비아와 발언은 현재 자료에 없어 출처 확인 필요."
-    }
-   ],
-   "score": 7.5,
-   "preempt": {
-    "score": 2,
-    "mags_3d": 0,
-    "plot_days": 40,
-    "hot": true,
-    "line": "다른 매거진 3일 안 0곳 · PLOT 40일 전 다룸 · 지금 뜸"
-   },
-   "made_at": "2026-12-04T00:03+09:00",
-   "expires": "2026-12-07T00:03+09:00"
   },
   {
    "id": "8d893d2a",
@@ -996,6 +915,112 @@
    },
    "made_at": "2026-12-06T01:52+09:00",
    "expires": "2026-12-09T01:52+09:00"
+  },
+  {
+   "id": "c1111d08",
+   "key": "dev:drake:2026-12-06",
+   "kind": "dev",
+   "kind_label": "새 소식",
+   "who": [
+    "Drake"
+   ],
+   "origin": {
+    "head": "양홍원(@yanghongwon)이 스토리에 드레이크(Drake)의 'WNBA'를 올렸습니다",
+    "mult": 5.37,
+    "url": "https://www.instagram.com/p/DfL7kdkmfpI/",
+    "at": "2026-11-01T14:00+09:00"
+   },
+   "evidence": [
+    {
+     "from": "해외 매체 apnews.com",
+     "at": "2026-12-04T21:59+09:00",
+     "title": "Drake’s lawyer argues Kendrick Lamar’s ‘Not Like Us’ crossed a line"
+    },
+    {
+     "from": "해외 매체 hollywoodreporter.com",
+     "at": "2026-12-05T19:48+09:00",
+     "title": "Drake Fortnite Concert Sets Global Digital Concert Record With 19 Mill"
+    },
+    {
+     "from": "해외 매체 variety.com",
+     "at": "2026-12-06T01:43+09:00",
+     "title": "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for L"
+    },
+    {
+     "from": "해외 매체 billboard.com",
+     "at": "2026-11-30T16:34+09:00",
+     "title": "Who Ruled R&B and Hip-Hop in 2026? Drake, Michael Jackson & More Take "
+    },
+    {
+     "from": "해외 매체 billboard.com",
+     "at": "2026-12-03T21:44+09:00",
+     "title": "Can Drake Save His Lawsuit Over Kendrick Lamar’s ‘Not Like Us’? His La"
+    },
+    {
+     "from": "해외 매체 billboard.com",
+     "at": "2026-12-04T01:00+09:00",
+     "title": "Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert"
+    }
+   ],
+   "news": [
+    {
+     "title": "Drake Michigan St Basketball",
+     "link": "https://n.news.naver.com/mnews/article/077/0007259419?sid=104",
+     "summary": "Drake Michigan St Basketball Michigan State's Jordan Scott, bottom center, and Drake's Andrew Alia, left, and Justin Burns, right, and Michigan State's Cam Ward vie for a rebound during the first...",
+     "date": "2026-12-06",
+     "kind": "news"
+    },
+    {
+     "title": "Ethereum Researcher Justin Drake Says AI Could Weaken Cryptography Within...",
+     "link": "https://econotimes.com/Ethereum-Researcher-Justin-Drake-Says-AI-Could-Weaken-Cryptography-Within-Months-1782690",
+     "summary": "Ethereum Foundation researcher Justin Drake said artificial intelligence (AI) could expose non... The warning extends earlier EconoTimes coverage of Drake’s 2027-2028 risk window. It follows a...",
+     "date": "2026-12-03",
+     "kind": "news"
+    },
+    {
+     "title": "'캡틴 X' 드레이크 6일 '포트나이트' 챕터 7 마지막 이벤트에서 특별 공...",
+     "link": "https://gamefocus.co.kr/detail.php?number=181041",
+     "summary": "에픽게임즈의 배틀로얄 게임 '포트나이트'에 등장한 정체불명의 인물 '캡틴 X(Captain X)'가 뮤지션 드레이크(Drake)로 밝혀졌다. 드레이크는 12월 6일 오전 4시 열리는 챕터 7 피날레 이벤트 '시간 종료(Out of Time)'에 참여해...",
+     "date": "2026-12-04",
+     "kind": "news"
+    }
+   ],
+   "plans": [
+    {
+     "format": "털기 확장",
+     "corner": "tteolgi",
+     "title": "캡틴 X, 드레이크였습니다",
+     "angle": "정체불명의 '캡틴 X'가 드레이크로 밝혀지기까지, 포트나이트 콘서트의 결정적 순간을 5장으로 짚습니다.",
+     "why": "6일 챕터 7 피날레 공연이 1,900만 명 기록으로 보도됐습니다.",
+     "check": "'1,900만'의 집계 기준(동시 접속·누적)과 공연 시각은 원문 확인."
+    },
+    {
+     "format": "그 후",
+     "corner": "followup",
+     "title": "드레이크, 일주일의 기록",
+     "angle": "WNBA 스토리 이후의 소식을 시간순으로 잇습니다. 소송 공방, 포트나이트 발표, 공연 기록 순입니다.",
+     "why": "소송 기사와 게임 콘서트 기사가 같은 주에 겹쳐 나왔습니다.",
+     "check": "양홍원 스토리 게시일과 각 기사 날짜의 앞뒤 관계 확인."
+    },
+    {
+     "format": "관계도",
+     "corner": "followup",
+     "title": "소송으로 엮인 이름들",
+     "angle": "'Not Like Us'를 두고 드레이크 측 변호사가 선을 넘었다고 주장한 소송에 얽힌 이들을 정리합니다.",
+     "why": "변호사의 '선을 넘었다' 주장이 이번 주 보도됐습니다.",
+     "check": "소송 당사자와 쟁점은 AP·빌보드 원문으로 확인."
+    }
+   ],
+   "score": 6.69,
+   "preempt": {
+    "score": 2,
+    "mags_3d": 0,
+    "plot_days": 35,
+    "hot": true,
+    "line": "다른 매거진 3일 안 0곳 · PLOT 35일 전 다룸 · 지금 뜸"
+   },
+   "made_at": "2026-12-07T00:22+09:00",
+   "expires": "2026-12-10T00:22+09:00"
   }
  ]
 }
