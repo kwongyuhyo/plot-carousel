@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T15:28+09:00",
+ "generated_at": "2026-12-07T16:33+09:00",
  "cycle_start": "2026-11-15",
  "next_credit": "2026-12-15",
  "credit": 100.0,
  "spent": 41.07,
  "today": 0.17,
- "per_day": 1.82,
- "calls": 6446,
+ "per_day": 1.81,
+ "calls": 6447,
  "by": [
   {
    "name": "작성기 (Claude Code)",
