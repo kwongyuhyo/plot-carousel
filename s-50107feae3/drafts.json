@@ -2907,12 +2907,90 @@
    },
    "corner_name": "SPOTLIGHT",
    "corner_no": 4
+  },
+  {
+   "source": {
+    "id": "claude:ord-b43214e2",
+    "account": "@규효 공유 · @kpopburger_magazine",
+    "url": "https://www.instagram.com/reel/Dgox5tnBIbC/?dmpr=djFlY3VncTR5Mmpr",
+    "image": null,
+    "head": "리드머 전 편집장 강일권, 4.5점 이상·2점 미만은 필자 회의를 거친다고 직접 설명",
+    "multiple": null,
+    "is_reel": true,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-08T01:09+09:00",
+   "key": "3c431b39",
+   "by": "claude",
+   "subjects": [
+    "강일권"
+   ],
+   "lane": "클립",
+   "editor": {
+    "grade": "A",
+    "kind": "클립",
+    "angle": "리드머 전 편집장 강일권이 직접 밝힌 4.5점·1.5점이 나오는 과정",
+    "why": "블랙넛 디스 이후 리드머 평점이 화제인 가운데 당사자가 처음 점수 기준을 직접 설명한 회차"
+   },
+   "added": "claude",
+   "added_at": "2026-12-08T01:09+09:00",
+   "corner": "mal",
+   "shorts": {
+    "form": "[영상]\n카테고리: Feature\nURL: https://www.youtube.com/watch?v=kbTpqQKKMFg\n구간: 3:37-4:15\n곡: 직접 밝힌 점수 기준\n아티스트: 리드머 전 편집장이\n피처링:\n후킹: \n출처: On God Radio\n자막: 자동",
+    "caption": "리드머의 4.5점과 1.5점은 필자 한 사람이 혼자 정하지 않습니다.\n\n리드머 전 편집장 강일권(@kang_il_kwon)이 6일 공개된 〈On God Radio〉 17회에 나와 점수가 나오는 과정을 직접 설명했는데요, 4.5점 이상이나 2점 미만처럼 '자극적인 점수'는 필자들끼리 한 번 회의를 거친다고 합니다. 그렇다고 점수를 흥정하지는 않습니다. 1차 권한은 글을 쓴 필자에게 있고, 회의에서는 그 글이 개인 감정이 아닌 근거를 갖췄는지를 본다는 설명입니다.\n\n어떤 앨범은 리뷰가 올라오고 어떤 앨범은 빠지는 이유도 이 자리에서 나왔습니다. 강일권은 관계 때문에 리뷰를 거른다는 이야기와 달리, 실제로 글을 쓰는 필자가 서너 명뿐인 인력 부족 때문이라고 답했습니다.\n\n#PLOT #리드머 #강일권 #OnGodRadio #한국힙합",
+    "hooks": {
+     "A": "리드머 전 편집장이 / 직접 밝힌 점수 기준",
+     "B": "4.5점과 1.5점은 / 회의를 거쳐 나온다",
+     "C": "1.5점 리뷰에 대해 / 직접 답한 강일권"
+    },
+    "video": {
+     "url": "https://www.youtube.com/watch?v=kbTpqQKKMFg",
+     "credit": "On God Radio",
+     "range": [
+      217.0,
+      255.0
+     ]
+    },
+    "guided": {
+     "rec": "A",
+     "lint": []
+    },
+    "issues": [],
+    "confirm": [
+     "클립 위험: 중간 — On God Radio (웹 토크 · 38초)",
+     "구간 3:37-4:15 — '4.5점 이상은 클래식' 부터 '책임감은 있어야 되니까' 까지인지 눈으로 확인"
+    ],
+    "research": [
+     {
+      "title": "별점 1.5점 준 이유 (ft. 강일권) | On God Radio Vol.17",
+      "link": "https://www.youtube.com/watch?v=kbTpqQKKMFg"
+     }
+    ],
+    "thumb": "https://i.ytimg.com/vi/kbTpqQKKMFg/maxresdefault.jpg",
+    "still": {
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/63166f18410783becffc.jpg",
+     "key": "kbTpqQKKMFg@217.0"
+    },
+    "px": {
+     "vid": "kbTpqQKKMFg",
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/24197119d001ba376fa7.mp4",
+     "off": 172.0,
+     "end": 300.0,
+     "full": 2037.0
+    },
+    "prep": {
+     "status": "making",
+     "at": "2026-12-08T01:10+09:00"
+    }
+   },
+   "corner_name": "그 말",
+   "corner_no": 10
   }
  ],
  "skipped": [],
  "corners": {
-  "week": "11/30~12/06",
-  "days_left": 4,
+  "week": "12/07~12/13",
+  "days_left": 6,
   "done": 1,
   "goal": 28,
   "corners": [
@@ -2982,10 +3060,10 @@
     "weekly": 6,
     "done": 0,
     "left": 6,
-    "need_today": 2,
+    "need_today": 1,
     "day": null,
     "next_no": 8,
-    "drafts": 2,
+    "drafts": 3,
     "why": "방송·팟캐스트·라디오에서 씬 사람이 한 말 — 상위 릴스 대부분이 이 결"
    },
    {
@@ -3085,16 +3163,16 @@
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-03T22:30+09:00"
+  "at": "2026-12-08T01:10+09:00"
  },
  "queue": {
-  "next": "2026-12-03T22:32+09:00",
+  "next": "2026-12-08T08:00+09:00",
   "n": 0,
   "gap": 60,
-  "last": "2026-12-02T13:59+09:00"
+  "last": "2026-12-07T20:30+09:00"
  },
  "slots": {
-  "basis": 353,
+  "basis": 354,
   "card": [
    {
     "from": 18,
@@ -3126,16 +3204,16 @@
     "from": 18,
     "to": 21,
     "at": "19:30",
-    "mult": 2.24,
-    "median": 2.0,
-    "n": 28
+    "mult": 2.18,
+    "median": 1.56,
+    "n": 29
    },
    {
     "from": 15,
     "to": 18,
     "at": "16:30",
     "mult": 1.98,
-    "median": 2.23,
+    "median": 2.22,
     "n": 12
    },
    {
@@ -3153,6 +3231,6 @@
   "later": 1.25,
   "n": 236,
   "night": 0.82,
-  "at": "2026-11-30T19:56+09:00"
+  "at": "2026-12-07T19:59+09:00"
  }
 }
