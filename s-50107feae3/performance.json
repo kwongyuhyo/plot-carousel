@@ -1,18 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06 22:04 KST",
+ "generated_at": "2026-12-07 15:04 KST",
  "weeks": [
-  {
-   "week": "2026-W42",
-   "posts": 2,
-   "reach": 45409,
-   "saved": 43,
-   "shares": 1203,
-   "followers": 3122,
-   "followers_delta": 73,
-   "reach_total": 807899,
-   "top": "https://www.instagram.com/p/DeRU1FID52k/"
-  },
   {
    "week": "2026-W43",
    "posts": 18,
@@ -89,6 +78,17 @@
    "followers_delta": -17,
    "reach_total": 34553,
    "top": "https://www.instagram.com/p/DgbwIgZlJPD/"
+  },
+  {
+   "week": "2026-W50",
+   "posts": 1,
+   "reach": 525,
+   "saved": 0,
+   "shares": 14,
+   "followers": 3024,
+   "followers_delta": -26,
+   "reach_total": 32364,
+   "top": "https://www.instagram.com/p/DgbwIgZlJPD/"
   }
  ],
  "kinds": [
@@ -112,11 +112,11 @@
   },
   {
    "kind": "기타",
-   "n": 99,
-   "weeks": 15,
+   "n": 100,
+   "weeks": 16,
    "multiple": 1.05,
-   "low": 1.03,
-   "high": 1.1,
+   "low": 1.02,
+   "high": 1.08,
    "stable": true
   },
   {
@@ -273,6 +273,13 @@
   }
  ],
  "published": [
+  {
+   "id": "DgbwIgZlJPD",
+   "week": "2026-W50",
+   "kind": "기타",
+   "reach": 525,
+   "head": "〈슈퍼스타K〉가 11년 만에 돌아옵니다.\n\n2009년 첫 방송부터 2016년까지 여덟 시즌 동안 서인국, 허각, 존박, 버스커버스커, 로이킴(@"
+  },
   {
    "id": "DgbwIgZlJPD",
    "week": "2026-W49",
@@ -1665,21 +1672,14 @@
    "kind": "추천·모음",
    "reach": 8323,
    "head": "예능으로 먼저 알게 됐다면, 음악은 지금부터입니다.\n\n<쇼미더머니12>를 비롯해 〈래퍼 여친 구함〉까지 올해 정말 다양한 프로그램으로 우리 앞에"
-  },
-  {
-   "id": "Dc8LxwIv_Xg",
-   "week": "2026-W37",
-   "kind": "기타",
-   "reach": 20596,
-   "head": "빅나티(@bignaughtyboi)가 ‘폴킴(@pkalbum)의 남은밤’에 출연해서 스파이더맨에 대한 이야기를 했습니다.\n스파이더맨을 보고 펑펑"
   }
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-06 19:05 KST"
+  "daily": "2026-12-06 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-06T22:04:23+09:00",
+  "fetched_at": "2026-12-07T15:04:42+09:00",
   "posts": [
    {
     "t": "2026-12-02T13:59+09:00",
@@ -1710,25 +1710,25 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 125,
-  "posted": 10,
+  "drafts": 115,
+  "posted": 9,
   "posts": 14,
   "rate": 0.08,
-  "adopted_mult": 1.02,
-  "own_mult": 1.3,
+  "adopted_mult": 1.03,
+  "own_mult": 1.15,
   "lanes": {
    "정보": {
-    "drafts": 75,
-    "posted": 9,
-    "mult": 1.03
+    "drafts": 70,
+    "posted": 8,
+    "mult": 1.1
    },
-   "시리즈": {
-    "drafts": 16,
+   "클립": {
+    "drafts": 27,
     "posted": 0,
     "mult": null
    },
-   "클립": {
-    "drafts": 30,
+   "시리즈": {
+    "drafts": 14,
     "posted": 0,
     "mult": null
    },
@@ -1745,37 +1745,27 @@
   },
   "corners": {
    "news": {
-    "drafts": 44,
-    "posted": 9,
-    "mult": 1.0
-   },
-   "meet": {
-    "drafts": 8,
-    "posted": 0,
-    "mult": null
-   },
-   "tickets": {
-    "drafts": 2,
-    "posted": 0,
-    "mult": null
-   },
-   "anniv": {
-    "drafts": 13,
-    "posted": 0,
-    "mult": null
+    "drafts": 42,
+    "posted": 8,
+    "mult": 1.02
    },
    "mal": {
-    "drafts": 30,
-    "posted": 0,
-    "mult": null
-   },
-   "followup": {
-    "drafts": 7,
+    "drafts": 27,
     "posted": 0,
     "mult": null
    },
    "intro": {
-    "drafts": 16,
+    "drafts": 15,
+    "posted": 0,
+    "mult": null
+   },
+   "anniv": {
+    "drafts": 12,
+    "posted": 0,
+    "mult": null
+   },
+   "followup": {
+    "drafts": 6,
     "posted": 0,
     "mult": null
    },
@@ -1785,6 +1775,16 @@
     "mult": 3.28
    },
    "lyric": {
+    "drafts": 1,
+    "posted": 0,
+    "mult": null
+   },
+   "meet": {
+    "drafts": 7,
+    "posted": 0,
+    "mult": null
+   },
+   "tickets": {
     "drafts": 1,
     "posted": 0,
     "mult": null
@@ -1904,12 +1904,12 @@
   ]
  },
  "follow": {
-  "at": "2026-12-06T22:04+09:00",
+  "at": "2026-12-07T15:04+09:00",
   "d30": {
    "days": 30,
-   "follows": 8.5,
+   "follows": 8.2,
    "unfollows": 10.4,
-   "net": -1.9
+   "net": -2.2
   },
   "weeks": [
    {
@@ -1963,15 +1963,15 @@
    },
    {
     "week": "2026-W49",
-    "follows": 15,
-    "unfollows": 37,
-    "net": -22,
-    "days": 5
+    "follows": 18,
+    "unfollows": 49,
+    "net": -31,
+    "days": 6
    }
   ],
   "feed": {
    "n": 160,
-   "reach": 2223786,
+   "reach": 2223793,
    "follows": 280,
    "per1k": 0.13
   },
@@ -1987,7 +1987,7 @@
    {
     "kind": "기타",
     "n": 37,
-    "reach": 286931,
+    "reach": 286932,
     "follows": 38,
     "per1k": 0.13,
     "visits1k": 2.2
@@ -2003,7 +2003,7 @@
    {
     "kind": "발매·신보",
     "n": 43,
-    "reach": 110388,
+    "reach": 110390,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.9
@@ -2019,7 +2019,7 @@
    {
     "kind": "갈등·반응",
     "n": 19,
-    "reach": 106691,
+    "reach": 106695,
     "follows": 9,
     "per1k": 0.08,
     "visits1k": 2.3
@@ -2084,7 +2084,7 @@
   "reels": {
    "reels_per1k": 0.31,
    "feed_per1k": 0.0,
-   "base": 11.2,
+   "base": 10.9,
    "days": 59
   },
   "spikes": [
