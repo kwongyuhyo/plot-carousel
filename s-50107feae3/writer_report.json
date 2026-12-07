@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T02:25+09:00",
+ "generated_at": "2026-12-08T02:28+09:00",
  "range": [
   "2026-12-02",
   "2026-12-08"
@@ -10,15 +10,15 @@
   "2026-12-01"
  ],
  "cur": {
-  "drafts": 11,
+  "drafts": 12,
   "lanes": {
-   "정보": 8,
+   "정보": 9,
    "클립": 2,
    "재미": 1
   },
   "forms": {
    "캐러셀": 7,
-   "캐러셀+숏폼": 2,
+   "캐러셀+숏폼": 3,
    "숏폼": 2
   },
   "evaluated": 0,
@@ -30,19 +30,19 @@
   },
   "why_top": [],
   "published": 1,
-  "publish_rate": 0.09,
+  "publish_rate": 0.08,
   "reach_mult": [
    1.0
   ],
-  "verify_touched": 8,
+  "verify_touched": 9,
   "orders": {
-   "만듦": 11,
+   "만듦": 12,
    "못 만듦": 2
   },
-  "runs": 63,
+  "runs": 64,
   "run_fail": 0,
-  "avg_secs": 70,
-  "denied": 4,
+  "avg_secs": 72,
+  "denied": 5,
   "auto": {
    "올림": 0,
    "안 올림": 0
