@@ -3051,6 +3051,92 @@
    },
    "corner_name": "그 말",
    "corner_no": 10
+  },
+  {
+   "source": {
+    "id": "claude:ord-d81a86ec",
+    "account": "@규효 공유 · @outtakemusic",
+    "url": "https://www.instagram.com/p/DgpImCIkt1y/?knvt=cWYzM3I2YmwxaWJi",
+    "image": null,
+    "head": "강일권, 리드머 1.5점은 필자 회의를 거친다고 밝혀 (On God Radio Vol.17)",
+    "multiple": null,
+    "is_reel": true,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-08T02:21+09:00",
+   "key": "089431db",
+   "by": "claude",
+   "subjects": [
+    "강일권"
+   ],
+   "lane": "클립",
+   "editor": {
+    "grade": "A",
+    "kind": "클립",
+    "angle": "리드머 1.5점은 혼자 매긴 점수가 아니다 — 강일권이 직접 밝힌 별점 회의",
+    "why": "수퍼비 [before the m.s.g.a] 1.5점 논란 뒤 리드머 쪽 사람이 처음 기준을 말한 장면 · 매거진 여러 곳이 다루는 중"
+   },
+   "added": "claude",
+   "added_at": "2026-12-08T02:21+09:00",
+   "corner": "mal",
+   "shorts": {
+    "form": "[영상]\n카테고리: Issue\nURL: https://www.youtube.com/watch?v=kbTpqQKKMFg\n구간: 3:28-4:11\n곡: 리드머 별점의 기준\n아티스트: 강일권이 직접 밝힌\n피처링:\n후킹: \n출처: On God Radio and SPNS TV\n자막: 자동",
+    "caption": "리드머의 1.5점은 필자 혼자 매긴 점수가 아니었습니다.\n\n음악평론가 강일권(@kang_il_kwon)이 On God Radio Vol.17 에 나와 수퍼비(@originalgimchi) [before the m.s.g.a] 의 1.5점 리뷰를 두고 입을 열었는데요, 그 글은 자신이 쓴 리뷰가 아니라면서도 4.5점 이상이나 2점 미만의 점수는 필자들끼리 한 번 회의를 거친다고 설명했습니다.\n\n자극적인 점수인 만큼 개인 감정이나 근거 부족으로 내면 문제가 크다는 이유인데요, 그래도 1차 권한은 글을 쓴 필자에게 맡긴다고 덧붙였습니다. 엔터테인먼트라는 걸 인정하지만 \"책임감은 있어야\" 한다는 것이 그가 말한 기준입니다.\n\n이번 회차에는 과거 자신을 디스했던 블랙넛(@daiwoongkim)에 대한 이야기도 이어집니다. 전체 영상은 유튜브 On God Radio 에서 볼 수 있습니다.\n\n#PLOT #강일권 #리드머 #수퍼비 #온갓라디오",
+    "hooks": {
+     "A": "강일권이 직접 밝힌 / 리드머 별점의 기준",
+     "B": "리드머의 1.5점은 / 회의를 거쳐 나온다",
+     "C": "수퍼비 1.5점 논란에 / 입을 연 강일권"
+    },
+    "video": {
+     "url": "https://www.youtube.com/watch?v=kbTpqQKKMFg",
+     "credit": "On God Radio and SPNS TV",
+     "range": [
+      208.0,
+      251.0
+     ]
+    },
+    "guided": {
+     "rec": "A",
+     "lint": []
+    },
+    "issues": [],
+    "confirm": [
+     "클립 위험: 중간 — On God Radio and SPNS TV (웹 토크 · 3:28-4:11 43초)",
+     "리드머 원문 페이지(인증서 오류로 못 열림)에서 1.5점 표기 한 번 눈으로 확인"
+    ],
+    "research": [
+     {
+      "title": "별점 1.5점 준 이유 (ft. 강일권) | On God Radio Vol.17",
+      "link": "https://www.youtube.com/watch?v=kbTpqQKKMFg"
+     },
+     {
+      "title": "[리드머] 수퍼비 - before the m.s.g.a 평점 - 힙합엘이",
+      "link": "https://hiphople.com/kboard/33682125"
+     },
+     {
+      "title": "리드머 리뷰 — 수퍼비 - before the m.s.g.a",
+      "link": "http://m.rhythmer.net/src/magazine/review/view.php?n=21544&p=2"
+     }
+    ],
+    "thumb": "https://i.ytimg.com/vi/kbTpqQKKMFg/maxresdefault.jpg",
+    "still": {
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/bb836778318c3add5128.jpg",
+     "key": "kbTpqQKKMFg@208.0"
+    },
+    "px": {
+     "vid": "kbTpqQKKMFg",
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/f4d6ee9f681c434521e3.mp4",
+     "off": 163.0,
+     "end": 296.0,
+     "full": 2037.0
+    },
+    "prep": {
+     "status": "queued",
+     "at": "2026-12-08T02:23+09:00"
+    }
+   },
+   "corner_name": "그 말",
+   "corner_no": 11
   }
  ],
  "skipped": [],
@@ -3129,7 +3215,7 @@
     "need_today": 1,
     "day": null,
     "next_no": 8,
-    "drafts": 3,
+    "drafts": 4,
     "why": "방송·팟캐스트·라디오에서 씬 사람이 한 말 — 상위 릴스 대부분이 이 결"
    },
    {
@@ -3229,7 +3315,7 @@
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-08T01:12+09:00"
+  "at": "2026-12-08T02:23+09:00"
  },
  "queue": {
   "next": "2026-12-08T08:00+09:00",
