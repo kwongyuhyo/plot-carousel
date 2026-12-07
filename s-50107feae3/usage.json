@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T03:37+09:00",
+ "generated_at": "2026-12-07T09:03+09:00",
  "cycle_start": "2026-11-15",
  "next_credit": "2026-12-15",
  "credit": 100.0,
- "spent": 41.05,
- "today": 0.15,
- "per_day": 1.86,
- "calls": 6323,
+ "spent": 41.06,
+ "today": 0.17,
+ "per_day": 1.84,
+ "calls": 6415,
  "by": [
   {
    "name": "작성기 (Claude Code)",
@@ -22,7 +22,7 @@
   },
   {
    "name": "사진 DB",
-   "usd": 0.95
+   "usd": 0.96
   },
   {
    "name": "클립 고르기",
