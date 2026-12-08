@@ -3537,12 +3537,199 @@
     }
    },
    "corner_name": "소식"
+  },
+  {
+   "source": {
+    "id": "claude:ord-d3e54426",
+    "account": "@규효 공유 · @busan_mbcnews",
+    "url": "https://www.instagram.com/reel/De-rbaEtL87/?dmpr=aHczbXdoNXl2bnoz",
+    "image": null,
+    "head": "춤 때문에 문 닫았던 오방가르드, 다시 열었지만 이제는 앉아서 본다",
+    "multiple": null,
+    "is_reel": true,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-09T04:27+09:00",
+   "key": "10b9d8af",
+   "by": "claude",
+   "subjects": [
+    "오방가르드"
+   ],
+   "lane": "정보",
+   "editor": {
+    "grade": "A",
+    "kind": "정보",
+    "angle": "관객 춤으로 영업정지됐던 부산 오방가르드가 다시 문을 열었지만, 규정은 그대로라 앉아서 보는 공연으로",
+    "why": "규효 맡기기 · 부산 인디 거점의 재개장 — 문은 다시 열렸지만 '춤 금지'는 그대로라는 점이 각도"
+   },
+   "added": "claude",
+   "added_at": "2026-12-09T04:27+09:00",
+   "corner": "news",
+   "card": {
+    "form": "[카테고리]\nNews\n\n[캡션]\n관객이 춤을 췄다는 이유로 문을 닫았던 부산 라이브클럽 오방가르드가 다시 공연을 열고 있습니다.\n\n2018년 경성대·부경대 인근에 문을 연 오방가르드는 부산 인디 밴드들의 거점으로 불려 온 곳인데요, 지난 8월 공연 중 관객이 일어나 춤을 췄다는 이유로 2개월 영업정지 처분을 받았습니다. 일반음식점으로 등록된 곳에서는 식품위생법상 손님이 춤을 출 수 없기 때문입니다.\n\n두 달이 지나 문은 다시 열렸지만 규정은 그대로라, 이제 공연은 모두 앉아서 보는 방식으로 열립니다. 오방가르드는 SNS로 그동안 보내 준 응원에 고마움을 전하며, 공연 문화를 이어 가는 작은 라이브클럽들에 관심을 가져 달라고 부탁했습니다.\n\n지난달에는 최휘영 문화체육관광부 장관이 직접 이곳을 찾아 인디 음악인들을 만났고, 국회에는 9월 관객의 호응을 보장하자는 법 개정안들이 발의됐습니다. 무대 앞에서 다시 춤출 수 있을지는 이제 법이 답할 차례입니다.\n\n#PLOT #오방가르드 #부산인디 #라이브클럽 #인디밴드 #오방가르드법\n\n[커버]\n소스: https://i.ibb.co/h1TyVZj6/0354aa008bfa.jpg\n제목: 춤 금지는 그대로,|다시 문 연 오방가르드\n부제: 관객 춤으로 영업정지됐던 부산 라이브클럽, 이제는 앉아서 본다\n출처: 경향신문\n",
+    "caption": "관객이 춤을 췄다는 이유로 문을 닫았던 부산 라이브클럽 오방가르드가 다시 공연을 열고 있습니다.\n\n2018년 경성대·부경대 인근에 문을 연 오방가르드는 부산 인디 밴드들의 거점으로 불려 온 곳인데요, 지난 8월 공연 중 관객이 일어나 춤을 췄다는 이유로 2개월 영업정지 처분을 받았습니다. 일반음식점으로 등록된 곳에서는 식품위생법상 손님이 춤을 출 수 없기 때문입니다.\n\n두 달이 지나 문은 다시 열렸지만 규정은 그대로라, 이제 공연은 모두 앉아서 보는 방식으로 열립니다. 오방가르드는 SNS로 그동안 보내 준 응원에 고마움을 전하며, 공연 문화를 이어 가는 작은 라이브클럽들에 관심을 가져 달라고 부탁했습니다.\n\n지난달에는 최휘영 문화체육관광부 장관이 직접 이곳을 찾아 인디 음악인들을 만났고, 국회에는 9월 관객의 호응을 보장하자는 법 개정안들이 발의됐습니다. 무대 앞에서 다시 춤출 수 있을지는 이제 법이 답할 차례입니다.\n\n#PLOT #오방가르드 #부산인디 #라이브클럽 #인디밴드 #오방가르드법",
+    "photos": [
+     {
+      "url": "https://i.ibb.co/h1TyVZj6/0354aa008bfa.jpg",
+      "credit": "경향신문",
+      "from": "https://img.khan.co.kr/news/2026/11/19/news-p.v1.20261119.b12558956ed04c3e89e9fc0022ad3833_P1.jpg"
+     }
+    ],
+    "photo_pool": [
+     {
+      "url": "https://i.ibb.co/h1TyVZj6/0354aa008bfa.jpg",
+      "credit": "경향신문",
+      "from": "https://img.khan.co.kr/news/2026/11/19/news-p.v1.20261119.b12558956ed04c3e89e9fc0022ad3833_P1.jpg"
+     }
+    ],
+    "shape": "단신",
+    "covers": [
+     {
+      "key": "A",
+      "hook": "Claude",
+      "title": "춤 금지는 그대로,|다시 문 연 오방가르드",
+      "sub": "관객 춤으로 영업정지됐던 부산 라이브클럽, 이제는 앉아서 본다"
+     },
+     {
+      "key": "B",
+      "hook": "다른 안",
+      "title": "관객 춤에 영업정지된|오방가르드, 다시 열다",
+      "sub": "두 달 만의 재개장"
+     },
+     {
+      "key": "C",
+      "hook": "다른 안",
+      "title": "오방가르드가 돌아왔다|단, 전석 좌석으로",
+      "sub": "규정은 바뀌지 않았다"
+     }
+    ],
+    "issues": [],
+    "confirm": [
+     "클립 위험: 높음 — 부산MBC뉴스 (25초 단신 리포트 통째)",
+     "재개장 후 '전석 좌석·춤 금지' 운영은 경향신문 두 기사(10/29·11/19)로만 확인 — 오방가르드 인스타 공지로 한 번 더 볼 것 · 표지 사진은 경향신문 11/19 기사 대표 사진(장관 간담회 장면) — 문체부 배포 사진인지 확인"
+    ],
+    "research": [
+     {
+      "title": "관객 춤 췄다고 영업정지된 '인디 성지' 재개장 (부산MBC, 2026-10-26)",
+      "link": "https://www.youtube.com/watch?v=vcqXGc_cjhQ"
+     },
+     {
+      "title": "경향신문 (2026-10-29) — 영업정지 끝, 규정 그대로 '앉아서 보는 공연' 재개",
+      "link": "https://www.khan.co.kr/en/article/202610291739047"
+     },
+     {
+      "title": "경향신문 (2026-11-19) — 최휘영 장관 오방가르드 방문",
+      "link": "https://khan.co.kr/article/202611191831001"
+     },
+     {
+      "title": "한국경제 (2026-08-31) — 인디 밴드 공연하던 '오방가르드', 2개월간 영업정지",
+      "link": "https://www.hankyung.com/article/202608314196i"
+     },
+     {
+      "title": "오마이뉴스 (2026-09-15) — 춤췄다고 영업정지된 부산 클럽, 그 후",
+      "link": "https://www.ohmynews.com/NWS_Web/view/at_pg.aspx?CNTN_CD=A0003267245"
+     },
+     {
+      "title": "정책브리핑 보도사진 — 최휘영 장관 오방가르드 방문",
+      "link": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74423"
+     }
+    ],
+    "by": "claude",
+    "preview": {
+     "slides": [
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/3caaac3b8d1b3951f995.jpg",
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/f6963baf9bb55f76f1c2.jpg"
+     ],
+     "covers": {
+      "B": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/ec1c060ba89414e23a69.jpg",
+      "C": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/355864e65e56d26f4343.jpg",
+      "A": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/3caaac3b8d1b3951f995.jpg"
+     },
+     "cvr": 2,
+     "at": "2026-12-09T04:28+09:00",
+     "v": {
+      "A": "c08e8887",
+      "B": "0b770128",
+      "C": "513ca5c2"
+     }
+    }
+   },
+   "shorts": {
+    "form": "[영상]\n카테고리: News\nURL: https://www.youtube.com/watch?v=vcqXGc_cjhQ\n구간: 0:00-0:23\n곡: 오방가르드의 재개장\n아티스트: 춤 때문에 문 닫았던\n피처링:\n후킹: \n출처: 부산MBC뉴스\n자막: 자동",
+    "caption": "관객이 춤을 췄다는 이유로 영업정지됐던 부산 라이브클럽 오방가르드가 다시 문을 열었습니다.\n\n일반음식점으로 등록된 이곳은 지난 8월 손님이 춤을 췄다는 이유로 2개월 영업정지 처분을 받았는데요, 그 기간이 끝나고 공연이 다시 시작됐습니다. 다만 규정이 바뀌지 않아 지금은 모두 앉아서 보는 공연입니다.\n\n오방가르드는 SNS로 응원에 감사를 전하며 작은 라이브클럽들에 관심을 가져 달라고 부탁했습니다. 영상은 부산MBC 10월 26일 〈5시뉴스와경제〉 리포트입니다.\n\n#PLOT #오방가르드 #부산인디 #라이브클럽 #인디밴드",
+    "hooks": {
+     "A": "춤 때문에 문 닫았던 / 오방가르드의 재개장",
+     "B": "두 달 영업정지 끝에 / 다시 열린 인디 성지",
+     "C": "춤은 아직 금지지만 / 공연은 다시 시작됐다"
+    },
+    "video": {
+     "url": "https://www.youtube.com/watch?v=vcqXGc_cjhQ",
+     "credit": "부산MBC뉴스",
+     "range": [
+      0.0,
+      23.0
+     ]
+    },
+    "guided": {
+     "rec": "A",
+     "lint": []
+    },
+    "issues": [],
+    "confirm": [
+     "클립 위험: 높음 — 부산MBC뉴스 (25초 단신 리포트 통째)",
+     "재개장 후 '전석 좌석·춤 금지' 운영은 경향신문 두 기사(10/29·11/19)로만 확인 — 오방가르드 인스타 공지로 한 번 더 볼 것 · 표지 사진은 경향신문 11/19 기사 대표 사진(장관 간담회 장면) — 문체부 배포 사진인지 확인"
+    ],
+    "research": [
+     {
+      "title": "관객 춤 췄다고 영업정지된 '인디 성지' 재개장 (부산MBC, 2026-10-26)",
+      "link": "https://www.youtube.com/watch?v=vcqXGc_cjhQ"
+     },
+     {
+      "title": "경향신문 (2026-10-29) — 영업정지 끝, 규정 그대로 '앉아서 보는 공연' 재개",
+      "link": "https://www.khan.co.kr/en/article/202610291739047"
+     },
+     {
+      "title": "경향신문 (2026-11-19) — 최휘영 장관 오방가르드 방문",
+      "link": "https://khan.co.kr/article/202611191831001"
+     },
+     {
+      "title": "한국경제 (2026-08-31) — 인디 밴드 공연하던 '오방가르드', 2개월간 영업정지",
+      "link": "https://www.hankyung.com/article/202608314196i"
+     },
+     {
+      "title": "오마이뉴스 (2026-09-15) — 춤췄다고 영업정지된 부산 클럽, 그 후",
+      "link": "https://www.ohmynews.com/NWS_Web/view/at_pg.aspx?CNTN_CD=A0003267245"
+     },
+     {
+      "title": "정책브리핑 보도사진 — 최휘영 장관 오방가르드 방문",
+      "link": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74423"
+     }
+    ],
+    "thumb": "https://i.ytimg.com/vi/vcqXGc_cjhQ/maxresdefault.jpg",
+    "still": {
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/74c72fb14a424f3b0f73.jpg",
+     "key": "vcqXGc_cjhQ@0.0"
+    },
+    "px": {
+     "vid": "vcqXGc_cjhQ",
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/d87a6873b4fd425fd2e7.mp4",
+     "off": 0.0,
+     "end": 25.0,
+     "full": 25.0,
+     "chk": 1
+    },
+    "prep": {
+     "status": "queued",
+     "at": "2026-12-09T04:28+09:00"
+    }
+   },
+   "corner_name": "소식"
   }
  ],
  "skipped": [],
  "corners": {
   "week": "12/07~12/13",
-  "days_left": 6,
+  "days_left": 5,
   "done": 1,
   "goal": 28,
   "corners": [
@@ -3612,7 +3799,7 @@
     "weekly": 6,
     "done": 0,
     "left": 6,
-    "need_today": 1,
+    "need_today": 2,
     "day": null,
     "next_no": 8,
     "drafts": 4,
@@ -3711,14 +3898,14 @@
     "need_today": 1,
     "day": null,
     "next_no": null,
-    "drafts": 5,
+    "drafts": 6,
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-08T02:29+09:00"
+  "at": "2026-12-09T04:28+09:00"
  },
  "queue": {
-  "next": "2026-12-08T08:00+09:00",
+  "next": "2026-12-09T08:00+09:00",
   "n": 0,
   "gap": 60,
   "last": "2026-12-07T20:30+09:00"
@@ -3765,7 +3952,7 @@
     "to": 18,
     "at": "16:30",
     "mult": 1.98,
-    "median": 2.22,
+    "median": 2.21,
     "n": 12
    },
    {
