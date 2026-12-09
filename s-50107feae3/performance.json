@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08 22:04 KST",
+ "generated_at": "2026-12-09 15:04 KST",
  "weeks": [
   {
    "week": "2026-W43",
@@ -1676,10 +1676,10 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-08 19:04 KST"
+  "daily": "2026-12-08 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-08T21:57:58+09:00",
+  "fetched_at": "2026-12-09T15:04:54+09:00",
   "posts": [
    {
     "t": "2026-12-07T20:30+09:00",
@@ -1715,27 +1715,27 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 97,
-  "posted": 7,
-  "posts": 10,
-  "rate": 0.07,
-  "adopted_mult": 1.0,
-  "own_mult": 1.15,
+  "drafts": 86,
+  "posted": 3,
+  "posts": 9,
+  "rate": 0.03,
+  "adopted_mult": 0.87,
+  "own_mult": 1.03,
   "lanes": {
-   "정보": {
-    "drafts": 57,
-    "posted": 5,
-    "mult": 0.87
-   },
    "시리즈": {
-    "drafts": 13,
+    "drafts": 12,
     "posted": 0,
     "mult": null
    },
    "클립": {
-    "drafts": 23,
-    "posted": 1,
-    "mult": 9.26
+    "drafts": 22,
+    "posted": 0,
+    "mult": null
+   },
+   "정보": {
+    "drafts": 48,
+    "posted": 2,
+    "mult": 0.78
    },
    "재미": {
     "drafts": 3,
@@ -1749,30 +1749,20 @@
    }
   },
   "corners": {
-   "news": {
-    "drafts": 32,
-    "posted": 6,
-    "mult": 0.94
-   },
-   "followup": {
-    "drafts": 5,
-    "posted": 0,
-    "mult": null
-   },
    "anniv": {
-    "drafts": 11,
+    "drafts": 10,
     "posted": 0,
     "mult": null
    },
    "mal": {
-    "drafts": 23,
-    "posted": 1,
-    "mult": 9.26
-   },
-   "lyric": {
-    "drafts": 1,
+    "drafts": 22,
     "posted": 0,
     "mult": null
+   },
+   "news": {
+    "drafts": 26,
+    "posted": 3,
+    "mult": 0.87
    },
    "intro": {
     "drafts": 14,
@@ -1789,6 +1779,11 @@
     "posted": 0,
     "mult": null
    },
+   "followup": {
+    "drafts": 3,
+    "posted": 0,
+    "mult": null
+   },
    "tteolgi": {
     "drafts": 2,
     "posted": 0,
@@ -1802,58 +1797,6 @@
   },
   "repack": [],
   "recent": [
-   {
-    "day": "2026-11-11",
-    "lane": "정보",
-    "who": "아이브",
-    "repack": false,
-    "grade": "A",
-    "corner": "news",
-    "key": "959bea53",
-    "posted": "DfmfbYaoRK5",
-    "head": "아이브(@ivestarship)가 미국 빌보드의 메인 앨범 차트 '빌보드 200'에 처음 ",
-    "url": "https://www.instagram.com/p/DfmfbYaoRK5/",
-    "mult": 0.44
-   },
-   {
-    "day": "2026-11-11",
-    "lane": "정보",
-    "who": "존박",
-    "repack": false,
-    "grade": "A",
-    "corner": "news",
-    "key": "a15c90a8",
-    "posted": "DfmfNZekSdS",
-    "head": "존박(@johnparkgram)과 곽진언의 '맥도날드 랩'이 다른 사람의 이름으로 해외 음",
-    "url": "https://www.instagram.com/p/DfmfNZekSdS/",
-    "mult": 1.03
-   },
-   {
-    "day": "2026-11-11",
-    "lane": "정보",
-    "who": "양홍원",
-    "repack": false,
-    "grade": "A",
-    "corner": "news",
-    "key": "7c61ebb8",
-    "posted": "Dfo2q0aOWgc",
-    "head": "양홍원(yanghongwon)의 새 싱글 [오보] 수록곡 '화'의 후반부입니다.",
-    "url": "https://www.instagram.com/reel/Dfo2q0aOWgc/",
-    "mult": 3.28
-   },
-   {
-    "day": "2026-11-11",
-    "lane": "클립",
-    "who": "리센느",
-    "repack": false,
-    "grade": "A",
-    "corner": "mal",
-    "key": "c3abc298",
-    "posted": "DflkNzRClrt",
-    "head": "양홍원(yanghongwon)이 프로듀서 판다곰(Panda Gomm)과 함께한 싱글 [오보",
-    "url": "https://www.instagram.com/p/DflkNzRClrt/",
-    "mult": 9.26
-   },
    {
     "day": "2026-11-18",
     "lane": "재미",
@@ -1896,21 +1839,14 @@
   ]
  },
  "follow": {
-  "at": "2026-12-08T22:04+09:00",
+  "at": "2026-12-09T15:04+09:00",
   "d30": {
    "days": 30,
-   "follows": 7.6,
-   "unfollows": 10.1,
-   "net": -2.5
+   "follows": 6.9,
+   "unfollows": 9.9,
+   "net": -3.0
   },
   "weeks": [
-   {
-    "week": "2026-W42",
-    "follows": 113,
-    "unfollows": 97,
-    "net": 16,
-    "days": 7
-   },
    {
     "week": "2026-W43",
     "follows": 119,
@@ -1959,11 +1895,18 @@
     "unfollows": 56,
     "net": -37,
     "days": 7
+   },
+   {
+    "week": "2026-W50",
+    "follows": 4,
+    "unfollows": 5,
+    "net": -1,
+    "days": 1
    }
   ],
   "feed": {
    "n": 158,
-   "reach": 2140428,
+   "reach": 2140431,
    "follows": 267,
    "per1k": 0.12
   },
@@ -1979,7 +1922,7 @@
    {
     "kind": "기타",
     "n": 37,
-    "reach": 286942,
+    "reach": 286945,
     "follows": 38,
     "per1k": 0.13,
     "visits1k": 2.2
@@ -2074,16 +2017,16 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.32,
-   "feed_per1k": 0.01,
-   "base": 10.6,
+   "reels_per1k": 0.33,
+   "feed_per1k": 0.0,
+   "base": 10.4,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-12",
     "unfollows": 18,
-    "usual": 10.1,
+    "usual": 9.9,
     "posted": [
      "양홍원(yanghongwon)의 새 싱글 [오보] 수록곡 '화…"
     ]
