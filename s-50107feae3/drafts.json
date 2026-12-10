@@ -4174,14 +4174,233 @@
      }
     }
    },
+   "corner_name": "소식",
+   "scheduled": {
+    "at": "2026-12-11T08:00+09:00",
+    "cover": "A"
+   }
+  },
+  {
+   "source": {
+    "id": "claude:ord-547b1c67",
+    "account": "@규효 공유 · @kmq_mag",
+    "url": "https://www.instagram.com/reel/Dgw42IVPH7E/?cnvx=Zms4NTZseXMzdmh3",
+    "image": null,
+    "head": "양홍원, 식케이·릴 모쉬핏 'NO FUCKERY' 벌스에서 'Shout to AP, shout out to KC'",
+    "multiple": null,
+    "is_reel": true,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-11T04:03+09:00",
+   "key": "c177857f",
+   "by": "claude",
+   "subjects": [
+    "양홍원"
+   ],
+   "lane": "정보",
+   "editor": {
+    "grade": "A",
+    "kind": "정보",
+    "angle": "양홍원이 식케이·릴 모쉬핏 [ANTIHERO] 'NO FUCKERY' 벌스에서 AP와 KC를 한 줄에 불렀다",
+    "why": "규효 맡기기 · 다른 매거진 3곳이 다룬 화제 · 사생활 해석 대신 벌스와 두 레이블의 연결로"
+   },
+   "added": "claude",
+   "added_at": "2026-12-11T04:03+09:00",
+   "corner": "news",
+   "card": {
+    "form": "[카테고리]\nNews\n\n[캡션]\n양홍원(@yanghongwon)이 식케이(@younghotyellow94)와 릴 모쉬핏의 합작 앨범 [ANTIHERO]에 목소리를 보탰습니다.\n\n10일 공개된 수록곡 'NO FUCKERY'에 아라흔과 함께 피처링으로 참여했는데요, 벌스 끝자락에서 스윙스(@itsjustswings)의 이름을 꺼낸 뒤 \"Shout to AP, shout out to KC\"라고 외칩니다.\n\n자신이 몸담은 스윙스의 AP알케미와 식케이가 이끄는 KC를 한 줄에 나란히 세운 셈입니다.\n\n15곡이 담긴 [ANTIHERO]에는 박재범, 지코, 김하온, 비와이 등도 참여했습니다.\n\n#PLOT #양홍원 #식케이 #릴모쉬핏 #ANTIHERO #아라흔\n\n[커버]\n소스: https://i.ibb.co/XfsGL1MP/2ae5b4786350.jpg\n제목: 양홍원, 식케이 앨범에서|AP와 KC를 한 줄에\n부제: 식케이·릴 모쉬핏 [ANTIHERO] 'NO FUCKERY' 피처링\n출처: @yanghongwon\n",
+    "caption": "양홍원(@yanghongwon)이 식케이(@younghotyellow94)와 릴 모쉬핏의 합작 앨범 [ANTIHERO]에 목소리를 보탰습니다.\n\n10일 공개된 수록곡 'NO FUCKERY'에 아라흔과 함께 피처링으로 참여했는데요, 벌스 끝자락에서 스윙스(@itsjustswings)의 이름을 꺼낸 뒤 \"Shout to AP, shout out to KC\"라고 외칩니다.\n\n자신이 몸담은 스윙스의 AP알케미와 식케이가 이끄는 KC를 한 줄에 나란히 세운 셈입니다.\n\n15곡이 담긴 [ANTIHERO]에는 박재범, 지코, 김하온, 비와이 등도 참여했습니다.\n\n#PLOT #양홍원 #식케이 #릴모쉬핏 #ANTIHERO #아라흔",
+    "photos": [
+     {
+      "url": "https://i.ibb.co/XfsGL1MP/2ae5b4786350.jpg",
+      "credit": "@yanghongwon",
+      "from": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/932957148_18613936429068013_7469849020008690362_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DGT-wWWdz-QQ7kNvwESkt2g&_nc_oc=AdpNitHGaiU4je7aH6UW9qTdzh9psO7lvHSbErnRsBRAKzMLonC2i-aVtJ-ayHvtdEs&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_VB_xJSe4VNkVqFW0uMobQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWd5WvEqfOEbM_5v6p944y6-yOPB9mJpodRkweOQiDo4A&oe=6B208DCA"
+     },
+     {
+      "url": "https://i.ibb.co/BD94Bhs/6a0479f90ce0.jpg",
+      "credit": "@yanghongwon",
+      "from": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/7d08ee8c5c94fb74c946.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/6Rjh3gWz/493c627b17fa.jpg",
+      "credit": "@yanghongwon",
+      "from": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/dad513109cd662cda8bd.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/JjZZr78w/8d30b0e26608.jpg",
+      "credit": "@yanghongwon",
+      "kind": "화보",
+      "from": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/800065702_18593863249068013_7659673952264151381_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-ntux6Dc1qIQ7kNvwFRZA9M&_nc_oc=Adq6jwMWOz3t-pP-JMz5rQy55mlXm083uBIQCaQpp6Ros8HskniHfWRArFVPOhmhxPs&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&edm=AL-3X8kEAAAA&_nc_gid=bqPKa4OX_mXtYt9IMIrbtA&oh=00_AQPjNslESJmR5VdXwa8jcEMGsNlALf-UHFBumK5sCr0j1w&oe=6AD000D4"
+     }
+    ],
+    "photo_pool": [
+     {
+      "url": "https://i.ibb.co/XfsGL1MP/2ae5b4786350.jpg",
+      "credit": "@yanghongwon",
+      "from": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/932957148_18613936429068013_7469849020008690362_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DGT-wWWdz-QQ7kNvwESkt2g&_nc_oc=AdpNitHGaiU4je7aH6UW9qTdzh9psO7lvHSbErnRsBRAKzMLonC2i-aVtJ-ayHvtdEs&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_VB_xJSe4VNkVqFW0uMobQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWd5WvEqfOEbM_5v6p944y6-yOPB9mJpodRkweOQiDo4A&oe=6B208DCA"
+     },
+     {
+      "url": "https://i.ibb.co/BD94Bhs/6a0479f90ce0.jpg",
+      "credit": "@yanghongwon",
+      "from": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/7d08ee8c5c94fb74c946.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/6Rjh3gWz/493c627b17fa.jpg",
+      "credit": "@yanghongwon",
+      "from": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/dad513109cd662cda8bd.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/JjZZr78w/8d30b0e26608.jpg",
+      "credit": "@yanghongwon",
+      "kind": "화보",
+      "from": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/800065702_18593863249068013_7659673952264151381_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-ntux6Dc1qIQ7kNvwFRZA9M&_nc_oc=Adq6jwMWOz3t-pP-JMz5rQy55mlXm083uBIQCaQpp6Ros8HskniHfWRArFVPOhmhxPs&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&edm=AL-3X8kEAAAA&_nc_gid=bqPKa4OX_mXtYt9IMIrbtA&oh=00_AQPjNslESJmR5VdXwa8jcEMGsNlALf-UHFBumK5sCr0j1w&oe=6AD000D4"
+     }
+    ],
+    "shape": "단신",
+    "covers": [
+     {
+      "key": "A",
+      "hook": "Claude",
+      "title": "양홍원, 식케이 앨범에서|AP와 KC를 한 줄에",
+      "sub": "식케이·릴 모쉬핏 [ANTIHERO] 'NO FUCKERY' 피처링"
+     },
+     {
+      "key": "B",
+      "hook": "다른 안",
+      "title": "식케이·릴 모쉬핏 앨범에|올라탄 양홍원",
+      "sub": "'NO FUCKERY' (feat. 양홍원, 아라흔)"
+     },
+     {
+      "key": "C",
+      "hook": "다른 안",
+      "title": "양홍원이 외친|'AP, 그리고 KC'",
+      "sub": "식케이·릴 모쉬핏 [ANTIHERO]"
+     }
+    ],
+    "issues": [],
+    "confirm": [
+     "클립 위험: 낮음 — KC 케이씨 (레이블 공식 MV · 1:50-2:50 양홍원 벌스, 'Shout to AP, shout out to KC' 가 2:46~ 끝에 걸리는지 눈으로)",
+     "가사 속 '담배랑 바람' 등을 불륜 의혹 언급으로 읽는 해석(스포츠서울·kmq_mag)은 뺐습니다 — 소속사가 부인·고소 중인 의혹이고 이혼 사생활이라. 넣고 싶으면 말씀 주세요"
+    ],
+    "research": [
+     {
+      "title": "식케이 (Sik-K) x Lil Moshpit - NO FUCKERY (feat. 양홍원, 아라흔) [Official MV] — KC 케이씨",
+      "link": "https://www.youtube.com/watch?v=hIPb5B4_voA"
+     },
+     {
+      "title": "마이데일리 — 식케이·릴 모쉬핏, 협업 앨범 '안티히어로' 발매",
+      "link": "https://www.mydaily.co.kr/page/view/2026121010591702494"
+     },
+     {
+      "title": "국제뉴스 — 식케이·릴 모쉬핏, 새 앨범 선봬…박재범·지코·김하온 등 피처링",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777810"
+     },
+     {
+      "title": "힙합엘이 — 식케이 & 릴모쉬핏 합작 앨범 [ANTIHERO] 발매 (양홍원 등 참여)",
+      "link": "https://hiphople.com/kboard/33840663"
+     },
+     {
+      "title": "한국경제 — AP Alchemy 레이블 매니지먼트",
+      "link": "https://www.hankyung.com/amp/2023062014795"
+     },
+     {
+      "title": "The KMeal — Label Deep Dive: KC",
+      "link": "https://thekmeal.com/label-deep-dive-kc/"
+     }
+    ],
+    "by": "claude",
+    "preview": {
+     "slides": [
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/35f165d2f682d154ec4a.jpg",
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/23fd7f5d6926a5248628.jpg"
+     ],
+     "covers": {
+      "B": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/4ffb7f69383b9ce15666.jpg",
+      "C": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/d5fa4f2da96d61d3aee6.jpg",
+      "A": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/35f165d2f682d154ec4a.jpg"
+     },
+     "cvr": 2,
+     "at": "2026-12-11T04:03+09:00",
+     "v": {
+      "A": "9bf97c55",
+      "B": "0b3f7965",
+      "C": "29465119"
+     }
+    }
+   },
+   "shorts": {
+    "form": "[영상]\n카테고리: New Release!\nURL: https://www.youtube.com/watch?v=hIPb5B4_voA\n구간: 1:50-2:50\n곡: 올라탄 양홍원\n아티스트: 식케이·릴 모쉬핏 앨범에\n피처링:\n후킹: \n출처: KC 케이씨\n음원: 식케이, 릴 모쉬핏 - NO FUCKERY (Feat. 양홍원, 아라흔)\n가사: 자동",
+    "caption": "양홍원(@yanghongwon)이 식케이(@younghotyellow94)와 릴 모쉬핏의 합작 앨범 [ANTIHERO]에 목소리를 보탰습니다.\n\n10일 공개된 'NO FUCKERY' 뮤직비디오 속 양홍원의 벌스인데요, 끝자락에서 스윙스(@itsjustswings)의 이름을 꺼낸 뒤 \"Shout to AP, shout out to KC\"라고 외칩니다.\n\n자신이 몸담은 AP알케미와 식케이가 이끄는 KC를 한 줄에 나란히 세운 셈입니다. 곡에는 아라흔도 함께했습니다.\n\n#PLOT #양홍원 #식케이 #릴모쉬핏 #ANTIHERO #아라흔",
+    "hooks": {
+     "A": "식케이·릴 모쉬핏 앨범에 / 올라탄 양홍원",
+     "B": "AP와 KC를 / 한 줄에 부른 양홍원",
+     "C": "새벽 강변북로처럼 / 내달리는 양홍원의 랩"
+    },
+    "video": {
+     "url": "https://www.youtube.com/watch?v=hIPb5B4_voA",
+     "credit": "KC 케이씨",
+     "range": [
+      110.0,
+      170.0
+     ]
+    },
+    "guided": {
+     "rec": "A",
+     "lint": []
+    },
+    "issues": [],
+    "confirm": [
+     "클립 위험: 낮음 — KC 케이씨 (레이블 공식 MV · 1:50-2:50 양홍원 벌스, 'Shout to AP, shout out to KC' 가 2:46~ 끝에 걸리는지 눈으로)",
+     "가사 속 '담배랑 바람' 등을 불륜 의혹 언급으로 읽는 해석(스포츠서울·kmq_mag)은 뺐습니다 — 소속사가 부인·고소 중인 의혹이고 이혼 사생활이라. 넣고 싶으면 말씀 주세요"
+    ],
+    "research": [
+     {
+      "title": "식케이 (Sik-K) x Lil Moshpit - NO FUCKERY (feat. 양홍원, 아라흔) [Official MV] — KC 케이씨",
+      "link": "https://www.youtube.com/watch?v=hIPb5B4_voA"
+     },
+     {
+      "title": "마이데일리 — 식케이·릴 모쉬핏, 협업 앨범 '안티히어로' 발매",
+      "link": "https://www.mydaily.co.kr/page/view/2026121010591702494"
+     },
+     {
+      "title": "국제뉴스 — 식케이·릴 모쉬핏, 새 앨범 선봬…박재범·지코·김하온 등 피처링",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3777810"
+     },
+     {
+      "title": "힙합엘이 — 식케이 & 릴모쉬핏 합작 앨범 [ANTIHERO] 발매 (양홍원 등 참여)",
+      "link": "https://hiphople.com/kboard/33840663"
+     },
+     {
+      "title": "한국경제 — AP Alchemy 레이블 매니지먼트",
+      "link": "https://www.hankyung.com/amp/2023062014795"
+     },
+     {
+      "title": "The KMeal — Label Deep Dive: KC",
+      "link": "https://thekmeal.com/label-deep-dive-kc/"
+     }
+    ],
+    "thumb": "https://i.ytimg.com/vi/hIPb5B4_voA/maxresdefault.jpg",
+    "still": {
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/fb8851c0c4b079873cca.jpg",
+     "key": "hIPb5B4_voA@110.0"
+    },
+    "px": {
+     "vid": "hIPb5B4_voA",
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/bef7798f16c07436026f.mp4",
+     "off": 65.0,
+     "end": 215.0,
+     "full": 280.0,
+     "chk": 1
+    }
+   },
    "corner_name": "소식"
   }
  ],
  "skipped": [],
  "corners": {
   "week": "12/07~12/13",
-  "days_left": 4,
-  "done": 3,
+  "days_left": 3,
+  "done": 4,
   "goal": 28,
   "corners": [
    {
@@ -4238,7 +4457,7 @@
     "weekly": 7,
     "done": 0,
     "left": 7,
-    "need_today": 2,
+    "need_today": 3,
     "day": null,
     "next_no": 10,
     "drafts": 0,
@@ -4322,7 +4541,7 @@
     "weekly": 1,
     "done": 0,
     "left": 1,
-    "need_today": 0,
+    "need_today": 1,
     "day": 4,
     "next_no": 5,
     "drafts": 1,
@@ -4344,25 +4563,25 @@
     "key": "news",
     "name": "소식",
     "weekly": 4,
-    "done": 3,
-    "left": 1,
-    "need_today": 1,
+    "done": 4,
+    "left": 0,
+    "need_today": 0,
     "day": null,
     "next_no": null,
-    "drafts": 9,
+    "drafts": 10,
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-10T16:42+09:00"
+  "at": "2026-12-11T04:03+09:00"
  },
  "queue": {
-  "next": "2026-12-10T16:45+09:00",
-  "n": 0,
+  "next": "2026-12-11T09:00+09:00",
+  "n": 1,
   "gap": 60,
-  "last": "2026-12-09T20:30+09:00"
+  "last": "2026-12-10T20:30+09:00"
  },
  "slots": {
-  "basis": 356,
+  "basis": 357,
   "card": [
    {
     "from": 18,
@@ -4394,9 +4613,9 @@
     "from": 18,
     "to": 21,
     "at": "19:30",
-    "mult": 2.19,
-    "median": 1.64,
-    "n": 30
+    "mult": 2.13,
+    "median": 1.56,
+    "n": 31
    },
    {
     "from": 15,
