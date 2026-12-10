@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T04:04+09:00",
+ "generated_at": "2026-12-11T04:07+09:00",
  "range": [
   "2026-12-05",
   "2026-12-11"
@@ -33,12 +33,12 @@
   "reach_mult": [],
   "verify_touched": 1,
   "orders": {
-   "만듦": 7,
+   "만듦": 8,
    "못 만듦": 2
   },
-  "runs": 63,
+  "runs": 64,
   "run_fail": 0,
-  "avg_secs": 35,
+  "avg_secs": 38,
   "denied": 1,
   "auto": {
    "올림": 0,
