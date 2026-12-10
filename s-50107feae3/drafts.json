@@ -4055,13 +4055,133 @@
     }
    },
    "corner_name": "소식"
+  },
+  {
+   "source": {
+    "id": "claude:ord-10b30f96",
+    "account": "@규효 공유 · @hypebeastkr",
+    "url": "https://www.instagram.com/p/Dgv0qOYT_Lc/?lqvp=MWdkOWNhbGsyb2tvdw==",
+    "image": null,
+    "head": "Vevo, 출범한 날로부터 꼭 17년 만에 종료 발표",
+    "multiple": null,
+    "is_reel": false,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-10T16:42+09:00",
+   "key": "e6fb6f6c",
+   "by": "claude",
+   "subjects": [
+    "Vevo"
+   ],
+   "lane": "정보",
+   "editor": {
+    "grade": "A",
+    "kind": "정보",
+    "angle": "Vevo가 문을 연 날(2009.12.8)과 닫는다고 밝힌 날(2026.12.8)이 같다 — 꼭 17년",
+    "why": "규효 맡김 · 다른 매거진(@hypebeastkr·@hiptake_)도 다룬 화제, 기사형이라 표지 한 장 + 캡션"
+   },
+   "added": "claude",
+   "added_at": "2026-12-10T16:42+09:00",
+   "corner": "news",
+   "card": {
+    "form": "[카테고리]\nNews\n\n[캡션]\nVevo가 출범 17년 만에 사업을 접습니다.\n\nVevo는 2009년 12월 8일 뉴욕에서 문을 열었는데요, 출범 파티에서는 보노가 무대에 올라 Vevo를 만든 이들을 소개했고 애덤 램버트와 레이디 가가가 공연했습니다. 유니버설뮤직과 소니뮤직이 EMI와 함께 세운 합작으로 유튜브 위에서 출발했고, 2018년 자체 사이트와 앱을 닫은 뒤로는 주로 유튜브를 통해 운영돼 왔습니다.\n\n종료가 발표된 날은 2026년 12월 8일, 문을 연 날로부터 꼭 17년이 되는 날이었습니다.\n\n영업과 영상 운영은 2027년 1분기까지 소니뮤직과 유니버설뮤직이 나눠 넘겨받고, Vevo는 모든 아티스트의 영상을 공식 유튜브 채널에서 계속 볼 수 있다고 밝혔습니다.\n\n#PLOT #Vevo #베보 #유튜브 #뮤직비디오 #유니버설뮤직\n\n[커버]\n소스: https://i.ibb.co/Df4b64RG/a9a424ee139c.jpg\n제목: Vevo, 17년 만에|문을 닫는다\n부제: 문을 연 날과 같은 12월 8일에 종료 발표\n출처: Vevo\n",
+    "caption": "Vevo가 출범 17년 만에 사업을 접습니다.\n\nVevo는 2009년 12월 8일 뉴욕에서 문을 열었는데요, 출범 파티에서는 보노가 무대에 올라 Vevo를 만든 이들을 소개했고 애덤 램버트와 레이디 가가가 공연했습니다. 유니버설뮤직과 소니뮤직이 EMI와 함께 세운 합작으로 유튜브 위에서 출발했고, 2018년 자체 사이트와 앱을 닫은 뒤로는 주로 유튜브를 통해 운영돼 왔습니다.\n\n종료가 발표된 날은 2026년 12월 8일, 문을 연 날로부터 꼭 17년이 되는 날이었습니다.\n\n영업과 영상 운영은 2027년 1분기까지 소니뮤직과 유니버설뮤직이 나눠 넘겨받고, Vevo는 모든 아티스트의 영상을 공식 유튜브 채널에서 계속 볼 수 있다고 밝혔습니다.\n\n#PLOT #Vevo #베보 #유튜브 #뮤직비디오 #유니버설뮤직",
+    "photos": [
+     {
+      "url": "https://i.ibb.co/Df4b64RG/a9a424ee139c.jpg",
+      "credit": "Vevo",
+      "from": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Vevo.jpg?w=1200"
+     },
+     {
+      "url": "https://i.ibb.co/k2W1qSz4/5e25aa403569.jpg",
+      "credit": "Vevo",
+      "from": "https://www.androidheadlines.com/wp-content/uploads/2026/12/vevo-logo.jpg"
+     }
+    ],
+    "photo_pool": [
+     {
+      "url": "https://i.ibb.co/Df4b64RG/a9a424ee139c.jpg",
+      "credit": "Vevo",
+      "from": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Vevo.jpg?w=1200"
+     },
+     {
+      "url": "https://i.ibb.co/k2W1qSz4/5e25aa403569.jpg",
+      "credit": "Vevo",
+      "from": "https://www.androidheadlines.com/wp-content/uploads/2026/12/vevo-logo.jpg"
+     }
+    ],
+    "shape": "단신",
+    "covers": [
+     {
+      "key": "A",
+      "hook": "Claude",
+      "title": "Vevo, 17년 만에|문을 닫는다",
+      "sub": "문을 연 날과 같은 12월 8일에 종료 발표"
+     },
+     {
+      "key": "B",
+      "hook": "다른 안",
+      "title": "뮤직비디오 앞 그 로고|Vevo가 사라진다",
+      "sub": "2027년 1분기까지 단계적 종료"
+     },
+     {
+      "key": "C",
+      "hook": "다른 안",
+      "title": "문 연 날 꼭 17년 만에|Vevo가 닫는다",
+      "sub": "2009.12.8 → 2026.12.8"
+     }
+    ],
+    "issues": [],
+    "confirm": [
+     "숏폼 비움: 유튜브에 Vevo 공식 영상은 없고 해설 채널 영상뿐이라 쓰지 않았습니다",
+     "표지 사진: 기사 대표 사진(Vevo 로고)이 제대로 들어갔는지 미리보기로 확인"
+    ],
+    "research": [
+     {
+      "title": "Vice — Vevo Is Shutting Down After 17 Years",
+      "link": "https://www.vice.com/en/article/vevo-is-shutting-down-after-17-years-what-it-means-for-music-videos-on-youtube/"
+     },
+     {
+      "title": "Android Headlines — Vevo's Run as YouTube's Music Video Gatekeeper Is Coming to an End",
+      "link": "https://www.androidheadlines.com/2026/12/vevo-shutting-down-youtube-music-videos.html"
+     },
+     {
+      "title": "Wikipedia — Vevo",
+      "link": "https://en.wikipedia.org/wiki/Vevo"
+     },
+     {
+      "title": "BizBash — Vevo 출범 행사 (2009.12.8 뉴욕 Skylight Studios)",
+      "link": "https://www.bizbash.com/production-strategy/audiovisual-lighting/media-gallery/13476028/listing/749212"
+     }
+    ],
+    "by": "claude",
+    "preview": {
+     "slides": [
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/5e6eb1ffb200e8bca878.jpg",
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/bac3987a1f0e6a3232ec.jpg"
+     ],
+     "covers": {
+      "B": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/dd7a5cf57c0e37bdb400.jpg",
+      "C": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/cd97d099bd7cc2eb0038.jpg",
+      "A": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/5e6eb1ffb200e8bca878.jpg"
+     },
+     "cvr": 2,
+     "at": "2026-12-10T16:43+09:00",
+     "v": {
+      "A": "2ee95e94",
+      "B": "9a712b31",
+      "C": "26641dd7"
+     }
+    }
+   },
+   "corner_name": "소식"
   }
  ],
  "skipped": [],
  "corners": {
   "week": "12/07~12/13",
-  "days_left": 5,
-  "done": 1,
+  "days_left": 4,
+  "done": 3,
   "goal": 28,
   "corners": [
    {
@@ -4224,25 +4344,25 @@
     "key": "news",
     "name": "소식",
     "weekly": 4,
-    "done": 1,
-    "left": 3,
+    "done": 3,
+    "left": 1,
     "need_today": 1,
     "day": null,
     "next_no": null,
-    "drafts": 8,
+    "drafts": 9,
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-09T11:22+09:00"
+  "at": "2026-12-10T16:42+09:00"
  },
  "queue": {
-  "next": "2026-12-09T11:25+09:00",
+  "next": "2026-12-10T16:45+09:00",
   "n": 0,
   "gap": 60,
-  "last": "2026-12-07T20:30+09:00"
+  "last": "2026-12-09T20:30+09:00"
  },
  "slots": {
-  "basis": 354,
+  "basis": 356,
   "card": [
    {
     "from": 18,
@@ -4274,17 +4394,17 @@
     "from": 18,
     "to": 21,
     "at": "19:30",
-    "mult": 2.18,
-    "median": 1.56,
-    "n": 29
+    "mult": 2.19,
+    "median": 1.64,
+    "n": 30
    },
    {
     "from": 15,
     "to": 18,
     "at": "16:30",
-    "mult": 1.98,
-    "median": 2.21,
-    "n": 12
+    "mult": 1.92,
+    "median": 1.9,
+    "n": 13
    },
    {
     "from": 0,
