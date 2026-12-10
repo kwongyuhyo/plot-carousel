@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09 22:04 KST",
+ "generated_at": "2026-12-10 15:06 KST",
  "weeks": [
   {
    "week": "2026-W43",
@@ -81,14 +81,14 @@
   },
   {
    "week": "2026-W50",
-   "posts": 1,
-   "reach": 525,
-   "saved": 0,
-   "shares": 14,
-   "followers": 3024,
-   "followers_delta": -26,
-   "reach_total": 32364,
-   "top": "https://www.instagram.com/p/DgbwIgZlJPD/"
+   "posts": 3,
+   "reach": 1297,
+   "saved": 2,
+   "shares": 5,
+   "followers": 3016,
+   "followers_delta": -34,
+   "reach_total": 34501,
+   "top": "https://www.instagram.com/reel/DgpU6Msz5Df/"
   }
  ],
  "kinds": [
@@ -121,20 +121,20 @@
   },
   {
    "kind": "발매·신보",
-   "n": 85,
-   "weeks": 14,
-   "multiple": 0.97,
+   "n": 86,
+   "weeks": 15,
+   "multiple": 0.98,
    "low": 0.93,
    "high": 1.0,
-   "stable": true
+   "stable": false
   },
   {
    "kind": "공연·페스티벌",
-   "n": 47,
-   "weeks": 9,
-   "multiple": 0.8,
+   "n": 48,
+   "weeks": 10,
+   "multiple": 0.83,
    "low": 0.71,
-   "high": 0.86,
+   "high": 0.87,
    "stable": true
   }
  ],
@@ -274,11 +274,25 @@
  ],
  "published": [
   {
-   "id": "DgbwIgZlJPD",
+   "id": "DgpU6Msz5Df",
+   "week": "2026-W50",
+   "kind": "공연·페스티벌",
+   "reach": 607,
+   "head": "143번째 오늘의 노래 | 2026.12.07\n\n검정치마 조휴일은 2007년 한국에 들어와 쌈지 사운드페스티벌 '숨은 고수'에 지원했지만 막판에"
+  },
+  {
+   "id": "DguLO2iTDGI",
    "week": "2026-W50",
    "kind": "기타",
-   "reach": 525,
-   "head": "〈슈퍼스타K〉가 11년 만에 돌아옵니다.\n\n2009년 첫 방송부터 2016년까지 여덟 시즌 동안 서인국, 허각, 존박, 버스커버스커, 로이킴(@"
+   "reach": 335,
+   "head": "144번째 오늘의 노래 | 2026.12.08\n\n존 레논과 오노 요코의 ‘Happy Xmas (War Is Over)’는 노래보다 광고판이 먼저"
+  },
+  {
+   "id": "DguecdyTrDs",
+   "week": "2026-W50",
+   "kind": "발매·신보",
+   "reach": 355,
+   "head": "145번째 오늘의 노래 | 2026.12.09\n\n야마시타 타츠로의 '크리스마스 이브'는 1983년 앨범 [Melodies]에 실린 곡입니다.\n\n"
   },
   {
    "id": "DgbwIgZlJPD",
@@ -1658,28 +1672,14 @@
    "kind": "인물해부",
    "reach": 47243,
    "head": "2026년도 올해를 대표하는 아이돌을 뽑자면 단연 리센느인데요.\n\n리센느(@rescene_official) 안에서 웃음의 지분을 가장 크게 가져"
-  },
-  {
-   "id": "Dc5wCfmPPss",
-   "week": "2026-W37",
-   "kind": "갈등·반응",
-   "reach": 2504,
-   "head": "아이유가 컴백에 앞서 영상을 공개했습니다.\n\n아이유(@dlwlrma)가 9월 10일 오후 6시 새 디지털 싱글을 발매합니다. 소속사 이담엔터테인"
-  },
-  {
-   "id": "Dc5x8J7j-8I",
-   "week": "2026-W37",
-   "kind": "추천·모음",
-   "reach": 8323,
-   "head": "예능으로 먼저 알게 됐다면, 음악은 지금부터입니다.\n\n<쇼미더머니12>를 비롯해 〈래퍼 여친 구함〉까지 올해 정말 다양한 프로그램으로 우리 앞에"
   }
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-09 19:06 KST"
+  "daily": "2026-12-09 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-09T21:49:41+09:00",
+  "fetched_at": "2026-12-10T15:06:14+09:00",
   "posts": [
    {
     "t": "2026-12-09T20:30+09:00",
@@ -1715,32 +1715,32 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 86,
+  "drafts": 79,
   "posted": 3,
   "posts": 9,
-  "rate": 0.03,
+  "rate": 0.04,
   "adopted_mult": 0.87,
-  "own_mult": 1.3,
+  "own_mult": 1.15,
   "lanes": {
-   "시리즈": {
-    "drafts": 12,
-    "posted": 0,
-    "mult": null
-   },
-   "클립": {
-    "drafts": 22,
-    "posted": 0,
-    "mult": null
-   },
    "정보": {
-    "drafts": 48,
+    "drafts": 44,
     "posted": 2,
     "mult": 0.78
+   },
+   "클립": {
+    "drafts": 20,
+    "posted": 0,
+    "mult": null
    },
    "재미": {
     "drafts": 3,
     "posted": 1,
     "mult": 1.0
+   },
+   "시리즈": {
+    "drafts": 11,
+    "posted": 0,
+    "mult": null
    },
    "기타": {
     "drafts": 1,
@@ -1749,23 +1749,23 @@
    }
   },
   "corners": {
-   "anniv": {
-    "drafts": 10,
+   "intro": {
+    "drafts": 14,
     "posted": 0,
     "mult": null
    },
    "mal": {
-    "drafts": 22,
+    "drafts": 20,
     "posted": 0,
     "mult": null
    },
    "news": {
-    "drafts": 26,
+    "drafts": 22,
     "posted": 3,
     "mult": 0.87
    },
-   "intro": {
-    "drafts": 14,
+   "anniv": {
+    "drafts": 9,
     "posted": 0,
     "mult": null
    },
@@ -1839,12 +1839,12 @@
   ]
  },
  "follow": {
-  "at": "2026-12-09T22:04+09:00",
+  "at": "2026-12-10T15:06+09:00",
   "d30": {
    "days": 30,
-   "follows": 6.9,
-   "unfollows": 9.9,
-   "net": -3.0
+   "follows": 6.7,
+   "unfollows": 9.5,
+   "net": -2.8
   },
   "weeks": [
    {
@@ -1898,15 +1898,15 @@
    },
    {
     "week": "2026-W50",
-    "follows": 4,
-    "unfollows": 5,
-    "net": -1,
-    "days": 1
+    "follows": 6,
+    "unfollows": 10,
+    "net": -4,
+    "days": 2
    }
   ],
   "feed": {
    "n": 157,
-   "reach": 2036710,
+   "reach": 2036713,
    "follows": 248,
    "per1k": 0.12
   },
@@ -1922,7 +1922,7 @@
    {
     "kind": "기타",
     "n": 37,
-    "reach": 286946,
+    "reach": 286949,
     "follows": 38,
     "per1k": 0.13,
     "visits1k": 2.2
@@ -2017,16 +2017,16 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.33,
-   "feed_per1k": 0.0,
-   "base": 10.4,
+   "reels_per1k": 0.34,
+   "feed_per1k": 0.01,
+   "base": 9.8,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-12",
     "unfollows": 18,
-    "usual": 9.9,
+    "usual": 9.5,
     "posted": [
      "양홍원(yanghongwon)의 새 싱글 [오보] 수록곡 '화…"
     ]
