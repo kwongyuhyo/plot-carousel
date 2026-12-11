@@ -4806,7 +4806,7 @@
     }
    },
    "shorts": {
-    "form": "[영상]\n카테고리: Issue\nURL: https://www.youtube.com/watch?v=nmo1FY3vSyM\n구간: 2:55-3:25\n곡: 나온 'AI로 1등' 한 줄\n아티스트: 저스디스 새 벌스에\n피처링:\n후킹: \n출처: Sik K\n음원: 식케이, Lil Moshpit - CALL MY BLUFF (Feat. 팔로알토, 저스디스)\n가사: 자동",
+    "form": "[영상]\n카테고리: Issue\nURL: https://www.youtube.com/watch?v=nmo1FY3vSyM\n구간: 2:55-3:25\n곡: 나온 'AI로 1등' 한 줄\n아티스트: 저스디스 새 벌스에\n피처링:\n후킹: \n출처: Sik K\n음원: 식케이, Lil Moshpit - CALL MY BLUFF (Feat. 팔로알토, 저스디스)\n가사: 자동\n자막: 받음 st:1796968755272-e0aeb986",
     "caption": "저스디스(@thisisjusthis)가 새 벌스에서 AI 이야기를 꺼냈습니다.\n\n10일 발매된 식케이(@younghotyellow94)와 릴 모쉬핏의 합작 앨범 [ANTIHERO] 마지막 트랙 'CALL MY BLUFF'에서, 저스디스는 \"AI로 1등 하면 꿈꾸던 어른이겠냐\"라고 랩합니다.\n\n온라인에서는 이 구절이 지난달 29일 SBS 〈인기가요〉에서 1위에 오른 머무르(@meomuru_official)의 AI 곡 '꿈꾸던 어른이 되었나요?'를 떠올리게 한다는 이야기가 나왔는데요, 가사에 이름은 나오지 않고 저스디스 측도 따로 입장을 내지 않았습니다.\n\n#PLOT #저스디스 #식케이 #릴모쉬핏 #ANTIHERO #머무르",
     "hooks": {
      "A": "저스디스 새 벌스에 / 나온 'AI로 1등' 한 줄",
@@ -4867,8 +4867,69 @@
      "chk": 1
     },
     "prep": {
-     "status": "making",
-     "at": "2026-12-11T14:57+09:00"
+     "status": "ready",
+     "rid": "st:1796968755272-e0aeb986",
+     "n": 11,
+     "note": "자막 37줄 (받아쓰기 · 확인할 줄 4)",
+     "band": null,
+     "segs": [
+      {
+       "start": 0.0,
+       "end": 2.87,
+       "text": "먹었지 30% xp야 난 랩하는\n젊은 cocky version의"
+      },
+      {
+       "start": 2.87,
+       "end": 4.54,
+       "text": "John Leezy You\nneed more time in"
+      },
+      {
+       "start": 4.54,
+       "end": 6.63,
+       "text": "business class to\ntalk with me 아직도"
+      },
+      {
+       "start": 6.63,
+       "end": 9.72,
+       "text": "애들 밥살 공짜\n믹스했냐 AI로 1등하면"
+      },
+      {
+       "start": 9.72,
+       "end": 13.23,
+       "text": "꿈꾸던 어른이겠냐 내 입\n맞고 싶은 벽에 걸고서"
+      },
+      {
+       "start": 13.23,
+       "end": 15.68,
+       "text": "김정일 액자 아니면 SNS처럼 걷다"
+      },
+      {
+       "start": 15.68,
+       "end": 18.6,
+       "text": "박아라도 깨자 All around\nyou T -chatters"
+      },
+      {
+       "start": 18.6,
+       "end": 21.41,
+       "text": "big gappers 네가\n선택한 랩스 받아들여 네"
+      },
+      {
+       "start": 21.41,
+       "end": 23.75,
+       "text": "배가 침몰해도 I'm\nrockin' CCP다"
+      },
+      {
+       "start": 23.75,
+       "end": 26.6,
+       "text": "밟아버리지니 drip\n고맙블럽 넌 못 갈 클라셋 네"
+      },
+      {
+       "start": 26.6,
+       "end": 30.0,
+       "text": "케이스는 피리리지 I'm on\nfire 마치 2014 before"
+      }
+     ],
+     "at": "2026-12-11T14:59+09:00"
     }
    },
    "corner_name": "가사 속 이름"
@@ -5050,10 +5111,10 @@
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-11T14:57+09:00"
+  "at": "2026-12-11T14:59+09:00"
  },
  "queue": {
-  "next": "2026-12-11T14:59+09:00",
+  "next": "2026-12-11T15:01+09:00",
   "n": 0,
   "gap": 60,
   "last": "2026-12-11T08:00+09:00"
