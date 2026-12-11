@@ -4465,13 +4465,149 @@
     }
    },
    "corner_name": "소식"
+  },
+  {
+   "source": {
+    "id": "claude:ord-3de5cf11",
+    "account": "@규효 공유 · @wikitree",
+    "url": "https://www.instagram.com/p/DgyiqU_voZ0/?dmpr=MTl3ZmNmZGE1cTR3dA==",
+    "image": null,
+    "head": "2027 정규 예고 직후 인스타를 비운 아이유, 남은 건 'Unknown Person'",
+    "multiple": null,
+    "is_reel": false,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-11T13:24+09:00",
+   "key": "6e459657",
+   "by": "claude",
+   "subjects": [
+    "아이유"
+   ],
+   "lane": "정보",
+   "editor": {
+    "grade": "A",
+    "kind": "정보",
+    "angle": "정규 앨범을 직접 예고한 직후 피드를 비운 아이유 — 'Unknown Person' 한 줄과 '이제 몰아칠 거야'가 이어지는 컴백 신호",
+    "why": "3,336만 팔로워 계정 초기화 · 2027 정규 예고 직후 · 여러 매체가 동시에 다루는 화제"
+   },
+   "added": "claude",
+   "added_at": "2026-12-11T13:24+09:00",
+   "corner": "news",
+   "card": {
+    "form": "[카테고리]\nIssue\n\n[캡션]\n아이유(@dlwlrma)의 인스타그램 피드가 텅 비었습니다.\n\n3,336만 명이 팔로우하는 계정에서 기존 게시물과 프로필 사진이 모두 사라지고, 소개란에는 'Unknown Person' 한 줄만 남았는데요, 앞서 10일 공개된 멜론 연말결산 영상에서 아이유가 2027년 새 정규 앨범을 직접 예고한 터라 컴백 신호라는 해석이 나오고 있습니다.\n\n팬들에게 남긴 메시지 속 \"이제 몰아칠 거야\"라는 말도 다시 읽히고 있습니다. 온라인에서는 같은 날 남긴 메시지 일부 문장의 첫 글자를 세로로 읽으면 '아카이빙하자'가 된다는 이야기까지 나왔습니다.\n\n2021년 정규 5집 [LILAC] 이후 6년 만의 정규 앨범, 그 이야기가 빈 피드에서 시작될지 지켜볼 일입니다. 소속사 측은 아직 계정 변화에 대한 입장을 내지 않았습니다.\n\n#PLOT #아이유 #IU #정규앨범 #LILAC #컴백\n\n[커버]\n소스: https://i.ibb.co/JjDJv3Rt/8ec483b97a5c.jpg\n제목: '이제 몰아칠 거야'|아이유가 비운 피드\n부제: 2027년 정규 앨범 예고 직후\n출처: 헤럴드경제\n",
+    "caption": "아이유(@dlwlrma)의 인스타그램 피드가 텅 비었습니다.\n\n3,336만 명이 팔로우하는 계정에서 기존 게시물과 프로필 사진이 모두 사라지고, 소개란에는 'Unknown Person' 한 줄만 남았는데요, 앞서 10일 공개된 멜론 연말결산 영상에서 아이유가 2027년 새 정규 앨범을 직접 예고한 터라 컴백 신호라는 해석이 나오고 있습니다.\n\n팬들에게 남긴 메시지 속 \"이제 몰아칠 거야\"라는 말도 다시 읽히고 있습니다. 온라인에서는 같은 날 남긴 메시지 일부 문장의 첫 글자를 세로로 읽으면 '아카이빙하자'가 된다는 이야기까지 나왔습니다.\n\n2021년 정규 5집 [LILAC] 이후 6년 만의 정규 앨범, 그 이야기가 빈 피드에서 시작될지 지켜볼 일입니다. 소속사 측은 아직 계정 변화에 대한 입장을 내지 않았습니다.\n\n#PLOT #아이유 #IU #정규앨범 #LILAC #컴백",
+    "photos": [
+     {
+      "url": "https://i.ibb.co/JjDJv3Rt/8ec483b97a5c.jpg",
+      "credit": "헤럴드경제",
+      "from": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20260903.121ed6bf544e4aad9c4a7b6b39aa7acf_P1.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/HDs2RJx3/4535cda26070.jpg",
+      "credit": "뉴스와",
+      "from": "https://img.news-wa.com//img/upload/2026/12/11/NWC_20261211112141.jpg"
+     },
+     {
+      "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/5314c9cd4bada1027e47.jpg",
+      "credit": "멜론",
+      "kind": "앨범커버",
+      "from": "https://cdnimg.melon.co.kr/cm/album/images/022/08/448/2208448.jpg/melon/resize/1000/quality/90/optimize"
+     },
+     {
+      "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/5b1ae4c0d3ce37b63efe.jpg",
+      "credit": "멜론",
+      "kind": "앨범커버",
+      "from": "https://cdnimg.melon.co.kr/cm/album/images/026/46/282/2646282.jpg/melon/resize/1000/quality/90/optimize"
+     }
+    ],
+    "photo_pool": [
+     {
+      "url": "https://i.ibb.co/JjDJv3Rt/8ec483b97a5c.jpg",
+      "credit": "헤럴드경제",
+      "from": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20260903.121ed6bf544e4aad9c4a7b6b39aa7acf_P1.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/HDs2RJx3/4535cda26070.jpg",
+      "credit": "뉴스와",
+      "from": "https://img.news-wa.com//img/upload/2026/12/11/NWC_20261211112141.jpg"
+     },
+     {
+      "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/5314c9cd4bada1027e47.jpg",
+      "credit": "멜론",
+      "kind": "앨범커버",
+      "from": "https://cdnimg.melon.co.kr/cm/album/images/022/08/448/2208448.jpg/melon/resize/1000/quality/90/optimize"
+     },
+     {
+      "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/5b1ae4c0d3ce37b63efe.jpg",
+      "credit": "멜론",
+      "kind": "앨범커버",
+      "from": "https://cdnimg.melon.co.kr/cm/album/images/026/46/282/2646282.jpg/melon/resize/1000/quality/90/optimize"
+     }
+    ],
+    "shape": "단신",
+    "covers": [
+     {
+      "key": "A",
+      "hook": "Claude",
+      "title": "'이제 몰아칠 거야'|아이유가 비운 피드",
+      "sub": "2027년 정규 앨범 예고 직후"
+     },
+     {
+      "key": "B",
+      "hook": "다른 안",
+      "title": "아이유 인스타 초기화,|6년 만의 정규 신호?",
+      "sub": "소개란엔 'Unknown Person'"
+     },
+     {
+      "key": "C",
+      "hook": "다른 안",
+      "title": "게시물 다 지운 아이유,|소개란엔 한 줄만",
+      "sub": "2027년 정규 앨범 예고 직후"
+     }
+    ],
+    "issues": [],
+    "confirm": [
+     "숏폼 없음: 멜론 연말결산 원본 영상을 유튜브에서 찾지 못함 (재가공 채널 영상만 있어 쓰지 않음)",
+     "표지 사진: 헤럴드경제 대표 사진(행사 포토월 사진)이라 출처·사용 가능 여부 확인 — 사진 DB 아이유 앨범 커버 주소가 404라 본문 장 없이 표지 한 장으로 씀"
+    ],
+    "research": [
+     {
+      "title": "헤럴드경제 — '3336만 팔로워' 아이유 인스타 전격 삭제…컴백 신호탄?",
+      "link": "https://biz.heraldcorp.com/article/10966224"
+     },
+     {
+      "title": "뉴스와 — 아이유 인스타그램 초기화? 팬들 깜짝…이틀 전 남긴 메시지 보니",
+      "link": "https://www.news-wa.com/article/entertainment/celebrity-issue/2026/12/11/20261211500039"
+     }
+    ],
+    "by": "claude",
+    "preview": {
+     "slides": [
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/0f664792de90b88dd4f0.jpg",
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/c6f7a751d7100027b16a.jpg"
+     ],
+     "covers": {
+      "B": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/6d82623711455c01aa11.jpg",
+      "C": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/a7e60d0066f533c07529.jpg",
+      "A": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/0f664792de90b88dd4f0.jpg"
+     },
+     "cvr": 2,
+     "at": "2026-12-11T13:24+09:00",
+     "v": {
+      "A": "561e1443",
+      "B": "0726daf3",
+      "C": "60f54fea"
+     }
+    }
+   },
+   "corner_name": "소식"
   }
  ],
  "skipped": [],
  "corners": {
   "week": "12/07~12/13",
   "days_left": 3,
-  "done": 4,
+  "done": 5,
   "goal": 28,
   "corners": [
    {
@@ -4634,25 +4770,25 @@
     "key": "news",
     "name": "소식",
     "weekly": 4,
-    "done": 4,
+    "done": 5,
     "left": 0,
     "need_today": 0,
     "day": null,
     "next_no": null,
-    "drafts": 10,
+    "drafts": 11,
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-11T08:00+09:00"
+  "at": "2026-12-11T13:24+09:00"
  },
  "queue": {
-  "next": "2026-12-11T09:00+09:00",
+  "next": "2026-12-11T13:26+09:00",
   "n": 0,
   "gap": 60,
   "last": "2026-12-11T08:00+09:00"
  },
  "slots": {
-  "basis": 357,
+  "basis": 358,
   "card": [
    {
     "from": 18,
