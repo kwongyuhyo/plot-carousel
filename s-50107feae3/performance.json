@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10 22:04 KST",
+ "generated_at": "2026-12-11 15:05 KST",
  "weeks": [
   {
    "week": "2026-W43",
@@ -1676,11 +1676,16 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-10 19:06 KST"
+  "daily": "2026-12-10 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-10T21:35:34+09:00",
+  "fetched_at": "2026-12-11T14:59:39+09:00",
   "posts": [
+   {
+    "t": "2026-12-11T08:00+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "Vevo가 출범 17년 만에 사업을 접습니다."
+   },
    {
     "t": "2026-12-10T20:30+09:00",
     "type": "VIDEO",
@@ -1720,57 +1725,57 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 79,
+  "drafts": 71,
   "posted": 3,
-  "posts": 9,
+  "posts": 10,
   "rate": 0.04,
   "adopted_mult": 0.87,
   "own_mult": 1.0,
   "lanes": {
-   "정보": {
-    "drafts": 44,
-    "posted": 2,
-    "mult": 0.78
-   },
-   "클립": {
-    "drafts": 20,
-    "posted": 0,
-    "mult": null
-   },
-   "재미": {
-    "drafts": 3,
-    "posted": 1,
-    "mult": 1.0
-   },
-   "시리즈": {
-    "drafts": 11,
-    "posted": 0,
-    "mult": null
-   },
    "기타": {
     "drafts": 1,
     "posted": 0,
     "mult": null
+   },
+   "클립": {
+    "drafts": 18,
+    "posted": 0,
+    "mult": null
+   },
+   "정보": {
+    "drafts": 40,
+    "posted": 2,
+    "mult": 0.78
+   },
+   "시리즈": {
+    "drafts": 10,
+    "posted": 0,
+    "mult": null
+   },
+   "재미": {
+    "drafts": 2,
+    "posted": 1,
+    "mult": 1.0
    }
   },
   "corners": {
-   "intro": {
-    "drafts": 14,
-    "posted": 0,
-    "mult": null
-   },
-   "mal": {
-    "drafts": 20,
-    "posted": 0,
-    "mult": null
-   },
    "news": {
-    "drafts": 22,
+    "drafts": 20,
     "posted": 3,
     "mult": 0.87
    },
+   "mal": {
+    "drafts": 17,
+    "posted": 0,
+    "mult": null
+   },
+   "intro": {
+    "drafts": 12,
+    "posted": 0,
+    "mult": null
+   },
    "anniv": {
-    "drafts": 9,
+    "drafts": 8,
     "posted": 0,
     "mult": null
    },
@@ -1844,12 +1849,12 @@
   ]
  },
  "follow": {
-  "at": "2026-12-10T22:04+09:00",
+  "at": "2026-12-11T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 6.7,
-   "unfollows": 9.5,
-   "net": -2.8
+   "follows": 6.4,
+   "unfollows": 9.4,
+   "net": -3.0
   },
   "weeks": [
    {
@@ -1904,14 +1909,14 @@
    {
     "week": "2026-W50",
     "follows": 6,
-    "unfollows": 10,
-    "net": -4,
-    "days": 2
+    "unfollows": 16,
+    "net": -10,
+    "days": 3
    }
   ],
   "feed": {
-   "n": 157,
-   "reach": 2036714,
+   "n": 158,
+   "reach": 2036920,
    "follows": 248,
    "per1k": 0.12
   },
@@ -1934,8 +1939,8 @@
    },
    {
     "kind": "갈래 모름",
-    "n": 15,
-    "reach": 1193341,
+    "n": 16,
+    "reach": 1193547,
     "follows": 144,
     "per1k": 0.12,
     "visits1k": 2.8
@@ -2022,16 +2027,16 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.34,
+   "reels_per1k": 0.35,
    "feed_per1k": 0.01,
-   "base": 9.8,
+   "base": 9.1,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-12",
     "unfollows": 18,
-    "usual": 9.5,
+    "usual": 9.4,
     "posted": [
      "양홍원(yanghongwon)의 새 싱글 [오보] 수록곡 '화…"
     ]
