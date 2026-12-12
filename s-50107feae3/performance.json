@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11 22:04 KST",
+ "generated_at": "2026-12-12 15:05 KST",
  "weeks": [
   {
    "week": "2026-W43",
@@ -1676,10 +1676,10 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-11 19:06 KST"
+  "daily": "2026-12-11 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-11T21:28:06+09:00",
+  "fetched_at": "2026-12-12T14:54:49+09:00",
   "posts": [
    {
     "t": "2026-12-11T20:30+09:00",
@@ -1730,18 +1730,13 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 71,
+  "drafts": 70,
   "posted": 3,
   "posts": 11,
   "rate": 0.04,
   "adopted_mult": 0.87,
   "own_mult": 1.0,
   "lanes": {
-   "기타": {
-    "drafts": 1,
-    "posted": 0,
-    "mult": null
-   },
    "클립": {
     "drafts": 18,
     "posted": 0,
@@ -1764,11 +1759,6 @@
    }
   },
   "corners": {
-   "news": {
-    "drafts": 20,
-    "posted": 3,
-    "mult": 0.87
-   },
    "mal": {
     "drafts": 17,
     "posted": 0,
@@ -1783,6 +1773,11 @@
     "drafts": 8,
     "posted": 0,
     "mult": null
+   },
+   "news": {
+    "drafts": 19,
+    "posted": 3,
+    "mult": 0.87
    },
    "meet": {
     "drafts": 7,
@@ -1854,11 +1849,11 @@
   ]
  },
  "follow": {
-  "at": "2026-12-11T22:04+09:00",
+  "at": "2026-12-12T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 6.4,
-   "unfollows": 9.4,
+   "follows": 6.1,
+   "unfollows": 9.1,
    "net": -3.0
   },
   "weeks": [
@@ -1913,31 +1908,23 @@
    },
    {
     "week": "2026-W50",
-    "follows": 6,
-    "unfollows": 16,
+    "follows": 11,
+    "unfollows": 21,
     "net": -10,
-    "days": 3
+    "days": 4
    }
   ],
   "feed": {
-   "n": 157,
-   "reach": 2017011,
-   "follows": 246,
+   "n": 155,
+   "reach": 1979268,
+   "follows": 234,
    "per1k": 0.12
   },
   "kinds": [
    {
-    "kind": "인물해부",
-    "n": 11,
-    "reach": 200174,
-    "follows": 30,
-    "per1k": 0.15,
-    "visits1k": 3.6
-   },
-   {
     "kind": "기타",
     "n": 36,
-    "reach": 266920,
+    "reach": 266923,
     "follows": 36,
     "per1k": 0.13,
     "visits1k": 2.2
@@ -1945,7 +1932,7 @@
    {
     "kind": "갈래 모름",
     "n": 16,
-    "reach": 1193668,
+    "reach": 1193736,
     "follows": 144,
     "per1k": 0.12,
     "visits1k": 2.8
@@ -1959,9 +1946,17 @@
     "visits1k": 2.9
    },
    {
+    "kind": "인물해부",
+    "n": 10,
+    "reach": 163794,
+    "follows": 18,
+    "per1k": 0.11,
+    "visits1k": 3.3
+   },
+   {
     "kind": "공연·페스티벌",
-    "n": 30,
-    "reach": 137684,
+    "n": 29,
+    "reach": 136250,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
@@ -2032,16 +2027,16 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.35,
+   "reels_per1k": 0.36,
    "feed_per1k": 0.01,
-   "base": 9.1,
+   "base": 8.7,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-12",
     "unfollows": 18,
-    "usual": 9.4,
+    "usual": 9.1,
     "posted": [
      "양홍원(yanghongwon)의 새 싱글 [오보] 수록곡 '화…"
     ]
