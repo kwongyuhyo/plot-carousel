@@ -5140,7 +5140,7 @@
     }
    },
    "shorts": {
-    "form": "[영상]\n카테고리: Feature\nURL: https://www.youtube.com/watch?v=TQLVa3iVtTw\n구간: 0:05-0:45\n곡: 바탕엔 다비치가 있다\n아티스트: 지코와 함께한 타이틀곡\n피처링:\n후킹: \n출처: Sik K\n음원: 식케이, Lil Moshpit - OK OK OK (Feat. ZICO)\n가사: 자동",
+    "form": "[영상]\n카테고리: Feature\nURL: https://www.youtube.com/watch?v=TQLVa3iVtTw\n구간: 0:05-0:45\n곡: 바탕엔 다비치가 있다\n아티스트: 지코와 함께한 타이틀곡\n피처링:\n후킹: \n출처: Sik K\n음원: 식케이, Lil Moshpit - OK OK OK (Feat. ZICO)\n가사: 자동\n자막: 받음 st:1797074777867-50f43b06",
     "caption": "식케이(@younghotyellow94)와 릴 모쉬핏의 타이틀곡 'OK OK OK'에는 다비치가 들어 있습니다.\n\n10일 발매된 합작 앨범 [ANTIHERO]의 이 곡은 지코(@woozico0914)가 피처링했는데요, 앨범 소개에 적힌 크레딧을 보면 다비치의 'My Man'을 샘플로 썼습니다.\n\n앨범에는 이 곡 말고도 걸프렌즈·DEAN·크러쉬(@crush9244)·클래지콰이·키라라의 노래가 샘플로 쓰였습니다. 가요를 뒤집어 온 두 사람의 방식이 이번에도 이어집니다.\n\n#PLOT #식케이 #릴모쉬핏 #지코 #다비치 #ANTIHERO",
     "hooks": {
      "A": "지코와 함께한 타이틀곡 / 바탕엔 다비치가 있다",
@@ -5196,8 +5196,124 @@
      "chk": 1
     },
     "prep": {
-     "status": "making",
-     "at": "2026-12-12T20:25+09:00"
+     "status": "ready",
+     "rid": "st:1797074777867-50f43b06",
+     "n": 22,
+     "note": "🎤 가사 41줄 (가사 영상 「알파」에서 · 소리 맞춤 0.94)",
+     "band": null,
+     "segs": [
+      {
+       "start": 0.25,
+       "end": 3.0,
+       "text": "Shutting it down"
+      },
+      {
+       "start": 3.0,
+       "end": 5.5,
+       "text": "Too much money"
+      },
+      {
+       "start": 5.5,
+       "end": 7.0,
+       "text": "Too many baddies"
+      },
+      {
+       "start": 7.0,
+       "end": 8.75,
+       "text": "Okay, okay, okay"
+      },
+      {
+       "start": 8.75,
+       "end": 10.75,
+       "text": "Lil Moshpit on the beat, uh"
+      },
+      {
+       "start": 10.75,
+       "end": 12.5,
+       "text": "All the girls go turn up"
+      },
+      {
+       "start": 12.5,
+       "end": 15.0,
+       "text": "All the girls go turn up"
+      },
+      {
+       "start": 15.0,
+       "end": 17.5,
+       "text": "Okay, okay, okay"
+      },
+      {
+       "start": 17.5,
+       "end": 19.0,
+       "text": "Okay, go do your thang"
+      },
+      {
+       "start": 19.0,
+       "end": 20.5,
+       "text": "Okay, go do your thang"
+      },
+      {
+       "start": 20.5,
+       "end": 22.75,
+       "text": "Okay, okay, okay, I see you' re ready"
+      },
+      {
+       "start": 22.75,
+       "end": 24.25,
+       "text": "새로 산 네 Gucci ready"
+      },
+      {
+       "start": 24.25,
+       "end": 26.0,
+       "text": "차 안에는 Gucci Mane이"
+      },
+      {
+       "start": 26.0,
+       "end": 28.0,
+       "text": "흘러나와 Girl, who' s playing this?"
+      },
+      {
+       "start": 28.0,
+       "end": 29.5,
+       "text": "Okay, I think you' re ready"
+      },
+      {
+       "start": 29.5,
+       "end": 31.25,
+       "text": "Okay, let' s get active"
+      },
+      {
+       "start": 31.25,
+       "end": 33.0,
+       "text": "오늘은 어디가 재밌냐며"
+      },
+      {
+       "start": 33.0,
+       "end": 34.75,
+       "text": "이따가 우리 갈 데 있냐며"
+      },
+      {
+       "start": 34.75,
+       "end": 36.5,
+       "text": "Don' t worry, I got you, girl"
+      },
+      {
+       "start": 36.5,
+       "end": 38.0,
+       "text": "Too much questions, girl,"
+      },
+      {
+       "start": 38.0,
+       "end": 39.5,
+       "text": "it' s too much"
+      },
+      {
+       "start": 39.5,
+       "end": 40.0,
+       "text": "Too much pressure, girl,"
+      }
+     ],
+     "at": "2026-12-12T20:26+09:00"
     }
    },
    "corner_name": "나무위키 털기",
@@ -5380,10 +5496,10 @@
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-12T20:25+09:00"
+  "at": "2026-12-12T20:26+09:00"
  },
  "queue": {
-  "next": "2026-12-12T20:27+09:00",
+  "next": "2026-12-12T20:28+09:00",
   "n": 0,
   "gap": 60,
   "last": "2026-12-11T20:30+09:00"
