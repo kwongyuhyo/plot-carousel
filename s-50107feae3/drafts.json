@@ -5463,7 +5463,7 @@
     }
    },
    "shorts": {
-    "form": "[영상]\n카테고리: News\nURL: https://www.youtube.com/watch?v=KNsHcKPO5fk\n구간: 1:36-2:06\n곡: KC의 첫 단독 공연\n아티스트: 10초 만에 매진됐던\n피처링:\n후킹: \n출처: KC 케이씨\n음원: KC - KARMA COLLECTOR\n가사: 자동",
+    "form": "[영상]\n카테고리: News\nURL: https://www.youtube.com/watch?v=KNsHcKPO5fk\n구간: 1:36-2:06\n곡: KC의 첫 단독 공연\n아티스트: 10초 만에 매진됐던\n피처링:\n후킹: \n출처: KC 케이씨\n음원: KC - KARMA COLLECTOR\n가사: 자동\n자막: 받음 st:1797318918073-b36aed82",
     "caption": "KC(@kcthecompany)가 내년 1월 23일과 24일 이틀간 올림픽홀에서 두 번째 서울 단독 콘서트 'KOLLECTIVE, SEOUL 2027'을 엽니다.\n\n영상은 지난해 12월 장충체육관에서 열린 첫 단독 공연을 KC가 직접 정리한 리캡인데요, 당시 이 공연은 티켓 오픈 10초 만에 전석 매진됐습니다.\n\n1년 만에 하루였던 공연이 이틀로 늘었습니다. 예매는 12월 21일 오후 8시 멜론티켓 단독입니다.\n\n#PLOT #KC #식케이 #김하온 #제이민 #나우아임영",
     "hooks": {
      "A": "10초 만에 매진됐던 / KC의 첫 단독 공연",
@@ -5521,8 +5521,79 @@
      "chk": 1
     },
     "prep": {
-     "status": "making",
-     "at": "2026-12-15T16:12+09:00"
+     "status": "ready",
+     "rid": "st:1797318918073-b36aed82",
+     "n": 13,
+     "note": "🎤 가사 45줄 자동 맞춤 (확인 18줄)",
+     "band": null,
+     "segs": [
+      {
+       "start": 0.0,
+       "end": 1.15,
+       "text": "Yeah i'm the rapper"
+      },
+      {
+       "start": 1.15,
+       "end": 2.94,
+       "text": "동시에 등장 swagger"
+      },
+      {
+       "start": 2.94,
+       "end": 4.97,
+       "text": "답답한 맘을 해소"
+      },
+      {
+       "start": 4.97,
+       "end": 8.28,
+       "text": "Cause I'm 심리 professor"
+      },
+      {
+       "start": 8.28,
+       "end": 10.59,
+       "text": "I'm your Karma Collector"
+      },
+      {
+       "start": 10.59,
+       "end": 12.42,
+       "text": "날 갈라파고스 제도"
+      },
+      {
+       "start": 12.42,
+       "end": 16.51,
+       "text": "아니면 아마존에 떨어뜨려놔봐 I'm out at ya"
+      },
+      {
+       "start": 16.51,
+       "end": 18.55,
+       "text": "돌아와 바로, 해처럼"
+      },
+      {
+       "start": 18.55,
+       "end": 20.44,
+       "text": "부활도 개처럼"
+      },
+      {
+       "start": 20.44,
+       "end": 22.0,
+       "text": "못 살아, 지옥에서는"
+      },
+      {
+       "start": 22.0,
+       "end": 24.0,
+       "text": "시발 사과는 됐어"
+      },
+      {
+       "start": 24.0,
+       "end": 27.82,
+       "text": "부하라도 될 것처럼 아부하라고 안 했어"
+      },
+      {
+       "start": 27.82,
+       "end": 30.0,
+       "text": "These stacatto rappers 걍 싹 잡아줘야겠어"
+      }
+     ],
+     "at": "2026-12-15T16:15+09:00"
     }
    },
    "corner_name": "이번 주 티켓 오픈",
@@ -5705,10 +5776,10 @@
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-15T16:12+09:00"
+  "at": "2026-12-15T16:15+09:00"
  },
  "queue": {
-  "next": "2026-12-15T16:14+09:00",
+  "next": "2026-12-15T16:17+09:00",
   "n": 0,
   "gap": 60,
   "last": "2026-12-14T18:00+09:00"
