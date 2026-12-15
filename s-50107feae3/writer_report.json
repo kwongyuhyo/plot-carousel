@@ -1,22 +1,22 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T16:15+09:00",
+ "generated_at": "2026-12-16T04:03+09:00",
  "range": [
-  "2026-12-09",
-  "2026-12-15"
+  "2026-12-10",
+  "2026-12-16"
  ],
  "prev_range": [
-  "2026-12-02",
-  "2026-12-08"
+  "2026-12-03",
+  "2026-12-09"
  ],
  "cur": {
-  "drafts": 9,
+  "drafts": 6,
   "lanes": {
-   "정보": 9
+   "정보": 6
   },
   "forms": {
-   "캐러셀+숏폼": 5,
-   "캐러셀": 4
+   "캐러셀+숏폼": 4,
+   "캐러셀": 2
   },
   "evaluated": 0,
   "eval_rate": 0.0,
@@ -27,18 +27,18 @@
   },
   "why_top": [],
   "published": 1,
-  "publish_rate": 0.11,
+  "publish_rate": 0.17,
   "reach_mult": [
    1.0
   ],
   "verify_touched": 2,
   "orders": {
-   "만듦": 9,
+   "만듦": 6,
    "못 만듦": 0
   },
-  "runs": 19,
+  "runs": 14,
   "run_fail": 0,
-  "avg_secs": 119,
+  "avg_secs": 120,
   "denied": 3,
   "auto": {
    "올림": 0,
@@ -46,16 +46,15 @@
   }
  },
  "prev": {
-  "drafts": 12,
+  "drafts": 10,
   "lanes": {
-   "정보": 9,
-   "클립": 2,
-   "재미": 1
+   "정보": 8,
+   "클립": 2
   },
   "forms": {
-   "캐러셀": 7,
-   "캐러셀+숏폼": 3,
-   "숏폼": 2
+   "캐러셀": 6,
+   "숏폼": 2,
+   "캐러셀+숏폼": 2
   },
   "evaluated": 0,
   "eval_rate": 0.0,
@@ -65,20 +64,18 @@
    "안 올림": 0
   },
   "why_top": [],
-  "published": 1,
-  "publish_rate": 0.08,
-  "reach_mult": [
-   1.0
-  ],
-  "verify_touched": 9,
+  "published": 0,
+  "publish_rate": 0.0,
+  "reach_mult": [],
+  "verify_touched": 5,
   "orders": {
-   "만듦": 12,
+   "만듦": 10,
    "못 만듦": 2
   },
   "runs": 66,
   "run_fail": 0,
-  "avg_secs": 70,
-  "denied": 5,
+  "avg_secs": 44,
+  "denied": 3,
   "auto": {
    "올림": 0,
    "안 올림": 0
