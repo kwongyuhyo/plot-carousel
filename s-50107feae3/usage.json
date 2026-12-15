@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-15T03:14+09:00",
+ "generated_at": "2026-12-15T09:43+09:00",
  "cycle_start": "2026-12-15",
  "next_credit": "2027-01-15",
  "credit": 100.0,
- "spent": 0.14,
- "today": 0.14,
- "per_day": 0.14,
- "calls": 48,
+ "spent": 0.2,
+ "today": 0.2,
+ "per_day": 0.2,
+ "calls": 87,
  "by": [
   {
    "name": "후속 기획",
-   "usd": 0.11
+   "usd": 0.15
   },
   {
    "name": "클립 고르기",
