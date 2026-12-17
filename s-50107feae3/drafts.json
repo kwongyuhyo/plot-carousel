@@ -5722,7 +5722,7 @@
     }
    },
    "shorts": {
-    "form": "[영상]\n카테고리: New Release!\nURL: https://www.youtube.com/watch?v=UiycUO2-y_c\n구간: 0:14-0:41\n곡: 함께 돌아온 신곡\n아티스트: 딘과 식케이가\n피처링:\n후킹: \n출처: DEANTRBL\n음원: DEAN - 90s Cristal (feat. Sik-K)\n가사: 자동",
+    "form": "[영상]\n카테고리: New Release!\nURL: https://www.youtube.com/watch?v=UiycUO2-y_c\n구간: 0:14-0:41\n곡: 함께 돌아온 신곡\n아티스트: 딘과 식케이가\n피처링:\n후킹: \n출처: DEANTRBL\n음원: DEAN - 90s Cristal (feat. Sik-K)\n가사: 자동\n자막: 받음 st:1797508779932-126cd5c7",
     "caption": "딘이 식케이(@younghotyellow94)와 함께한 '90s Cristal'로 돌아왔습니다.\n\n17일 오후 6시 공개된 싱글 [2:22]의 수록곡인데요, 2024년 [3:33]에 이어 이번에도 시각을 제목으로 단 두 곡짜리 싱글입니다. 함께 실린 'XOXO'에는 태버와 라드뮤지엄이 참여했습니다.\n\n내면을 들여다보던 'XOXO'와 달리, '90s Cristal'은 프리스타일처럼 자신감을 쏟아내는 곡입니다. 영상은 딘의 채널에 올라온 공식 뮤직비디오입니다.\n\n#PLOT #딘 #DEAN #식케이 #90sCristal",
     "hooks": {
      "A": "딘과 식케이가 / 함께 돌아온 신곡",
@@ -5782,8 +5782,59 @@
      "chk": 1
     },
     "prep": {
-     "status": "making",
-     "at": "2026-12-17T20:58+09:00"
+     "status": "ready",
+     "rid": "st:1797508779932-126cd5c7",
+     "n": 9,
+     "note": "🎤 가사 29줄 (가사 영상 「알파」에서 · 소리 맞춤 0.50)",
+     "band": null,
+     "segs": [
+      {
+       "start": 0.0,
+       "end": 4.25,
+       "text": "They freeze up, then pass out"
+      },
+      {
+       "start": 4.25,
+       "end": 7.5,
+       "text": "Idk what' s aura"
+      },
+      {
+       "start": 7.5,
+       "end": 10.25,
+       "text": "All they want is know-how"
+      },
+      {
+       "start": 10.25,
+       "end": 11.75,
+       "text": "Ay it' s just another"
+      },
+      {
+       "start": 11.75,
+       "end": 14.25,
+       "text": "tea-time freestyle"
+      },
+      {
+       "start": 14.25,
+       "end": 17.75,
+       "text": "Just like a star"
+      },
+      {
+       "start": 17.75,
+       "end": 22.0,
+       "text": "Just like a star"
+      },
+      {
+       "start": 22.0,
+       "end": 25.0,
+       "text": "Oh oh oh.."
+      },
+      {
+       "start": 25.0,
+       "end": 27.0,
+       "text": "검은 재킷 XLIM too heavy"
+      }
+     ],
+     "at": "2026-12-17T20:59+09:00"
     }
    },
    "corner_name": "소식"
@@ -5965,10 +6016,10 @@
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-17T20:58+09:00"
+  "at": "2026-12-17T20:59+09:00"
  },
  "queue": {
-  "next": "2026-12-17T21:00+09:00",
+  "next": "2026-12-17T21:01+09:00",
   "n": 0,
   "gap": 60,
   "last": "2026-12-15T18:00+09:00"
