@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T09:47+09:00",
+ "generated_at": "2026-12-17T16:13+09:00",
  "range": [
   "2026-12-11",
   "2026-12-17"
@@ -65,7 +65,7 @@
   "published": 1,
   "publish_rate": 0.14,
   "reach_mult": [
-   1.0
+   1.01
   ],
   "verify_touched": 1,
   "orders": {
