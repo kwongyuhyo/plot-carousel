@@ -5598,13 +5598,202 @@
    },
    "corner_name": "이번 주 티켓 오픈",
    "corner_no": 7
+  },
+  {
+   "source": {
+    "id": "claude:ord-542ae184",
+    "account": "@규효 공유 · @glowupmag",
+    "url": "https://www.instagram.com/p/DhC0OnfSO4P/?evlk=ZHhvdXJ3NWc4NDNq",
+    "image": null,
+    "head": "딘, [3:33] 이후 다시 두 곡짜리 싱글 [2:22] 공개",
+    "multiple": null,
+    "is_reel": true,
+    "kind": "claude"
+   },
+   "made_at": "2026-12-17T20:56+09:00",
+   "key": "126cd5c7",
+   "by": "claude",
+   "subjects": [
+    "딘"
+   ],
+   "lane": "정보",
+   "editor": {
+    "grade": "A",
+    "kind": "정보",
+    "angle": "[3:33]에 이어 또 시각을 제목으로 단 두 곡짜리 싱글 — 딘의 [2:22]",
+    "why": "12/17 오후 6시 공개 직후 매거진 여럿이 다루는 중 · 식케이·태버·라드뮤지엄 참여"
+   },
+   "added": "claude",
+   "added_at": "2026-12-17T20:56+09:00",
+   "corner": "news",
+   "card": {
+    "form": "[카테고리]\nNew Release!\n\n[캡션]\n딘이 17일 오후 6시 새 싱글 [2:22]를 공개했습니다.\n\n2024년 11월 FKJ(@frenchkiwijuice)와 함께한 두 곡짜리 [3:33]을 냈던 딘은 이번에도 시각을 제목으로 단 두 곡을 들고 왔는데요, 'XOXO'에는 태버(@honjowolf)와 라드뮤지엄이, '90s Cristal'에는 식케이(@younghotyellow94)가 함께했습니다.\n\n소속사 유니버설뮤직코리아는 두 곡을 내면을 들여다보는 몽상가와 거침없는 개성파, 딘의 서로 다른 두 얼굴로 소개했습니다. 창작에 대한 갈망과 어린 시절의 꿈을 돌아보는 'XOXO' 옆에, 프리스타일처럼 자신감을 쏟아내는 '90s Cristal'이 나란히 놓였습니다.\n\n두 곡의 뮤직비디오도 함께 공개됐습니다.\n\n#PLOT #딘 #DEAN #식케이 #태버 #라드뮤지엄\n\n[커버]\n소스: https://i.ibb.co/ynFwCtGx/e21ef0343086.jpg\n제목: 딘, 식케이·태버와|새 싱글 [2:22]\n부제: 'XOXO' · '90s Cristal' 두 곡\n출처: 유니버설뮤직코리아\n",
+    "caption": "딘이 17일 오후 6시 새 싱글 [2:22]를 공개했습니다.\n\n2024년 11월 FKJ(@frenchkiwijuice)와 함께한 두 곡짜리 [3:33]을 냈던 딘은 이번에도 시각을 제목으로 단 두 곡을 들고 왔는데요, 'XOXO'에는 태버(@honjowolf)와 라드뮤지엄이, '90s Cristal'에는 식케이(@younghotyellow94)가 함께했습니다.\n\n소속사 유니버설뮤직코리아는 두 곡을 내면을 들여다보는 몽상가와 거침없는 개성파, 딘의 서로 다른 두 얼굴로 소개했습니다. 창작에 대한 갈망과 어린 시절의 꿈을 돌아보는 'XOXO' 옆에, 프리스타일처럼 자신감을 쏟아내는 '90s Cristal'이 나란히 놓였습니다.\n\n두 곡의 뮤직비디오도 함께 공개됐습니다.\n\n#PLOT #딘 #DEAN #식케이 #태버 #라드뮤지엄",
+    "photos": [
+     {
+      "url": "https://i.ibb.co/ynFwCtGx/e21ef0343086.jpg",
+      "credit": "유니버설뮤직코리아",
+      "from": "https://images.khan.co.kr/article/2026/12/17/news-p.v1.20261217.246d5b6630f6477fb177c682d41fefba_P1.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/RGvsSPwr/d789a8b57835.jpg",
+      "credit": "Universal Music",
+      "from": "https://www.clashmusic.com/wp-content/uploads/2026/12/unnamed-587-scaled.jpg"
+     }
+    ],
+    "photo_pool": [
+     {
+      "url": "https://i.ibb.co/ynFwCtGx/e21ef0343086.jpg",
+      "credit": "유니버설뮤직코리아",
+      "from": "https://images.khan.co.kr/article/2026/12/17/news-p.v1.20261217.246d5b6630f6477fb177c682d41fefba_P1.jpg"
+     },
+     {
+      "url": "https://i.ibb.co/RGvsSPwr/d789a8b57835.jpg",
+      "credit": "Universal Music",
+      "from": "https://www.clashmusic.com/wp-content/uploads/2026/12/unnamed-587-scaled.jpg"
+     }
+    ],
+    "shape": "단신",
+    "covers": [
+     {
+      "key": "A",
+      "hook": "Claude",
+      "title": "딘, 식케이·태버와|새 싱글 [2:22]",
+      "sub": "'XOXO' · '90s Cristal' 두 곡"
+     },
+     {
+      "key": "B",
+      "hook": "다른 안",
+      "title": "[3:33] 다음은 [2:22]|딘이 돌아왔다",
+      "sub": "다시 두 곡짜리 싱글"
+     },
+     {
+      "key": "C",
+      "hook": "다른 안",
+      "title": "몽상가와 개성파|딘의 두 얼굴",
+      "sub": "새 싱글 [2:22]"
+     }
+    ],
+    "issues": [],
+    "confirm": [
+     "클립 위험: 낮음 — DEANTRBL (딘 본인 채널 공식 MV)",
+     "표지 사진 — 사진 DB에 딘이 없어 [2:22] 커버·기사 대표 사진으로 넣음. 딘 인스타(@deantrbl) 사진으로 바꿀지 확인"
+    ],
+    "research": [
+     {
+      "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내 (코리아타임스)",
+      "link": "https://www.koreatimes.com/article/11635777"
+     },
+     {
+      "title": "DEAN Drops Single '2:22'…Featuring Tabber·Rad Museum·Sik-K (스포츠경향)",
+      "link": "https://sports.khan.co.kr/en/article/202612171819007/"
+     },
+     {
+      "title": "DEAN Releases Two-Track Project '2:22' (Clash)",
+      "link": "https://www.clashmusic.com/news/dean-releases-two-track-project-222"
+     },
+     {
+      "title": "South Korean phenomenon DEAN releases new two-pack 3:33 (Universal Music Canada)",
+      "link": "https://universalmusic.ca/press-releases/south-korean-phenomenon-dean-releases-new-two-pack-333-out-now"
+     },
+     {
+      "title": "DEAN - 90s Cristal (feat. Sik-K) (DEANTRBL)",
+      "link": "https://www.youtube.com/watch?v=UiycUO2-y_c"
+     }
+    ],
+    "by": "claude",
+    "preview": {
+     "slides": [
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/2ac879c564629f55f521.jpg",
+      "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/936709a488d45e12b67e.jpg"
+     ],
+     "covers": {
+      "B": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/090cf4b84cb6b7e370b6.jpg",
+      "C": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/e8f4dcbc720bbb92a793.jpg",
+      "A": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/2ac879c564629f55f521.jpg"
+     },
+     "cvr": 2,
+     "at": "2026-12-17T20:57+09:00",
+     "v": {
+      "A": "ef188e64",
+      "B": "5e26817a",
+      "C": "8fd0e65f"
+     }
+    }
+   },
+   "shorts": {
+    "form": "[영상]\n카테고리: New Release!\nURL: https://www.youtube.com/watch?v=UiycUO2-y_c\n구간: 0:14-0:41\n곡: 함께 돌아온 신곡\n아티스트: 딘과 식케이가\n피처링:\n후킹: \n출처: DEANTRBL\n음원: DEAN - 90s Cristal (feat. Sik-K)\n가사: 자동",
+    "caption": "딘이 식케이(@younghotyellow94)와 함께한 '90s Cristal'로 돌아왔습니다.\n\n17일 오후 6시 공개된 싱글 [2:22]의 수록곡인데요, 2024년 [3:33]에 이어 이번에도 시각을 제목으로 단 두 곡짜리 싱글입니다. 함께 실린 'XOXO'에는 태버와 라드뮤지엄이 참여했습니다.\n\n내면을 들여다보던 'XOXO'와 달리, '90s Cristal'은 프리스타일처럼 자신감을 쏟아내는 곡입니다. 영상은 딘의 채널에 올라온 공식 뮤직비디오입니다.\n\n#PLOT #딘 #DEAN #식케이 #90sCristal",
+    "hooks": {
+     "A": "딘과 식케이가 / 함께 돌아온 신곡",
+     "B": "[3:33] 다음 딘의 시간 / 오늘 나온 [2:22]",
+     "C": "반짝이는 후렴으로 / 돌아온 딘과 식케이"
+    },
+    "video": {
+     "url": "https://www.youtube.com/watch?v=UiycUO2-y_c",
+     "credit": "DEANTRBL",
+     "range": [
+      14.0,
+      41.0
+     ]
+    },
+    "guided": {
+     "rec": "A",
+     "lint": []
+    },
+    "issues": [],
+    "confirm": [
+     "클립 위험: 낮음 — DEANTRBL (딘 본인 채널 공식 MV)",
+     "표지 사진 — 사진 DB에 딘이 없어 [2:22] 커버·기사 대표 사진으로 넣음. 딘 인스타(@deantrbl) 사진으로 바꿀지 확인"
+    ],
+    "research": [
+     {
+      "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내 (코리아타임스)",
+      "link": "https://www.koreatimes.com/article/11635777"
+     },
+     {
+      "title": "DEAN Drops Single '2:22'…Featuring Tabber·Rad Museum·Sik-K (스포츠경향)",
+      "link": "https://sports.khan.co.kr/en/article/202612171819007/"
+     },
+     {
+      "title": "DEAN Releases Two-Track Project '2:22' (Clash)",
+      "link": "https://www.clashmusic.com/news/dean-releases-two-track-project-222"
+     },
+     {
+      "title": "South Korean phenomenon DEAN releases new two-pack 3:33 (Universal Music Canada)",
+      "link": "https://universalmusic.ca/press-releases/south-korean-phenomenon-dean-releases-new-two-pack-333-out-now"
+     },
+     {
+      "title": "DEAN - 90s Cristal (feat. Sik-K) (DEANTRBL)",
+      "link": "https://www.youtube.com/watch?v=UiycUO2-y_c"
+     }
+    ],
+    "thumb": "https://i.ytimg.com/vi/UiycUO2-y_c/maxresdefault.jpg",
+    "still": {
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/9099b9660b499339b7c9.jpg",
+     "key": "UiycUO2-y_c@14.0"
+    },
+    "px": {
+     "vid": "UiycUO2-y_c",
+     "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/6c53f4d211666627fb02.mp4",
+     "off": 0.0,
+     "end": 86.0,
+     "full": 198.0,
+     "chk": 1
+    },
+    "prep": {
+     "status": "queued",
+     "at": "2026-12-17T20:58+09:00"
+    }
+   },
+   "corner_name": "소식"
   }
  ],
  "skipped": [],
  "corners": {
   "week": "12/14~12/20",
-  "days_left": 6,
-  "done": 1,
+  "days_left": 4,
+  "done": 2,
   "goal": 28,
   "corners": [
    {
@@ -5673,7 +5862,7 @@
     "weekly": 6,
     "done": 0,
     "left": 6,
-    "need_today": 1,
+    "need_today": 2,
     "day": null,
     "next_no": 8,
     "drafts": 4,
@@ -5767,25 +5956,25 @@
     "key": "news",
     "name": "소식",
     "weekly": 4,
-    "done": 1,
-    "left": 3,
+    "done": 2,
+    "left": 2,
     "need_today": 1,
     "day": null,
     "next_no": null,
-    "drafts": 11,
+    "drafts": 12,
     "why": "매거진·뉴스·레이더 — 나머지 칸"
    }
   ],
-  "at": "2026-12-15T16:15+09:00"
+  "at": "2026-12-17T20:58+09:00"
  },
  "queue": {
-  "next": "2026-12-15T16:17+09:00",
+  "next": "2026-12-17T21:00+09:00",
   "n": 0,
   "gap": 60,
-  "last": "2026-12-14T18:00+09:00"
+  "last": "2026-12-15T18:00+09:00"
  },
  "slots": {
-  "basis": 362,
+  "basis": 363,
   "card": [
    {
     "from": 18,
@@ -5817,15 +6006,15 @@
     "from": 18,
     "to": 21,
     "at": "19:30",
-    "mult": 2.07,
-    "median": 1.31,
-    "n": 34
+    "mult": 2.06,
+    "median": 1.07,
+    "n": 35
    },
    {
     "from": 15,
     "to": 18,
     "at": "16:30",
-    "mult": 1.92,
+    "mult": 1.91,
     "median": 1.9,
     "n": 13
    },
