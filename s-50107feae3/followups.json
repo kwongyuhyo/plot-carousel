@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17 21:22 KST",
+ "generated_at": "2026-12-18 00:37 KST",
  "cards": [
   {
    "id": "1a4fe2a3",
@@ -895,6 +895,112 @@
    },
    "made_at": "2026-12-17T00:49+09:00",
    "expires": "2026-12-20T00:49+09:00"
+  },
+  {
+   "id": "67f479f7",
+   "key": "dev:아이브:2026-12-17",
+   "kind": "dev",
+   "kind_label": "새 소식",
+   "who": [
+    "아이브"
+   ],
+   "origin": {
+    "head": "언오피셜보이(이수린)가 양홍원(@yanghongwon)에게 보낸 축하 문자 이야기를 직접 ",
+    "mult": 66.97,
+    "url": "https://www.instagram.com/reel/Dez_QQxzyuc/",
+    "at": "2026-10-23T06:50+09:00"
+   },
+   "evidence": [
+    {
+     "from": "매거진 @ualive_mag",
+     "at": "2026-12-15T15:25+09:00",
+     "title": "현재 미국에서 가장 뜨거운 아티스트 중 한 명인 슬레이터(Slayyyter)가 데뷔 이후 처음으로 ‘SNL(Saturday N"
+    },
+    {
+     "from": "매거진 @hiptake_",
+     "at": "2026-12-16T12:08+09:00",
+     "title": "\"트랩 비트 보내면 바로 스킵” 🎧"
+    },
+    {
+     "from": "매거진 @billboard_korea",
+     "at": "2026-12-16T14:00+09:00",
+     "title": "Billboard Korea 2026 Year-End Fan Choice 🎉"
+    },
+    {
+     "from": "매거진 @billboard_korea",
+     "at": "2026-12-16T17:38+09:00",
+     "title": "2026 WRAPPED 연말결산 FAN NIGHT DAY1. with ATEEZ. 현장의 열기를 최고조로 끌어올린 에이티즈(A"
+    },
+    {
+     "from": "매거진 @billboard_korea",
+     "at": "2026-12-16T17:23+09:00",
+     "title": "스포티파이 무대를 완벽하게 장악한 에이티즈(ATEEZ)의 “BAD” 현장. 폭발적인 퍼포먼스로 현장의 열기를 최고조로 끌어올렸"
+    },
+    {
+     "from": "매거진 @hiptake_",
+     "at": "2026-12-16T19:30+09:00",
+     "title": "“모음집까지 도는 표정” 🎭"
+    }
+   ],
+   "news": [
+    {
+     "title": "파파존스, 아이브와 전속모델 재계약…5년 연속 동행",
+     "link": "https://www.news1.kr/industry/distribution/6388829",
+     "summary": "한국파파존스는 그룹 아이브(IVE)와 전속 모델 계약을 연장했다고 16일 밝혔다. 이로써 아이브는 5년 연속 파파존스의 전속 모델로 활동하게 됐다. 한국파파존스는 2023년 한국 진출 20주년을 맞아 아이브를 전속 모델로...",
+     "date": "2026-12-16",
+     "kind": "news"
+    },
+    {
+     "title": "아이브 가을, 음악적 역량 입증..솔로곡 'Odd' 英 NME 선정 '2026년 최고의...",
+     "link": "http://www.osen.co.kr/article/G1112924546",
+     "summary": "아이브(IVE) 가을이 글로벌 평단의 호평을 받으며 음악적 역량을 입증했다. 17일 스타쉽엔터테인먼트에 따르면 아이브 정규 2집 'REVIVE+(리바이브 플러스)'에 수록된 'Odd (GAEUL Solo)'는 영국 음악 전문 매거진 NME가...",
+     "date": "2026-12-17",
+     "kind": "news"
+    },
+    {
+     "title": "아이브 가을 솔로곡 ‘오드’, 英 NME ‘2026년 최고의 노래 50선’ 선정",
+     "link": "https://sports.khan.co.kr/article/202612172149003?pt=nv",
+     "summary": "걸그룹 아이브(IVE) 가을이 처음 작사에 참여한 자신의 솔로곡으로 글로벌 유력 매체의 집중 조명을... 2026)’에 아이브 정규 2집 ‘REVIVE+(리바이브 플러스)’에 수록된 ‘Odd (GAEUL Solo)’가 이름을 올렸다. NME는...",
+     "date": "2026-12-17",
+     "kind": "news"
+    }
+   ],
+   "plans": [
+    {
+     "format": "오늘의 노래",
+     "corner": "song",
+     "title": "가을의 'Odd' 한 곡",
+     "angle": "가을이 처음 작사에 참여한 솔로곡 'Odd (GAEUL Solo)'를 정규 2집 'REVIVE+' 수록곡으로 한 곡 소개합니다.",
+     "why": "17일 이 곡이 해외 매체의 '2026년 최고의 노래 50선'에 올랐습니다.",
+     "check": "작사 참여 범위, 선정 매체 표기, 가사 인용 가능 여부."
+    },
+    {
+     "format": "그 후",
+     "corner": "followup",
+     "title": "아이브와 파파존스, 5년",
+     "angle": "2023년 전속 모델 발탁부터 이번 재계약까지, 아이브와 파파존스의 동행을 시간순으로 짚습니다.",
+     "why": "16일 한국파파존스가 5년 연속 전속 모델 재계약을 밝혔습니다.",
+     "check": "'5년 연속'의 시작 연도가 2023년 발탁 기사와 맞는지, 연도별 활동."
+    },
+    {
+     "format": "반응 모음",
+     "corner": "followup",
+     "title": "'Odd' 선정, 씬의 반응",
+     "angle": "가을의 'Odd' 선정을 두고 팬과 동료, 업계가 남긴 반응을 모아 전합니다.",
+     "why": "선정 소식이 17일 나온 만큼 반응을 모으기 가장 좋은 시점입니다.",
+     "check": "인용할 반응이 실제로 충분한지, 각 반응의 출처와 원문."
+    }
+   ],
+   "score": 7.0,
+   "preempt": {
+    "score": 0,
+    "mags_3d": 3,
+    "plot_days": 36,
+    "hot": false,
+    "line": "다른 매거진 3일 안 3곳(billboard_korea, hiptake_, ualive_mag) · PLOT 36일 전 다룸"
+   },
+   "made_at": "2026-12-18T00:37+09:00",
+   "expires": "2026-12-21T00:37+09:00"
   }
  ]
 }
