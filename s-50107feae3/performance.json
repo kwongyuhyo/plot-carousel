@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18 22:04 KST",
+ "generated_at": "2026-12-19 15:06 KST",
  "weeks": [
   {
    "week": "2026-W44",
@@ -1676,11 +1676,26 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-18 19:05 KST"
+  "daily": "2026-12-18 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-18T22:04:25+09:00",
+  "fetched_at": "2026-12-19T14:36:52+09:00",
   "posts": [
+   {
+    "t": "2026-12-18T23:35+09:00",
+    "type": "VIDEO",
+    "head": "154번째 오늘의 노래 | 2026.12.18"
+   },
+   {
+    "t": "2026-12-18T23:02+09:00",
+    "type": "VIDEO",
+    "head": "153번째 오늘의 노래 | 2026.12.17"
+   },
+   {
+    "t": "2026-12-18T22:50+09:00",
+    "type": "VIDEO",
+    "head": "152번째 오늘의 노래 | 2026.12.16"
+   },
    {
     "t": "2026-12-15T18:00+09:00",
     "type": "VIDEO",
@@ -1740,57 +1755,52 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 15,
+  "drafts": 7,
   "posted": 1,
-  "posts": 13,
-  "rate": 0.07,
+  "posts": 16,
+  "rate": 0.14,
   "adopted_mult": 0.7,
   "own_mult": 1.0,
   "lanes": {
-   "클립": {
-    "drafts": 4,
-    "posted": 0,
-    "mult": null
-   },
    "정보": {
-    "drafts": 9,
+    "drafts": 4,
     "posted": 1,
     "mult": 0.7
    },
    "시리즈": {
+    "drafts": 1,
+    "posted": 0,
+    "mult": null
+   },
+   "클립": {
     "drafts": 2,
     "posted": 0,
     "mult": null
    }
   },
   "corners": {
-   "mal": {
-    "drafts": 4,
-    "posted": 0,
-    "mult": null
-   },
-   "intro": {
-    "drafts": 1,
-    "posted": 0,
-    "mult": null
-   },
-   "news": {
-    "drafts": 5,
-    "posted": 1,
-    "mult": 0.7
-   },
-   "anniv": {
-    "drafts": 2,
-    "posted": 0,
-    "mult": null
-   },
    "tteolgi": {
     "drafts": 1,
     "posted": 0,
     "mult": null
    },
+   "news": {
+    "drafts": 1,
+    "posted": 1,
+    "mult": 0.7
+   },
    "meet": {
     "drafts": 1,
+    "posted": 0,
+    "mult": null
+   },
+   "anniv": {
+    "drafts": 1,
+    "posted": 0,
+    "mult": null
+   },
+   "mal": {
+    "drafts": 2,
     "posted": 0,
     "mult": null
    },
@@ -1803,13 +1813,13 @@
   "repack": [],
   "recent": [
    {
-    "day": "2026-11-21",
+    "day": "2026-11-22",
     "lane": "정보",
     "who": "빅뱅",
     "repack": false,
     "grade": "A",
     "corner": "news",
-    "key": "56b3853f",
+    "key": "9f889dd3",
     "posted": "DgHX1ybFJCz",
     "head": "빅뱅(@bigbang_official)이 '2026 MAMA AWARDS'에서 올해의 뮤직",
     "url": "https://www.instagram.com/p/DgHX1ybFJCz/",
@@ -1818,12 +1828,12 @@
   ]
  },
  "follow": {
-  "at": "2026-12-18T22:04+09:00",
+  "at": "2026-12-19T15:06+09:00",
   "d30": {
    "days": 30,
-   "follows": 4.4,
-   "unfollows": 8.0,
-   "net": -3.6
+   "follows": 4.1,
+   "unfollows": 7.8,
+   "net": -3.7
   },
   "weeks": [
    {
@@ -1878,14 +1888,14 @@
    {
     "week": "2026-W51",
     "follows": 10,
-    "unfollows": 26,
-    "net": -16,
-    "days": 3
+    "unfollows": 34,
+    "net": -24,
+    "days": 4
    }
   ],
   "feed": {
-   "n": 148,
-   "reach": 1767781,
+   "n": 147,
+   "reach": 1763767,
    "follows": 195,
    "per1k": 0.11
   },
@@ -1900,8 +1910,8 @@
    },
    {
     "kind": "갈래 모름",
-    "n": 13,
-    "reach": 1125640,
+    "n": 12,
+    "reach": 1121623,
     "follows": 131,
     "per1k": 0.12,
     "visits1k": 2.8
@@ -1917,7 +1927,7 @@
    {
     "kind": "공연·페스티벌",
     "n": 30,
-    "reach": 136721,
+    "reach": 136724,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
@@ -1997,15 +2007,15 @@
   ],
   "reels": {
    "reels_per1k": 0.26,
-   "feed_per1k": 0.33,
-   "base": 6.9,
+   "feed_per1k": 0.34,
+   "base": 6.7,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-18",
     "unfollows": 14,
-    "usual": 8.0,
+    "usual": 7.8,
     "posted": [
      "키키의 그래미(@grammys) 후보곡 '404 (New Er…",
      "래원이 오늘(18일) 오후 6시 신곡 '먼치킨'을 냅니다. 그…"
