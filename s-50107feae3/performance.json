@@ -1,18 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20 22:05 KST",
+ "generated_at": "2026-12-21 15:06 KST",
  "weeks": [
-  {
-   "week": "2026-W44",
-   "posts": 50,
-   "reach": 115745,
-   "saved": 165,
-   "shares": 709,
-   "followers": 3074,
-   "followers_delta": 9,
-   "reach_total": 844650,
-   "top": "https://www.instagram.com/reel/Dez_QQxzyuc/"
-  },
   {
    "week": "2026-W45",
    "posts": 49,
@@ -89,42 +78,53 @@
    "followers_delta": -35,
    "reach_total": 27991,
    "top": "https://www.instagram.com/reel/DgxDQWFzrfp/"
+  },
+  {
+   "week": "2026-W52",
+   "posts": 7,
+   "reach": 3236,
+   "saved": 1,
+   "shares": 14,
+   "followers": 2956,
+   "followers_delta": -25,
+   "reach_total": 15960,
+   "top": "https://www.instagram.com/reel/Dg9qGovTe1J/"
   }
  ],
  "kinds": [
   {
    "kind": "인물해부",
-   "n": 36,
-   "weeks": 12,
-   "multiple": 1.49,
-   "low": 0.97,
-   "high": 2.22,
-   "stable": false
+   "n": 37,
+   "weeks": 13,
+   "multiple": 1.36,
+   "low": 1.08,
+   "high": 1.92,
+   "stable": true
   },
   {
    "kind": "갈등·반응",
-   "n": 35,
-   "weeks": 10,
+   "n": 36,
+   "weeks": 11,
    "multiple": 1.1,
-   "low": 0.98,
-   "high": 1.17,
+   "low": 0.99,
+   "high": 1.14,
    "stable": false
   },
   {
    "kind": "기타",
-   "n": 101,
-   "weeks": 17,
+   "n": 102,
+   "weeks": 18,
    "multiple": 1.04,
-   "low": 1.01,
+   "low": 1.0,
    "high": 1.06,
    "stable": true
   },
   {
    "kind": "발매·신보",
-   "n": 86,
-   "weeks": 15,
-   "multiple": 0.98,
-   "low": 0.93,
+   "n": 90,
+   "weeks": 16,
+   "multiple": 0.99,
+   "low": 0.94,
    "high": 1.0,
    "stable": false
   },
@@ -273,6 +273,55 @@
   }
  ],
  "published": [
+  {
+   "id": "Dg7FT8szXeP",
+   "week": "2026-W52",
+   "kind": "갈등·반응",
+   "reach": 497,
+   "head": "150번째 오늘의 노래 | 2026.12.14\n\n딥플로우의 '작두'는 2015년 4월 나온 3집 [양화]의 수록곡으로, 넉살과 허클베리피가 함께"
+  },
+  {
+   "id": "Dg9qGovTe1J",
+   "week": "2026-W52",
+   "kind": "인물해부",
+   "reach": 542,
+   "head": "151번째 오늘의 노래 | 2026.12.15\n\n공원(박시은)이라는 이름은 누구나 언제든 들러 쉬어 갈 수 있는 공원 같은 음악을 하고 싶다는 "
+  },
+  {
+   "id": "DhF5Y6vPXL5",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 448,
+   "head": "152번째 오늘의 노래 | 2026.12.16\n\n'AMAGETDON'은 아라흔과 MPT가 지난 6월 함께 낸 앨범 [아름8]의 다섯 번째 곡입니"
+  },
+  {
+   "id": "DhF6yNzPbb9",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 453,
+   "head": "153번째 오늘의 노래 | 2026.12.17\n\n아이유의 '우울시계'는 샤이니 종현이 쓴 노래입니다.\n\n2013년 종현이 만들어 둔 이 곡에 아"
+  },
+  {
+   "id": "DhF-tnwvXoF",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 429,
+   "head": "154번째 오늘의 노래 | 2026.12.18\n\n2년 전 오늘, 전람회의 서동욱이 세상을 떠났습니다.\n\n휘문고 시절 김동률이 만든 '첫사랑'의 "
+  },
+  {
+   "id": "DhH9PUGTMSE",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 454,
+   "head": "155번째 오늘의 노래 | 2026.12.19\n\n'The Anecdote'는 이센스가 2015년 8월 27일 낸 첫 정규 앨범이자 그 타이틀곡입"
+  },
+  {
+   "id": "DhKiBxqTiY-",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 413,
+   "head": "156번째 오늘의 노래 | 2026.12.20\n\n장기하와 얼굴들의 '싸구려 커피'는 공 CD를 손으로 하나하나 구워 만든 싱글이었습니다.\n\n20"
+  },
   {
    "id": "DgxDQWFzrfp",
    "week": "2026-W51",
@@ -1623,64 +1672,25 @@
    "kind": "갈등·반응",
    "reach": 3648,
    "head": "신조어가 만들어졌습니다.\n\n쿠팡플레이 〈직장인들〉 시즌3에서 권은비(@silver_rain.__)의 워터밤 사진이 화면에 뜨자, 노재원이 말을 "
-  },
-  {
-   "id": "DdWQYyJD2ve",
-   "week": "2026-W38",
-   "kind": "기타",
-   "reach": 1236,
-   "head": "래퍼 김감전이 구속됐습니다.\n\n서울 마포경찰서는 지난 14일 김상민그는감히전설이라고할수있다(본명 김상민, 이하 김감전)을 마약류관리법 위반 혐의"
-  },
-  {
-   "id": "DdWUg4BD9fL",
-   "week": "2026-W38",
-   "kind": "발매·신보",
-   "reach": 683,
-   "head": "놓쳤던 음반들이 다시 열립니다.\n\n실리카겔(@sillicagel.official)이 절판됐던 음반들을 온라인 선판매로 다시 내놓습니다. 정규 2"
-  },
-  {
-   "id": "Dcz7Gujj_uK",
-   "week": "2026-W37",
-   "kind": "갈등·반응",
-   "reach": 212269,
-   "head": "래퍼 pH-1과 아이브 레이의 SNS 소통을 두고 온라인이 갈렸습니다.\n발단은 8월 7일 레이의 게시물이었습니다.\n그 게시물의 배경음악이 pH-"
-  },
-  {
-   "id": "Dcz-a0xD0Mu",
-   "week": "2026-W37",
-   "kind": "갈등·반응",
-   "reach": 1646,
-   "head": "저스틴 비버의 스토리에 한국 노래가 깔렸습니다.\n\n9월 2일, 저스틴 비버(@lilbieber)가 자신의 브랜드 SKYLRK의 오디오 신제품을 "
-  },
-  {
-   "id": "Dc0EPSKj91C",
-   "week": "2026-W37",
-   "kind": "갈등·반응",
-   "reach": 1073,
-   "head": "여러분 '세종시' 하면 무엇이 떠오르시나요?\n정부청사로 대표되는 행정수도의 이미지가 먼저 떠오르실 텐데요, 10월 마지막 주말만큼은 좀 다릅니다"
-  },
-  {
-   "id": "Dc3l6gOj86K",
-   "week": "2026-W37",
-   "kind": "기타",
-   "reach": 1253,
-   "head": "빅나티가 사회복무요원으로 입대합니다.\n\n빅나티(@bignaughtyboi)가 오는 9월 10일부터 사회복무요원으로 복무를 합니다.\n오늘(4일) "
-  },
-  {
-   "id": "Dc3m5WJDzuW",
-   "week": "2026-W37",
-   "kind": "공연·페스티벌",
-   "reach": 1029,
-   "head": "아이유(@dlwlrma)가 돌아옵니다.\n\n지난 7월 귀 질환으로 정규 6집 발매를 미루고 9월 콘서트까지 취소했던 아이유가,\n오는 9월 10일 "
   }
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-20 19:04 KST"
+  "daily": "2026-12-20 22:05 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-20T21:49:50+09:00",
+  "fetched_at": "2026-12-21T15:05:51+09:00",
   "posts": [
+   {
+    "t": "2026-12-21T14:00+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "박효신의 '눈의 꽃'은 번안곡입니다."
+   },
+   {
+    "t": "2026-12-21T13:28+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "아이유가 정규 6집 'Unknown Person'의 트랙리스트를 공개했습"
+   },
    {
     "t": "2026-12-20T18:00+09:00",
     "type": "VIDEO",
@@ -1767,7 +1777,7 @@
   "days": 28,
   "drafts": 0,
   "posted": 0,
-  "posts": 18,
+  "posts": 20,
   "rate": null,
   "adopted_mult": null,
   "own_mult": 1.0,
@@ -1777,12 +1787,12 @@
   "recent": []
  },
  "follow": {
-  "at": "2026-12-20T22:05+09:00",
+  "at": "2026-12-21T15:06+09:00",
   "d30": {
    "days": 30,
-   "follows": 3.8,
-   "unfollows": 7.6,
-   "net": -3.8
+   "follows": 3.4,
+   "unfollows": 7.7,
+   "net": -4.3
   },
   "weeks": [
    {
@@ -1837,14 +1847,14 @@
    {
     "week": "2026-W51",
     "follows": 12,
-    "unfollows": 41,
-    "net": -29,
-    "days": 5
+    "unfollows": 49,
+    "net": -37,
+    "days": 6
    }
   ],
   "feed": {
    "n": 142,
-   "reach": 700106,
+   "reach": 700109,
    "follows": 68,
    "per1k": 0.1
   },
@@ -1868,7 +1878,7 @@
    {
     "kind": "공연·페스티벌",
     "n": 30,
-    "reach": 136735,
+    "reach": 136738,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
@@ -1955,16 +1965,16 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.26,
-   "feed_per1k": 0.35,
-   "base": 6.6,
+   "reels_per1k": 0.28,
+   "feed_per1k": 0.31,
+   "base": 6.4,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-25",
     "unfollows": 13,
-    "usual": 7.6,
+    "usual": 7.7,
     "posted": []
    }
   ]
