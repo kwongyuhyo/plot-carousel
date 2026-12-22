@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-22T16:10+09:00",
+ "generated_at": "2026-12-23T03:10+09:00",
  "cycle_start": "2026-12-15",
  "next_credit": "2027-01-15",
  "credit": 100.0,
- "spent": 2.0,
- "today": 0.22,
+ "spent": 2.14,
+ "today": 0.1,
  "per_day": 0.26,
- "calls": 1852,
+ "calls": 1957,
  "by": [
   {
    "name": "후속 기획",
-   "usd": 1.17
+   "usd": 1.28
   },
   {
    "name": "성공 모델",
@@ -18,11 +18,11 @@
   },
   {
    "name": "사진 DB",
-   "usd": 0.28
+   "usd": 0.3
   },
   {
    "name": "클립 고르기",
-   "usd": 0.16
+   "usd": 0.18
   },
   {
    "name": "SPOTLIGHT",
