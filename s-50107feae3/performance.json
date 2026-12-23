@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22 22:04 KST",
+ "generated_at": "2026-12-23 15:06 KST",
  "weeks": [
   {
    "week": "2026-W45",
@@ -1676,11 +1676,21 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-22 19:05 KST"
+  "daily": "2026-12-22 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-22T21:40:52+09:00",
+  "fetched_at": "2026-12-23T15:06:10+09:00",
   "posts": [
+   {
+    "t": "2026-12-23T14:00+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "아이유는 나이를 노래로 남겨 온 가수입니다."
+   },
+   {
+    "t": "2026-12-23T12:35+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "AI를 활용해 만든 노래도 사람이 만든 부분이 있으면 저작권료를 받을 수"
+   },
    {
     "t": "2026-12-22T20:00+09:00",
     "type": "CAROUSEL_ALBUM",
@@ -1805,11 +1815,6 @@
     "t": "2026-12-07T20:30+09:00",
     "type": "VIDEO",
     "head": "143번째 오늘의 노래 | 2026.12.07"
-   },
-   {
-    "t": "2026-12-02T13:59+09:00",
-    "type": "CAROUSEL_ALBUM",
-    "head": "〈슈퍼스타K〉가 11년 만에 돌아옵니다."
    }
   ]
  },
@@ -1817,7 +1822,7 @@
   "days": 28,
   "drafts": 0,
   "posted": 0,
-  "posts": 26,
+  "posts": 28,
   "rate": null,
   "adopted_mult": null,
   "own_mult": 1.0,
@@ -1827,21 +1832,14 @@
   "recent": []
  },
  "follow": {
-  "at": "2026-12-22T22:04+09:00",
+  "at": "2026-12-23T15:06+09:00",
   "d30": {
    "days": 30,
-   "follows": 3.2,
-   "unfollows": 7.6,
+   "follows": 3.0,
+   "unfollows": 7.5,
    "net": -4.4
   },
   "weeks": [
-   {
-    "week": "2026-W44",
-    "follows": 91,
-    "unfollows": 82,
-    "net": 9,
-    "days": 7
-   },
    {
     "week": "2026-W45",
     "follows": 103,
@@ -1890,11 +1888,18 @@
     "unfollows": 57,
     "net": -43,
     "days": 7
+   },
+   {
+    "week": "2026-W52",
+    "follows": 2,
+    "unfollows": 6,
+    "net": -4,
+    "days": 1
    }
   ],
   "feed": {
-   "n": 146,
-   "reach": 672359,
+   "n": 147,
+   "reach": 672738,
    "follows": 66,
    "per1k": 0.1
   },
@@ -1918,7 +1923,7 @@
    {
     "kind": "공연·페스티벌",
     "n": 30,
-    "reach": 136742,
+    "reach": 136743,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
@@ -1941,11 +1946,11 @@
    },
    {
     "kind": "갈래 모름",
-    "n": 11,
-    "reach": 30197,
+    "n": 12,
+    "reach": 30575,
     "follows": 2,
     "per1k": 0.07,
-    "visits1k": 3.7
+    "visits1k": 3.8
    }
   ],
   "top": [
@@ -1995,26 +2000,26 @@
     "head": "양홍원(@yanghongwon) 외도 의혹 속 바로 그날, 9월 19일 수원 클럽 …"
    },
    {
-    "date": "2026-10-23",
-    "sc": "De1wNZZGVmo",
+    "date": "2026-11-07",
+    "sc": "DfbSnShl-Vb",
     "follows": 1,
-    "reach": 7346,
-    "per1k": 0.14,
-    "kind": "갈등·반응",
-    "head": "양홍원(@yanghongwon)의 소속사 AP알케미가 외도 의혹을 제기한 폭로에 대…"
+    "reach": 1818,
+    "per1k": 0.55,
+    "kind": "발매·신보",
+    "head": "배우 이동휘가 이무진의 새 뮤직비디오에 나옵니다. 6일 공개된 '밤무대' 티저에서 …"
    }
   ],
   "reels": {
-   "reels_per1k": 0.28,
-   "feed_per1k": 0.32,
-   "base": 6.3,
+   "reels_per1k": 0.29,
+   "feed_per1k": 0.54,
+   "base": 5.8,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-25",
     "unfollows": 13,
-    "usual": 7.6,
+    "usual": 7.5,
     "posted": []
    }
   ]
