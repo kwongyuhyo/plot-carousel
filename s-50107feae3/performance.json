@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23 22:05 KST",
+ "generated_at": "2026-12-24 15:05 KST",
  "weeks": [
   {
    "week": "2026-W45",
@@ -81,61 +81,70 @@
   },
   {
    "week": "2026-W52",
-   "posts": 7,
-   "reach": 3236,
-   "saved": 1,
-   "shares": 14,
-   "followers": 2956,
-   "followers_delta": -25,
-   "reach_total": 15960,
-   "top": "https://www.instagram.com/reel/Dg9qGovTe1J/"
+   "posts": 21,
+   "reach": 8113,
+   "saved": 10,
+   "shares": 9,
+   "followers": 2942,
+   "followers_delta": -39,
+   "reach_total": 12185,
+   "top": "https://www.instagram.com/reel/DhPrqpazAM2/"
   }
  ],
  "kinds": [
   {
    "kind": "인물해부",
-   "n": 37,
-   "weeks": 13,
-   "multiple": 1.36,
-   "low": 1.08,
-   "high": 1.92,
-   "stable": true
+   "n": 36,
+   "weeks": 12,
+   "multiple": 1.49,
+   "low": 0.97,
+   "high": 2.22,
+   "stable": false
   },
   {
    "kind": "갈등·반응",
    "n": 36,
    "weeks": 11,
-   "multiple": 1.1,
-   "low": 0.99,
+   "multiple": 1.05,
+   "low": 0.95,
    "high": 1.14,
    "stable": false
   },
   {
    "kind": "기타",
-   "n": 102,
+   "n": 109,
    "weeks": 18,
    "multiple": 1.04,
-   "low": 1.0,
+   "low": 1.01,
    "high": 1.06,
    "stable": true
   },
   {
    "kind": "발매·신보",
-   "n": 90,
+   "n": 94,
    "weeks": 16,
-   "multiple": 0.99,
-   "low": 0.94,
-   "high": 1.0,
+   "multiple": 1.0,
+   "low": 0.96,
+   "high": 1.03,
    "stable": false
   },
   {
    "kind": "공연·페스티벌",
-   "n": 51,
-   "weeks": 11,
+   "n": 53,
+   "weeks": 12,
    "multiple": 0.87,
    "low": 0.74,
    "high": 0.89,
    "stable": true
+  },
+  {
+   "kind": "추천·모음",
+   "n": 9,
+   "weeks": 6,
+   "multiple": 0.86,
+   "low": 0.7,
+   "high": 1.05,
+   "stable": false
   }
  ],
  "top": [
@@ -274,53 +283,151 @@
  ],
  "published": [
   {
-   "id": "Dg7FT8szXeP",
-   "week": "2026-W52",
-   "kind": "갈등·반응",
-   "reach": 497,
-   "head": "150번째 오늘의 노래 | 2026.12.14\n\n딥플로우의 '작두'는 2015년 4월 나온 3집 [양화]의 수록곡으로, 넉살과 허클베리피가 함께"
-  },
-  {
-   "id": "Dg9qGovTe1J",
-   "week": "2026-W52",
-   "kind": "인물해부",
-   "reach": 542,
-   "head": "151번째 오늘의 노래 | 2026.12.15\n\n공원(박시은)이라는 이름은 누구나 언제든 들러 쉬어 갈 수 있는 공원 같은 음악을 하고 싶다는 "
-  },
-  {
    "id": "DhF5Y6vPXL5",
    "week": "2026-W52",
    "kind": "발매·신보",
-   "reach": 448,
+   "reach": 499,
    "head": "152번째 오늘의 노래 | 2026.12.16\n\n'AMAGETDON'은 아라흔과 MPT가 지난 6월 함께 낸 앨범 [아름8]의 다섯 번째 곡입니"
   },
   {
    "id": "DhF6yNzPbb9",
    "week": "2026-W52",
    "kind": "발매·신보",
-   "reach": 453,
+   "reach": 466,
    "head": "153번째 오늘의 노래 | 2026.12.17\n\n아이유의 '우울시계'는 샤이니 종현이 쓴 노래입니다.\n\n2013년 종현이 만들어 둔 이 곡에 아"
   },
   {
    "id": "DhF-tnwvXoF",
    "week": "2026-W52",
    "kind": "기타",
-   "reach": 429,
+   "reach": 445,
    "head": "154번째 오늘의 노래 | 2026.12.18\n\n2년 전 오늘, 전람회의 서동욱이 세상을 떠났습니다.\n\n휘문고 시절 김동률이 만든 '첫사랑'의 "
   },
   {
    "id": "DhH9PUGTMSE",
    "week": "2026-W52",
    "kind": "발매·신보",
-   "reach": 454,
+   "reach": 483,
    "head": "155번째 오늘의 노래 | 2026.12.19\n\n'The Anecdote'는 이센스가 2015년 8월 27일 낸 첫 정규 앨범이자 그 타이틀곡입"
   },
   {
    "id": "DhKiBxqTiY-",
    "week": "2026-W52",
    "kind": "발매·신보",
-   "reach": 413,
+   "reach": 500,
    "head": "156번째 오늘의 노래 | 2026.12.20\n\n장기하와 얼굴들의 '싸구려 커피'는 공 CD를 손으로 하나하나 구워 만든 싱글이었습니다.\n\n20"
+  },
+  {
+   "id": "DhMnqOCD2Cz",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 548,
+   "head": "아이유가 정규 6집 'Unknown Person'의 트랙리스트를 공개했습니다.\n\n열두 곡 작사란에 적힌 이름은 아이유 한 명뿐이고, 피처링 없이"
+  },
+  {
+   "id": "DhMrZciI7qz",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 378,
+   "head": "박효신의 '눈의 꽃'은 번안곡입니다.\n\n원곡은 2003년 나카시마 미카가 부른 '雪の華'인데요, 작사는 Satomi, 작곡은 마츠모토 료키가 맡"
+  },
+  {
+   "id": "DhNG01xzCzU",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 422,
+   "head": "157번째 오늘의 노래 | 2026.12.21\n\n'연결고리'는 일리네어 레코즈가 2014년 5월 21일 낸 컴필레이션 앨범 [11:11]의 타이"
+  },
+  {
+   "id": "DhNxt8-GRDC",
+   "week": "2026-W52",
+   "kind": "공연·페스티벌",
+   "reach": 262,
+   "head": "미국의 하이퍼팝 아티스트 언더스코어스(@underscores)가 첫 단독 내한 공연을 엽니다.\n\n공연은 2027년 2월 12일 오후 8시 서울 "
+  },
+  {
+   "id": "DhNx5_5GapJ",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 302,
+   "head": "올리비아 로드리고(@oliviarodrigo)의 정규 3집이 빌보드 200 1위에 다시 올랐습니다.\n\n'you seem pretty sad fo"
+  },
+  {
+   "id": "DhNx_gvmY0a",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 295,
+   "head": "제로베이스원(@zb1official)이 미니 7집 'FINE CONTROL'의 트레일러를 공개했습니다.\n\n12월 21일 0시에 나온 영상에서 성"
+  },
+  {
+   "id": "DhNyGSTmVVt",
+   "week": "2026-W52",
+   "kind": "공연·페스티벌",
+   "reach": 355,
+   "head": "김필(@kimfeel_official)이 일본에서 첫 단독 공연을 엽니다.\n\n공연 이름은 '2027 KIM FEEL LIVE & TALK IN "
+  },
+  {
+   "id": "DhPQNnVo4UH",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 249,
+   "head": "칸예의 'Stronger'에는 원곡의 원곡이 있습니다.\n\n칸예는 다프트 펑크의 'Harder, Better, Faster, Stronger'를 "
+  },
+  {
+   "id": "DhPrqpazAM2",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 700,
+   "head": "158번째 오늘의 노래 | 2026.12.22\n\n이랑의 '신의 놀이'는 한국에서 태어나 산다는 것의 의미를 묻는 질문으로 시작합니다.\n\n2016"
+  },
+  {
+   "id": "DhP5V0iI9Xo",
+   "week": "2026-W52",
+   "kind": "갈등·반응",
+   "reach": 255,
+   "head": "서울 양천구 신월동, 동 주민센터가 있는 건물 4층에 음악도서관이 있습니다.\n\n2015년 4월 구립 신월디지털정보도서관의 한 층을 고쳐 문을 연"
+  },
+  {
+   "id": "DhRrMjQj-_0",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 409,
+   "head": "AI를 활용해 만든 노래도 사람이 만든 부분이 있으면 저작권료를 받을 수 있게 됐습니다.\n\n한국음악저작권협회가 22일 이사회에서 'AI 활용 음"
+  },
+  {
+   "id": "DhR0-A1ox26",
+   "week": "2026-W52",
+   "kind": "추천·모음",
+   "reach": 262,
+   "head": "아이유는 나이를 노래로 남겨 온 가수입니다.\n\n스무 살에는 싱글 [스무 살의 봄]을, 스물셋에는 '스물셋'을, 스물다섯에는 '팔레트'를, 스물여"
+  },
+  {
+   "id": "DhSB_19jwbX",
+   "week": "2026-W52",
+   "kind": "발매·신보",
+   "reach": 446,
+   "head": "아이유가 약 5년 만에 '유 퀴즈 온 더 블럭'에 나옵니다.\n\n방송가에 따르면 아이유는 오늘(23일) tvN '유 퀴즈 온 더 블럭' 녹화에 참"
+  },
+  {
+   "id": "DhSQZDezJBC",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 347,
+   "head": "159번째 오늘의 노래 | 2026.12.23\n\n오늘은 12월 23일, 크리스마스이브의 하루 전날입니다. 주혜린의 'Eve eve'는 바로 오늘"
+  },
+  {
+   "id": "DhSeKUso4rG",
+   "week": "2026-W52",
+   "kind": "기타",
+   "reach": 227,
+   "head": "2026년 1위는 어디서 들었느냐에 따라 다릅니다.\n\n애플뮤직 1위는 코르티스의 'REDRED', 유튜브는 하츠투하츠의 'RUDE!', 스포티파"
+  },
+  {
+   "id": "DhS7FQID69-",
+   "week": "2026-W52",
+   "kind": "추천·모음",
+   "reach": 263,
+   "head": "'연애의 조건'으로 13년 만에 역주행한 베스티가 완전체 신보를 준비합니다.\n\n23일 가요계에 따르면 베스티는 내년 완전체 앨범 발매를 목표로 "
   },
   {
    "id": "DgxDQWFzrfp",
@@ -1574,113 +1681,30 @@
    "kind": "발매·신보",
    "reach": 883,
    "head": "로얄44가 'C.S.C.B' 뮤직비디오를 공개했습니다.\n\n붉은 조명이 깔린 실내를 배경으로 한 영상입니다. \n커튼과 스탠드 조명, 테이블 위에 "
-  },
-  {
-   "id": "Dd31bFIviNk",
-   "week": "2026-W40",
-   "kind": "기타",
-   "reach": 5424,
-   "head": "로꼬가 두오버엔터테인먼트와 전속계약을 맺었습니다.\n\n지난 28일 발표된 소식입니다. 2024년 1인 기획사 로꼬모티브를 세워 2년간 독립으로 활"
-  },
-  {
-   "id": "Dd32BbvPDCQ",
-   "week": "2026-W40",
-   "kind": "발매·신보",
-   "reach": 4329,
-   "head": "유튜브 채널 빠더너스의 새로운 시리즈 '야유회 마니아' 1회에서 문상훈, 엄지윤과 나우아임영(@now_im_young)이 오프닝에서 담타(담배타"
-  },
-  {
-   "id": "Dd32jK9j3W2",
-   "week": "2026-W40",
-   "kind": "인물해부",
-   "reach": 12387,
-   "head": "김하온은 서바이벌에서 두 번 우승했습니다.\n\n2018년 〈고등래퍼 2〉로 이름을 알렸고, 올해 〈쇼미더머니 12〉에서 다시 정상에 섰는데요. 그"
-  },
-  {
-   "id": "Dd6HjL9D7Hm",
-   "week": "2026-W40",
-   "kind": "기타",
-   "reach": 123342,
-   "head": "김감전이 재판에 넘겨졌습니다.\n\n서울서부지검은 김감전을 대마 관련 혐의로 구속기소했습니다. 지난해 12월부터 올해 3월까지 미성년자와 네 차례에"
-  },
-  {
-   "id": "DdG4ucoj7Kf",
-   "week": "2026-W38",
-   "kind": "인물해부",
-   "reach": 81953,
-   "head": "우리는 양홍원(@yanghongwon)을 시인래퍼라고 부릅니다.\n\n1999년생, 〈고등래퍼〉 첫 시즌 우승자이자 〈쇼미더머니 8〉 준우승자인데요"
-  },
-  {
-   "id": "DdL7v23D219",
-   "week": "2026-W38",
-   "kind": "기타",
-   "reach": 11760,
-   "head": "동훈칸쵸?\n\nRoyal 44(@royal44k)가 자신의 인스타그램 부계정(@royalxliv)에 칸쵸(?)사진을 올렸습니다.\n팬이 선물한 것으"
-  },
-  {
-   "id": "DdMDWlLD1Br",
-   "week": "2026-W38",
-   "kind": "인물해부",
-   "reach": 24780,
-   "head": "노엘(@noel____________)의 나무위키는 유난히 깁니다.\n\n2000년생 부산 출신으로, 2017년 더블 싱글 '부록'으로 데뷔했습니다"
-  },
-  {
-   "id": "DdMO0qND4dk",
-   "week": "2026-W38",
-   "kind": "공연·페스티벌",
-   "reach": 1091,
-   "head": "부산 남구 대연동의 라이브클럽 오방가르드(@ovantgarde)가 8월 26일부터 2개월 영업정지 처분을 받았습니다. 사유는 공연 중 관객 일부"
-  },
-  {
-   "id": "DdQ_ZtwD5_S",
-   "week": "2026-W38",
-   "kind": "기타",
-   "reach": 28761,
-   "head": "지난 8월 19일 [BiiiG]으로 돌아온 빅뱅과 더불어 9월 10일 1년 만에 선공개곡 [이 별로부터]로 돌아온 아이유까지. \n‘국민 뮤지션’"
-  },
-  {
-   "id": "DdQ_iFovX7V",
-   "week": "2026-W38",
-   "kind": "기타",
-   "reach": 4532,
-   "head": "[NEW RELEASE] Royal 44- Haute Couture\n\nRoyal 44(@royal44k)의 신곡 'Haute Couture' 뮤"
-  },
-  {
-   "id": "DdRIwfmj_6A",
-   "week": "2026-W38",
-   "kind": "인물해부",
-   "reach": 63920,
-   "head": "더 자세히 알고 싶은 빅나티(@bignaughtyboi)\n\n하이어뮤직 소속의 래퍼이자, [정이라고 하자], [Vancouver] 등 다양한 노래"
-  },
-  {
-   "id": "DdTi4TLvlmq",
-   "week": "2026-W38",
-   "kind": "갈등·반응",
-   "reach": 263765,
-   "head": "저스디스의 식케이 스닉디스?\n\n머쉬베놈(@mushvenom)이 어제(14일) 발매 예정 EP의 선공개 곡 [내리고 (feat. JUSTHIS)]"
-  },
-  {
-   "id": "DdUHxJ7D0gZ",
-   "week": "2026-W38",
-   "kind": "인물해부",
-   "reach": 1131,
-   "head": "야름답다\n\n올해 신조어 하나가 권은비에게서 나왔습니다.\n쿠팡플레이 〈직장인들〉 시즌3에서 배우 노재원이 권은비(@silver_rain.__)의 "
-  },
-  {
-   "id": "DdULKIhz2jH",
-   "week": "2026-W38",
-   "kind": "갈등·반응",
-   "reach": 3648,
-   "head": "신조어가 만들어졌습니다.\n\n쿠팡플레이 〈직장인들〉 시즌3에서 권은비(@silver_rain.__)의 워터밤 사진이 화면에 뜨자, 노재원이 말을 "
   }
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-23 19:04 KST"
+  "daily": "2026-12-23 22:05 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-23T21:37:20+09:00",
+  "fetched_at": "2026-12-24T15:05:17+09:00",
   "posts": [
+   {
+    "t": "2026-12-24T14:00+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "디깅클럽서울은 지금 활동하는 음악가가 20세기 한국의 숨은 명곡을 골라 "
+   },
+   {
+    "t": "2026-12-24T02:47+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "현실 멤버와 버추얼 캐릭터가 한 팀인 한일 걸그룹 걸스 아카이브(Girl"
+   },
+   {
+    "t": "2026-12-24T00:13+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "'연애의 조건'으로 13년 만에 역주행한 베스티가 완전체 신보를 준비합니"
+   },
    {
     "t": "2026-12-23T20:00+09:00",
     "type": "CAROUSEL_ALBUM",
@@ -1837,7 +1861,7 @@
   "days": 28,
   "drafts": 0,
   "posted": 0,
-  "posts": 31,
+  "posts": 34,
   "rate": null,
   "adopted_mult": null,
   "own_mult": 1.0,
@@ -1847,12 +1871,12 @@
   "recent": []
  },
  "follow": {
-  "at": "2026-12-23T22:05+09:00",
+  "at": "2026-12-24T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 3.0,
-   "unfollows": 7.5,
-   "net": -4.4
+   "follows": 2.7,
+   "unfollows": 7.2,
+   "net": -4.5
   },
   "weeks": [
    {
@@ -1906,66 +1930,58 @@
    },
    {
     "week": "2026-W52",
-    "follows": 2,
-    "unfollows": 6,
-    "net": -4,
-    "days": 1
+    "follows": 3,
+    "unfollows": 10,
+    "net": -7,
+    "days": 2
    }
   ],
   "feed": {
-   "n": 151,
-   "reach": 673999,
-   "follows": 66,
+   "n": 150,
+   "reach": 670717,
+   "follows": 65,
    "per1k": 0.1
   },
   "kinds": [
    {
     "kind": "인물해부",
-    "n": 8,
-    "reach": 67595,
-    "follows": 9,
-    "per1k": 0.13,
-    "visits1k": 4.6
+    "n": 7,
+    "reach": 42493,
+    "follows": 5,
+    "per1k": 0.12,
+    "visits1k": 5.3
    },
    {
     "kind": "발매·신보",
-    "n": 42,
-    "reach": 108644,
+    "n": 46,
+    "reach": 110261,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.8
    },
    {
+    "kind": "기타",
+    "n": 37,
+    "reach": 79466,
+    "follows": 8,
+    "per1k": 0.1,
+    "visits1k": 2.7
+   },
+   {
     "kind": "공연·페스티벌",
-    "n": 30,
-    "reach": 136743,
+    "n": 32,
+    "reach": 137361,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
    },
    {
-    "kind": "기타",
-    "n": 34,
-    "reach": 221011,
-    "follows": 19,
-    "per1k": 0.09,
-    "visits1k": 2.5
-   },
-   {
     "kind": "갈등·반응",
-    "n": 19,
-    "reach": 106709,
+    "n": 20,
+    "reach": 106967,
     "follows": 9,
     "per1k": 0.08,
     "visits1k": 2.3
-   },
-   {
-    "kind": "갈래 모름",
-    "n": 16,
-    "reach": 31836,
-    "follows": 2,
-    "per1k": 0.06,
-    "visits1k": 3.6
    }
   ],
   "top": [
@@ -1998,15 +2014,6 @@
    },
    {
     "date": "2026-10-25",
-    "sc": "De5sJQdGfe4",
-    "follows": 1,
-    "reach": 9710,
-    "per1k": 0.1,
-    "kind": "갈등·반응",
-    "head": "양홍원(@yanghongwon)의 모텔 동행 의혹에 함께 있던 여성이 직접 입장을 …"
-   },
-   {
-    "date": "2026-10-25",
     "sc": "De6fAmlFK8_",
     "follows": 1,
     "reach": 9500,
@@ -2022,19 +2029,28 @@
     "per1k": 0.55,
     "kind": "발매·신보",
     "head": "배우 이동휘가 이무진의 새 뮤직비디오에 나옵니다. 6일 공개된 '밤무대' 티저에서 …"
+   },
+   {
+    "date": "2026-10-25",
+    "sc": "De6vAZQmVCq",
+    "follows": 1,
+    "reach": 872,
+    "per1k": 1.15,
+    "kind": "발매·신보",
+    "head": "최예나(@yena.jigumina)가 오오츠카 아이의 '사쿠란보'를 한국어로 다시 …"
    }
   ],
   "reels": {
-   "reels_per1k": 0.29,
-   "feed_per1k": 0.54,
-   "base": 5.8,
+   "reels_per1k": 0.3,
+   "feed_per1k": 0.53,
+   "base": 5.6,
    "days": 59
   },
   "spikes": [
    {
     "date": "2026-11-25",
     "unfollows": 13,
-    "usual": 7.5,
+    "usual": 7.2,
     "posted": []
    }
   ]
