@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-25T09:32+09:00",
+ "generated_at": "2026-12-25T15:58+09:00",
  "cycle_start": "2026-12-15",
  "next_credit": "2027-01-15",
  "credit": 100.0,
  "spent": 2.62,
  "today": 0.16,
  "per_day": 0.25,
- "calls": 2589,
+ "calls": 2621,
  "by": [
   {
    "name": "후속 기획",
@@ -14,7 +14,7 @@
   },
   {
    "name": "사진 DB",
-   "usd": 0.39
+   "usd": 0.4
   },
   {
    "name": "성공 모델",
