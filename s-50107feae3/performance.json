@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24 22:04 KST",
+ "generated_at": "2026-12-25 15:05 KST",
  "weeks": [
   {
    "week": "2026-W45",
@@ -1685,11 +1685,26 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-24 19:05 KST"
+  "daily": "2026-12-24 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-24T21:39:26+09:00",
+  "fetched_at": "2026-12-25T14:54:31+09:00",
   "posts": [
+   {
+    "t": "2026-12-25T14:00+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "공원은 2025년 3월, 조권·홍이삭·김제형이 속한 기획사 아카이브아침의"
+   },
+   {
+    "t": "2026-12-25T12:10+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "머라이어 캐리의 'All I Want for Christmas Is Yo"
+   },
+   {
+    "t": "2026-12-24T21:40+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "시스템서울(SYSTEM SEOUL)의 ycs와 sn7이 크리스마스이브에 "
+   },
    {
     "t": "2026-12-24T18:00+09:00",
     "type": "VIDEO",
@@ -1871,7 +1886,7 @@
   "days": 28,
   "drafts": 0,
   "posted": 0,
-  "posts": 36,
+  "posts": 39,
   "rate": null,
   "adopted_mult": null,
   "own_mult": 1.0,
@@ -1881,12 +1896,12 @@
   "recent": []
  },
  "follow": {
-  "at": "2026-12-24T22:04+09:00",
+  "at": "2026-12-25T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 2.7,
-   "unfollows": 7.2,
-   "net": -4.5
+   "follows": 2.6,
+   "unfollows": 7.0,
+   "net": -4.4
   },
   "weeks": [
    {
@@ -1941,14 +1956,14 @@
    {
     "week": "2026-W52",
     "follows": 3,
-    "unfollows": 10,
-    "net": -7,
-    "days": 2
+    "unfollows": 15,
+    "net": -12,
+    "days": 3
    }
   ],
   "feed": {
-   "n": 152,
-   "reach": 671388,
+   "n": 154,
+   "reach": 672324,
    "follows": 65,
    "per1k": 0.1
   },
@@ -1964,7 +1979,7 @@
    {
     "kind": "발매·신보",
     "n": 46,
-    "reach": 110300,
+    "reach": 110347,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.8
@@ -1972,7 +1987,7 @@
    {
     "kind": "기타",
     "n": 37,
-    "reach": 79524,
+    "reach": 79617,
     "follows": 8,
     "per1k": 0.1,
     "visits1k": 2.7
@@ -1980,15 +1995,15 @@
    {
     "kind": "공연·페스티벌",
     "n": 32,
-    "reach": 137368,
+    "reach": 137393,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
    },
    {
     "kind": "갈래 모름",
-    "n": 6,
-    "reach": 192570,
+    "n": 8,
+    "reach": 193250,
     "follows": 16,
     "per1k": 0.08,
     "visits1k": 2.6
@@ -1996,7 +2011,7 @@
    {
     "kind": "갈등·반응",
     "n": 20,
-    "reach": 106973,
+    "reach": 106986,
     "follows": 9,
     "per1k": 0.08,
     "visits1k": 2.3
@@ -2047,20 +2062,11 @@
     "per1k": 1.34,
     "kind": "기타",
     "head": "리센느(@rescene_official)가 '2026 KGMA'에서 최고 영예인 그…"
-   },
-   {
-    "date": "2026-10-26",
-    "sc": "De8gxNqGdlQ",
-    "follows": 1,
-    "reach": 390,
-    "per1k": 2.56,
-    "kind": "기타",
-    "head": "로제(@roses_are_rosie)가 조니워커의 새 글로벌 협업 파트너가 됐습니다…"
    }
   ],
   "reels": {
-   "reels_per1k": 0.3,
-   "feed_per1k": 0.53,
+   "reels_per1k": 0.2,
+   "feed_per1k": 0.54,
    "base": 5.6,
    "days": 59
   },
@@ -2068,7 +2074,7 @@
    {
     "date": "2026-11-25",
     "unfollows": 13,
-    "usual": 7.2,
+    "usual": 7.0,
     "posted": []
    }
   ]
