@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-25T03:05+09:00",
+ "generated_at": "2026-12-25T09:32+09:00",
  "cycle_start": "2026-12-15",
  "next_credit": "2027-01-15",
  "credit": 100.0,
- "spent": 2.57,
- "today": 0.11,
+ "spent": 2.62,
+ "today": 0.16,
  "per_day": 0.25,
- "calls": 2548,
+ "calls": 2589,
  "by": [
   {
    "name": "후속 기획",
-   "usd": 1.58
+   "usd": 1.62
   },
   {
    "name": "사진 DB",
