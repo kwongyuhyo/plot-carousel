@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25 22:04 KST",
+ "generated_at": "2026-12-26 15:06 KST",
  "weeks": [
   {
    "week": "2026-W45",
@@ -1685,11 +1685,31 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-25 19:05 KST"
+  "daily": "2026-12-25 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-25T22:04:26+09:00",
+  "fetched_at": "2026-12-26T14:39:06+09:00",
   "posts": [
+   {
+    "t": "2026-12-26T14:00+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "〈슬기로운 의사생활〉 OST를 원곡으로 다시 들어 봅니다."
+   },
+   {
+    "t": "2026-12-26T13:12+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "올해 국내 음반 판매량이 3년 만에 다시 1억 장을 넘었습니다. 써클차트"
+   },
+   {
+    "t": "2026-12-26T12:12+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "방탄소년단의 월드투어 '아리랑'이 오늘(26일)부터 인도네시아 자카르타 "
+   },
+   {
+    "t": "2026-12-25T23:32+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "바밍타이거의 오메가사피엔이 25일 포크 EP '기타와 나'를 발매했습니다"
+   },
    {
     "t": "2026-12-25T21:50+09:00",
     "type": "CAROUSEL_ALBUM",
@@ -1911,7 +1931,7 @@
   "days": 28,
   "drafts": 0,
   "posted": 0,
-  "posts": 44,
+  "posts": 48,
   "rate": null,
   "adopted_mult": null,
   "own_mult": 1.0,
@@ -1921,12 +1941,12 @@
   "recent": []
  },
  "follow": {
-  "at": "2026-12-25T22:04+09:00",
+  "at": "2026-12-26T15:06+09:00",
   "d30": {
    "days": 30,
-   "follows": 2.6,
+   "follows": 2.4,
    "unfollows": 7.0,
-   "net": -4.4
+   "net": -4.6
   },
   "weeks": [
    {
@@ -1980,15 +2000,15 @@
    },
    {
     "week": "2026-W52",
-    "follows": 3,
-    "unfollows": 15,
-    "net": -12,
-    "days": 3
+    "follows": 4,
+    "unfollows": 26,
+    "net": -22,
+    "days": 4
    }
   ],
   "feed": {
-   "n": 156,
-   "reach": 673229,
+   "n": 163,
+   "reach": 675399,
    "follows": 65,
    "per1k": 0.1
   },
@@ -2004,7 +2024,7 @@
    {
     "kind": "발매·신보",
     "n": 46,
-    "reach": 110372,
+    "reach": 110409,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.8
@@ -2012,7 +2032,7 @@
    {
     "kind": "기타",
     "n": 37,
-    "reach": 79654,
+    "reach": 79715,
     "follows": 8,
     "per1k": 0.1,
     "visits1k": 2.7
@@ -2020,23 +2040,23 @@
    {
     "kind": "공연·페스티벌",
     "n": 32,
-    "reach": 137404,
+    "reach": 137429,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
    },
    {
     "kind": "갈래 모름",
-    "n": 10,
-    "reach": 194056,
+    "n": 17,
+    "reach": 196061,
     "follows": 16,
     "per1k": 0.08,
-    "visits1k": 2.6
+    "visits1k": 2.7
    },
    {
     "kind": "갈등·반응",
     "n": 20,
-    "reach": 106994,
+    "reach": 107004,
     "follows": 9,
     "per1k": 0.08,
     "visits1k": 2.3
@@ -2090,9 +2110,9 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.2,
-   "feed_per1k": 0.54,
-   "base": 5.6,
+   "reels_per1k": 0.19,
+   "feed_per1k": 0.57,
+   "base": 5.5,
    "days": 59
   },
   "spikes": [
