@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26 22:04 KST",
+ "generated_at": "2026-12-27 15:05 KST",
  "weeks": [
   {
    "week": "2026-W45",
@@ -1685,11 +1685,16 @@
  ],
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-26 19:04 KST"
+  "daily": "2026-12-26 22:04 KST"
  },
  "feed": {
-  "fetched_at": "2026-12-26T22:04:18+09:00",
+  "fetched_at": "2026-12-27T15:05:54+09:00",
   "posts": [
+   {
+    "t": "2026-12-27T14:00+09:00",
+    "type": "CAROUSEL_ALBUM",
+    "head": "2026년 국내 앨범 결산, 첫 번째는 힙합과 R&B입니다."
+   },
    {
     "t": "2026-12-26T20:00+09:00",
     "type": "CAROUSEL_ALBUM",
@@ -1956,7 +1961,7 @@
   "days": 28,
   "drafts": 0,
   "posted": 0,
-  "posts": 53,
+  "posts": 54,
   "rate": null,
   "adopted_mult": null,
   "own_mult": 1.0,
@@ -1966,12 +1971,12 @@
   "recent": []
  },
  "follow": {
-  "at": "2026-12-26T22:04+09:00",
+  "at": "2026-12-27T15:05+09:00",
   "d30": {
    "days": 30,
-   "follows": 2.4,
-   "unfollows": 7.0,
-   "net": -4.6
+   "follows": 2.2,
+   "unfollows": 6.7,
+   "net": -4.5
   },
   "weeks": [
    {
@@ -2025,15 +2030,15 @@
    },
    {
     "week": "2026-W52",
-    "follows": 4,
-    "unfollows": 26,
-    "net": -22,
-    "days": 4
+    "follows": 6,
+    "unfollows": 30,
+    "net": -24,
+    "days": 5
    }
   ],
   "feed": {
    "n": 167,
-   "reach": 676549,
+   "reach": 677242,
    "follows": 65,
    "per1k": 0.1
   },
@@ -2049,7 +2054,7 @@
    {
     "kind": "발매·신보",
     "n": 46,
-    "reach": 110425,
+    "reach": 110444,
     "follows": 13,
     "per1k": 0.12,
     "visits1k": 2.8
@@ -2057,7 +2062,7 @@
    {
     "kind": "기타",
     "n": 37,
-    "reach": 79731,
+    "reach": 79762,
     "follows": 8,
     "per1k": 0.1,
     "visits1k": 2.7
@@ -2065,7 +2070,7 @@
    {
     "kind": "공연·페스티벌",
     "n": 32,
-    "reach": 137432,
+    "reach": 137437,
     "follows": 14,
     "per1k": 0.1,
     "visits1k": 1.7
@@ -2073,15 +2078,15 @@
    {
     "kind": "갈래 모름",
     "n": 21,
-    "reach": 197155,
+    "reach": 197778,
     "follows": 16,
     "per1k": 0.08,
-    "visits1k": 2.7
+    "visits1k": 2.6
    },
    {
     "kind": "갈등·반응",
     "n": 20,
-    "reach": 107010,
+    "reach": 107017,
     "follows": 9,
     "per1k": 0.08,
     "visits1k": 2.3
@@ -2135,16 +2140,16 @@
    }
   ],
   "reels": {
-   "reels_per1k": 0.19,
-   "feed_per1k": 0.57,
+   "reels_per1k": 0.21,
+   "feed_per1k": 0.56,
    "base": 5.5,
    "days": 59
   },
   "spikes": [
    {
-    "date": "2026-11-25",
-    "unfollows": 13,
-    "usual": 7.0,
+    "date": "2026-12-05",
+    "unfollows": 12,
+    "usual": 6.7,
     "posted": []
    }
   ]
