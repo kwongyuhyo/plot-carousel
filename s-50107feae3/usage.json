@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27T09:00+09:00",
+ "generated_at": "2026-12-27T15:26+09:00",
  "cycle_start": "2026-12-15",
  "next_credit": "2027-01-15",
  "credit": 100.0,
  "spent": 3.0,
- "today": 0.18,
+ "today": 0.19,
  "per_day": 0.24,
- "calls": 3091,
+ "calls": 3126,
  "by": [
   {
    "name": "후속 기획",
