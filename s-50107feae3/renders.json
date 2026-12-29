@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T04:02+09:00",
+ "generated_at": "2026-12-30T04:07+09:00",
  "items": [
+  {
+   "at": "2026-12-30T04:07+09:00",
+   "label": "2/2  'Boogie On & On'",
+   "url": "https://res.cloudinary.com/il7qh9fp/video/upload/v1798571234/q3xvyijh5vynnuu81wwt.mp4",
+   "kind": "video",
+   "file": "BinJiNoUi_ISib_DaeLe_Boogie_On_On_ONeulUi_NoLae_no_lyrics__cta.mp4",
+   "job": 544
+  },
   {
    "at": "2026-12-30T04:02+09:00",
    "label": "1/2  한로로의 '입춘'",
@@ -1593,14 +1601,6 @@
    "kind": "video",
    "file": "YeonSeDae_DongALi_Ch_ManDeun_JohEun_Bam_J_ONeulUi_NoLae_no_lyrics__cta.mp4",
    "job": 342
-  },
-  {
-   "at": "2026-12-18T19:38+09:00",
-   "label": "10/15  웨이브투어스의 대표곡",
-   "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/71135c084ba2e16f3848.mp4",
-   "kind": "video",
-   "file": "SeuTeuLiMing_5Eog_Ho_WeIBeuTuEoSeuUi_DaeP_ONeulUi_NoLae_no_lyrics__cta.mp4",
-   "job": 340
   }
  ]
 }
