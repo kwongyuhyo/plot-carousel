@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T16:30+09:00",
+ "generated_at": "2026-12-30T16:36+09:00",
  "items": [
+  {
+   "at": "2026-12-30T16:36+09:00",
+   "label": "2/2  안테나를 떠나는 이유",
+   "url": "https://res.cloudinary.com/il7qh9fp/video/upload/v1798616179/azeoko7khfj1zjozjjea.mp4",
+   "kind": "video",
+   "file": "JeongSeungHwanI_JigJ_AnTeNaLeul_TteoNaNeu_Issue_no_lyrics__cta.mp4",
+   "job": 555
+  },
   {
    "at": "2026-12-30T16:30+09:00",
    "label": "1/2  랩 20년 만의 첫 단독",
@@ -1593,14 +1601,6 @@
    "kind": "video",
    "file": "YoDaLeul_GeoKkuLo_Ss_ADoIUi_Grace_ONeulUi_NoLae_no_lyrics__cta.mp4",
    "job": 353
-  },
-  {
-   "at": "2026-12-18T20:23+09:00",
-   "label": "7/9  스물아홉에 끝낸 노래",
-   "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/e20f773ff1e6d7e2176a.mp4",
-   "kind": "video",
-   "file": "SeuMulIlGobE_SseuGi__SeuMulAHobE_KkeutNae_ONeulUi_NoLae_no_lyrics__cta.mp4",
-   "job": 352
   }
  ]
 }
