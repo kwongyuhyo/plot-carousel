@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T18:46+09:00",
+ "generated_at": "2027-01-01T18:49+09:00",
  "items": [
+  {
+   "at": "2027-01-01T18:49+09:00",
+   "label": "3/3  TXT 수빈과 부른 '잘 지내자, 우리'",
+   "url": "https://res.cloudinary.com/il7qh9fp/video/upload/v1798796947/i6cb5fpyegnxqfrtuoov.mp4",
+   "kind": "video",
+   "file": "YuJaeHa_GyeongYeon_C_TXT_SuBinGwa_BuLeun__Issue_no_lyrics__cta.mp4",
+   "job": 575
+  },
   {
    "at": "2027-01-01T18:46+09:00",
    "label": "2/3  다이나믹 듀오 앞에서 바꿔 부른 마틴",
@@ -1593,14 +1601,6 @@
    "kind": "video",
    "file": "2Nyeon_Jeon_ONeul_Tt_JeonLamHoe_2JibUi_Sa_ONeulUi_NoLae_no_lyrics__cta.mp4",
    "job": 373
-  },
-  {
-   "at": "2026-12-18T23:06+09:00",
-   "label": "그가 함께 만든 2집 속 '새'",
-   "url": "https://kwongyuhyo.github.io/plot-carousel/s-50107feae3/img/dee4926a9e10c791c36e.mp4",
-   "kind": "video",
-   "file": "2Nyeon_Jeon_ONeul_Tt_GeuGa_HamKke_ManDeun_ONeulUi_NoLae_no_lyrics__cta.mp4",
-   "job": 372
   }
  ]
 }
